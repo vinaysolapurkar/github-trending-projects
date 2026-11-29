@@ -1,0 +1,9 @@
+{
+  "id": "2026-11-29-001",
+  "date": "2026-11-29",
+  "repo_a": "Tracer-Cloud/opensre",
+  "repo_b": "cursor/plugins",
+  "title": "Self-Healing CI",
+  "pitch": "opensre watches CI/CD pipelines and diagnoses why a build or deploy broke; several of the agent plugins in cursor/plugins (orchestrate's fan-out workers, the ralph-loop iterative-fix pattern, pstack's rigor-first agent workflow) are built to let an agent keep attempting a fix and verifying it until the result is actually correct. Chained together, you get a CI babysitter: the moment a pipeline goes red, opensre names the likely cause, an orchestrated loop of agents proposes and tests fixes against that diagnosis, and only a verified green build gets handed back to a human, with the failed attempts logged for review. Sell it as a per-seat add-on to engineering teams who are tired of a flaky test or a bad dependency bump eating an hour of every senior engineer's day.",
+  "why_now": "Both trended today because the same pain is spreading as teams hand more of the software lifecycle to agents: CI breakage is as constant as ever, but now there's real appetite for the fix itself to be agent-driven instead of just the detection. opensre proves people want an agent that explains *why* something broke; the plugin ecosystem in cursor/plugins proves people are actively building reusable patterns for agents that keep working a problem until it's actually solved. Neither one closes the loop alone, but together they turn 'CI is red' into 'CI is green again' with no human paged at 2am."
+}
