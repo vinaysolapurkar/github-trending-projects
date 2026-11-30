@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "jingyaogong",
+  "name": "minimind",
+  "full_name": "jingyaogong/minimind",
+  "url": "https://github.com/jingyaogong/minimind",
+  "description": "Train your own 64M LLM from scratch in 2 hours.",
+  "language": "Python",
+  "stars_total": 73407,
+  "stars_today": 683,
+  "one_liner": "A complete, cheap recipe for building a tiny AI language model from nothing, so you can learn exactly how one is made instead of just using someone else's.",
+  "buyer": "An AI bootcamp or corporate training provider who needs a hands-on, affordable curriculum to teach people how large language models actually work.",
+  "business_use_cases": [
+    "A training company builds a paid 'build your own LLM in a weekend' workshop using this as the technical backbone.",
+    "A university or coding school licenses or adapts it as lab material for an AI/ML course.",
+    "A YouTuber or course creator records a step-by-step series following this repo and monetizes the course itself."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a cohort-based or self-paced course built on top of this project", "revenue_model": "one-off" },
+    { "idea": "Corporate training workshops for engineering teams wanting to understand LLM internals", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Run the full pipeline this weekend, document every step with screenshots and gotchas, and turn that into a paid mini-course or a lead-generating blog series for AI training services.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

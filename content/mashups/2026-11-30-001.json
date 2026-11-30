@@ -1,0 +1,9 @@
+{
+  "id": "2026-11-30-001",
+  "date": "2026-11-30",
+  "repo_a": "mvanhorn/last30days-skill",
+  "repo_b": "zhouxiaoka/autoclip",
+  "title": "Trend-to-Clip Factory",
+  "pitch": "last30days-skill scans Reddit, X, YouTube, HN and Polymarket and tells you exactly what's trending in a niche right now, grounded in real posts and sentiment. autoclip takes any long-form video (a podcast, interview, or course) and automatically cuts it into short, captioned clips with cover art and post copy ready for TikTok, Reels and Shorts. Chained together, you get a same-day content pipeline: pick a niche, run the trend scan to find the exact angle people are talking about this week, then search your (or a client's) back catalog of long-form video for the clip that best matches that angle and auto-cut it with copy tuned to the trend. Sell it to podcast producers and content agencies as a 'ride the trend, same day' service — they already have hours of unused footage, and this turns yesterday's trending topic into a posted clip before the trend cools off.",
+  "why_now": "Both trended today because the content-ops pain is the same: creators and agencies are drowning in either too much raw footage or too much noise about what to post next, and nobody wants another monthly subscription tool to solve just one half of it. last30days-skill proves there's real demand for a grounded, cross-platform trend read instead of guessing; autoclip proves there's real demand for a subscription-free, local-first way to turn long video into short posts. Together they close the loop from 'what's hot right now' to 'posted clip' without a human spending an afternoon on either step."
+}

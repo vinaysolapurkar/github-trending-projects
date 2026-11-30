@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "zhouxiaoka",
+  "name": "autoclip",
+  "full_name": "zhouxiaoka/autoclip",
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. Turns long videos (podcasts, interviews, courses) into short clips with captions, covers, and post copy for TikTok, Reels, and YouTube Shorts.",
+  "language": "Python",
+  "stars_total": 19119,
+  "stars_today": 737,
+  "one_liner": "Feeds it a long podcast or interview video and it automatically cuts out the best short clips, adds captions and a cover, and writes the social post text — no monthly subscription needed.",
+  "buyer": "A podcast producer or content agency managing short-form clips for multiple creators who's currently paying per-seat for a tool like OpusClip.",
+  "business_use_cases": [
+    "A podcast production agency runs client episodes through it to generate a week's worth of short-form clips without per-seat subscription costs eating into margin.",
+    "A solo creator automates their own long-to-short repurposing workflow, freeing hours per week previously spent manually editing.",
+    "A video-editing freelancer offers 'clip packages' as a productized service, using this as the backend instead of licensing commercial tools."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'done-for-you short-form clipping' service to podcasters, charging per episode", "revenue_model": "one-off" },
+    { "idea": "White-label it into an agency's own subscription clipping product since it's self-hosted and free to run", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, run three real podcast episodes through it, package the output as a 'first batch free' offer to local podcasters, and convert them into paying per-episode clients.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

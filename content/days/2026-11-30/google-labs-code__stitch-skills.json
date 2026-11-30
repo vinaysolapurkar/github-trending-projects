@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "google-labs-code",
+  "name": "stitch-skills",
+  "full_name": "google-labs-code/stitch-skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "language": "TypeScript",
+  "stars_total": 14629,
+  "stars_today": 571,
+  "one_liner": "A set of pre-built instructions that teach an AI coding assistant how to use Google's Stitch design tool to generate app UI designs on command.",
+  "buyer": "A solo app developer or small product team who has no in-house designer but needs decent-looking UI screens fast.",
+  "business_use_cases": [
+    "A no-designer startup generates a full first draft of their app's screens this way, skipping a costly initial design contract.",
+    "A freelance developer offers clients a faster, cheaper 'UI mockup' package by combining this with their coding-agent workflow.",
+    "An agency prototypes multiple design directions for client pitches in hours instead of days."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a flat-fee 'rapid UI mockup' service for early-stage founders", "revenue_model": "one-off" },
+    { "idea": "Bundle it into a broader AI-assisted app-building package sold to non-technical founders", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, use it to design a full screen set for a fake app idea, post the before/after process publicly, and use it as a portfolio piece to land your first paid rapid-prototyping client.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

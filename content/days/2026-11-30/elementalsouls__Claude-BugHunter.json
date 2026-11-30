@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "elementalsouls",
+  "name": "Claude-BugHunter",
+  "full_name": "elementalsouls/Claude-BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "language": "Python",
+  "stars_total": 29372,
+  "stars_today": 1514,
+  "one_liner": "A big pre-loaded cheat sheet that turns your AI coding assistant into a trained bug-bounty hunter, so it knows what to look for and how to write up a finding instead of guessing.",
+  "buyer": "An independent bug-bounty hunter or boutique penetration-testing contractor who sells their time and findings, not software.",
+  "business_use_cases": [
+    "A solo bug-bounty hunter runs it against in-scope HackerOne programs to find and report more valid vulnerabilities per week, directly increasing bounty payouts.",
+    "A freelance pentester uses the engagement-folder scaffolding and reporting templates to deliver cleaner, faster client reports and take on more paid engagements.",
+    "A small security boutique standardizes every junior tester's workflow on this bundle so client deliverables are consistent without hiring senior staff to review everything."
+  ],
+  "money_ideas": [
+    { "idea": "Use it personally to win more bug-bounty payouts and CTF prize money", "revenue_model": "one-off" },
+    { "idea": "Offer 'AI-augmented pentest' engagements priced at a discount to traditional firms, passing some of the speed gain to the client", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Pick one HackerOne public program this weekend, run the bundle's recon-and-rank workflow against it, and ship one well-written disclosed report using its triage/reporting templates.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

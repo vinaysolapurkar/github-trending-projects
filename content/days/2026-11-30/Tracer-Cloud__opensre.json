@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "Tracer-Cloud",
+  "name": "opensre",
+  "full_name": "Tracer-Cloud/opensre",
+  "url": "https://github.com/Tracer-Cloud/opensre",
+  "description": "The open-source agent for CI/CD reliability.",
+  "language": "Python",
+  "stars_total": 16858,
+  "stars_today": 319,
+  "one_liner": "An AI assistant that reads your broken build log, figures out why it actually failed, and proposes a fix — instead of an engineer losing an hour digging through CI output.",
+  "buyer": "An engineering manager at a small-to-mid-size company who's tired of senior engineers burning time babysitting flaky CI pipelines.",
+  "business_use_cases": [
+    "An engineering team self-hosts it to automatically triage CI failures overnight, so the first thing engineers see each morning is a proposed fix, not a red X.",
+    "A DevOps consultant installs and tunes it for clients as part of a 'CI reliability' retainer service.",
+    "A platform team wires it into their internal deploy pipeline to cut mean-time-to-green across dozens of repos."
+  ],
+  "money_ideas": [
+    { "idea": "Paid setup and tuning service for teams who want it running on their own CI but lack the time", "revenue_model": "one-off" },
+    { "idea": "Ongoing CI-reliability retainer for engineering teams", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, set it up against your own project's CI history, find three recurring failure patterns it catches, and pitch a 'stop losing a day a week to flaky CI' audit to a small engineering team.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "cathrynlavery",
+  "name": "diagram-design",
+  "full_name": "cathrynlavery/diagram-design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "language": "HTML",
+  "stars_total": 75872,
+  "stars_today": 685,
+  "one_liner": "Teaches an AI coding assistant to draw clean, professional-looking diagrams — flowcharts, timelines, org charts — instead of the ugly default boxes-and-arrows most tools produce.",
+  "buyer": "A startup founder or consultant who constantly needs polished diagrams for pitch decks, technical docs, or client reports but has no in-house designer.",
+  "business_use_cases": [
+    "A pitch-deck consultant generates all architecture and process diagrams for client decks in minutes instead of hiring a designer per deck.",
+    "A technical writer at a startup produces consistent, on-brand system diagrams for documentation without learning a design tool.",
+    "A freelance consultant offers 'professional diagram makeover' as a cheap add-on service, regenerating a client's ugly Mermaid charts into polished visuals."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a fast-turnaround diagram design service for startups building pitch decks", "revenue_model": "one-off" },
+    { "idea": "Package it into a documentation-as-a-service subscription for technical teams", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, take five rough diagrams from your own project's docs, regenerate them with this, and offer the before/after as free samples to land your first paid 'diagram cleanup' client.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

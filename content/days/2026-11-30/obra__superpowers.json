@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "obra",
+  "name": "superpowers",
+  "full_name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars_total": 330319,
+  "stars_today": 910,
+  "one_liner": "A set of habits you install into your AI coding assistant so it stops and asks what you actually want before it writes code, then plans and checks its own work like a disciplined engineer.",
+  "buyer": "A solo founder or small dev-shop owner who ships client or product code with AI assistance and is tired of cleaning up code the AI wrote too fast.",
+  "business_use_cases": [
+    "A one-person SaaS founder installs it so their AI pair-programmer stops skipping specs and tests, cutting the hours spent fixing AI-introduced bugs after the fact.",
+    "A small dev agency standardizes every client project on this methodology so junior AI-assisted work meets a consistent quality bar without a senior engineer reviewing every line.",
+    "A consultant markets 'AI-development audits' where they install this on a client's workflow and charge for the resulting drop in rework."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid setup/consulting to install and customize the methodology for a dev team", "revenue_model": "one-off" },
+    { "idea": "Commercial support and managed tooling for enterprise teams, as the project itself already offers", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, install it on your own side project, run one real feature through the full spec-to-shipped workflow, and write up the before/after as a case study you can use to pitch AI-dev consulting gigs.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

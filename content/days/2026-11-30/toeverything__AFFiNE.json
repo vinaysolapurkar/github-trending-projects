@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "toeverything",
+  "name": "AFFiNE",
+  "full_name": "toeverything/AFFiNE",
+  "url": "https://github.com/toeverything/AFFiNE",
+  "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə'fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+  "language": "TypeScript",
+  "stars_total": 80606,
+  "stars_today": 535,
+  "one_liner": "A notes-plus-whiteboard app like Notion and Miro combined, but one you can self-host so your company's documents and plans never leave your own servers.",
+  "buyer": "A privacy-conscious small business or regulated-industry team (legal, healthcare, finance) that can't put internal documents on someone else's cloud.",
+  "business_use_cases": [
+    "A law firm or healthcare clinic self-hosts it as their internal wiki and planning tool to stay off third-party cloud note apps entirely.",
+    "An IT consultant sets up and maintains a self-hosted instance for clients as a privacy-first Notion replacement, charging for setup and hosting.",
+    "A startup replaces several paid SaaS subscriptions (Notion + Miro) with one self-hosted tool, cutting recurring software costs."
+  ],
+  "money_ideas": [
+    { "idea": "Managed self-hosting and setup service for privacy-focused clients", "revenue_model": "subscription" },
+    { "idea": "One-off migration service moving teams off Notion/Miro onto a self-hosted instance", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, set up a hosted instance and pitch it directly to one local law firm or clinic as a one-time 'move off the cloud, own your data' migration package.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

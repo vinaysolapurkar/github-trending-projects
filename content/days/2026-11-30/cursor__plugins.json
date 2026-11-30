@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "cursor",
+  "name": "plugins",
+  "full_name": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "language": "TypeScript",
+  "stars_total": 20514,
+  "stars_today": 249,
+  "one_liner": "A catalog of ready-made add-ons that teach the Cursor AI coding assistant to use outside tools like Gmail, Salesforce, or Google Sheets on its own.",
+  "buyer": "A SaaS company that wants their product to be usable by AI coding/ops agents and will pay a developer to build an official-quality plugin for it.",
+  "business_use_cases": [
+    "A freelance developer builds and maintains a plugin connecting a niche SaaS tool to Cursor, paid by that SaaS vendor to drive adoption among developer customers.",
+    "An internal platform team publishes a private company plugin (e.g. for an internal deploy system) so every engineer's AI assistant can safely trigger it.",
+    "An agency builds custom 'agent integration' plugins for clients who want their own tools wired into AI coding workflows."
+  ],
+  "money_ideas": [
+    { "idea": "Paid contract work building a plugin for a SaaS vendor who wants AI-agent compatibility", "revenue_model": "one-off" },
+    { "idea": "Retainer to maintain and update a plugin as the underlying API changes", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Pick a SaaS tool you already use that has no plugin yet, build a minimal one this weekend following the existing examples, and pitch it directly to that vendor's developer-relations team.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-11-30T12:15:00Z"
+}

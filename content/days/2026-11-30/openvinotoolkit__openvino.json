@@ -1,0 +1,25 @@
+{
+  "date": "2026-11-30",
+  "owner": "openvinotoolkit",
+  "name": "openvino",
+  "full_name": "openvinotoolkit/openvino",
+  "url": "https://github.com/openvinotoolkit/openvino",
+  "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+  "language": "C++",
+  "stars_total": 13233,
+  "stars_today": 144,
+  "one_liner": "A toolkit that shrinks and speeds up AI models so they can run directly on regular laptops, cameras, or factory PCs instead of needing an expensive cloud server.",
+  "buyer": "A hardware integrator or industrial automation company that needs AI features (defect detection, people-counting) to run on-device without ongoing cloud costs.",
+  "business_use_cases": [
+    "A security-camera or retail-analytics vendor runs people-counting or shelf-monitoring models on-device, avoiding per-camera cloud inference fees.",
+    "A manufacturing systems integrator adds real-time visual defect detection to a factory line's existing PC hardware instead of selling a costly new appliance.",
+    "An edge-AI consultancy offers 'make your AI model run offline and cheap' as a paid optimization service for clients stuck with high cloud inference bills."
+  ],
+  "money_ideas": [
+    { "idea": "Paid model-optimization consulting for companies with expensive cloud inference bills", "revenue_model": "one-off" },
+    { "idea": "Sell a packaged on-device AI feature (e.g. a people-counter kit) to small retailers", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, take one common off-the-shelf vision model, optimize it with this toolkit to run on a cheap mini-PC, and pitch it as a one-time-cost alternative to a subscription camera-analytics product.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-11-30T12:15:00Z"
+}
