@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "owner": "cathrynlavery",
+  "name": "diagram-design",
+  "full_name": "cathrynlavery/diagram-design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "language": "HTML",
+  "stars_total": 76758,
+  "stars_today": 893,
+  "one_liner": "An AI skill that draws clean, professional-looking diagrams (flowcharts, architecture maps, timelines) as a single polished file, instead of the rough auto-generated boxes-and-arrows most AI tools produce.",
+  "buyer": "A technical writer, consultant, or agency that needs to produce client-facing diagrams quickly without hiring a designer.",
+  "business_use_cases": [
+    "A freelance technical writer uses it to turn a client's messy system explanation into a polished architecture diagram for a proposal deck, billing extra for the visual.",
+    "A consulting agency standardizes all client-facing documentation on this so every deliverable looks consistently 'designed' rather than like a Mermaid chart.",
+    "An indie SaaS founder uses it to generate the explainer diagrams on their landing page instead of paying a designer."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Charging a premium for 'designed' diagrams as part of consulting or documentation deliverables",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A productized 'diagram-as-a-service' offering for startups that need landing-page visuals fast",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Offer a $50-per-diagram 'make my messy whiteboard photo into a polished diagram' service this weekend, using this skill to do the actual drawing.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-01T12:20:00Z"
+}

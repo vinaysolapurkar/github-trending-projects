@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "owner": "mjmirza",
+  "name": "app-store-compliance",
+  "full_name": "mjmirza/app-store-compliance",
+  "url": "https://github.com/mjmirza/app-store-compliance",
+  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "language": "Shell",
+  "stars_total": 10002,
+  "stars_today": 569,
+  "one_liner": "A checklist-and-scanner tool that catches the exact mistakes that get apps rejected from the Apple App Store or Google Play, before a human reviewer ever sees them.",
+  "buyer": "An indie app developer or small app agency who has been burned by a surprise rejection delaying a launch.",
+  "business_use_cases": [
+    "An indie developer runs it before every submission to avoid a costly review-cycle delay before a launch date or marketing push.",
+    "An app agency builds a paid 'pre-submission compliance check' into every client project as a guaranteed deliverable.",
+    "A consultant specializes in 'App Store rejection triage' for apps already stuck in review, using this as their diagnostic tool."
+  ],
+  "money_ideas": [
+    {
+      "idea": "A paid pre-submission compliance audit service for app studios",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A hosted SaaS version that continuously scans an app's builds before each release",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer a flat-fee 'pre-submission compliance check' to indie app developers this weekend using this playbook as your checklist, priced well below the cost of a week's launch delay.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-01T12:20:00Z"
+}

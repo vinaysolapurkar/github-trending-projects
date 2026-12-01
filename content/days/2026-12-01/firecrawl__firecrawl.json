@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "owner": "firecrawl",
+  "name": "firecrawl",
+  "full_name": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "language": "TypeScript",
+  "stars_total": 214117,
+  "stars_today": 814,
+  "one_liner": "A service that turns any messy website into clean, structured text and data that an AI system can actually read and use, so builders don't have to write their own web-scraping code.",
+  "buyer": "A founder building an AI agent or research product who needs reliable, large-scale access to web content without maintaining scrapers themselves.",
+  "business_use_cases": [
+    "An AI startup building a research assistant pipes every web source through it instead of maintaining brittle scrapers for each site.",
+    "A market-research agency uses it to continuously pull competitor pricing and product pages into a client dashboard.",
+    "A no-code automation builder offers a 'scrape any site into your spreadsheet' template powered by it, sold to small businesses."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Usage-based API pricing for pages crawled/converted, sold directly by Firecrawl itself",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "A packaged 'competitor monitoring' service for agencies built on top of the API",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Build a simple 'watch these 10 competitor pages and email me when prices change' tool on top of the API and sell it to local e-commerce sellers.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-01T12:20:00Z"
+}

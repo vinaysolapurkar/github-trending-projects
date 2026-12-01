@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-01-001",
+  "date": "2026-12-01",
+  "repo_a": "mjmirza/app-store-compliance",
+  "repo_b": "zhouxiaoka/autoclip",
+  "title": "Ship-and-Clip Launch Kit",
+  "pitch": "app-store-compliance catches the exact mistakes (privacy manifests, Data Safety forms, 128 documented rejection patterns) that get an indie app bounced from the App Store or Play Store before a human reviewer even looks at it. autoclip turns any long-form video into short, captioned, platform-ready clips with covers and post copy, for free and locally. Combine them into a 'launch week' package for indie app studios: run the compliance guard against the build so the submission doesn't stall, then take the founder's demo recording or Loom walkthrough and auto-cut it into a week's worth of TikTok/Reels/Shorts launch clips. Sell it as a flat-fee 'get your app approved and get your launch content out the same week' bundle to solo app developers who have neither a compliance background nor a video editor on staff.",
+  "why_now": "Both trended today because they attack the two most common ways a solo app launch quietly dies: a silent rejection that burns a week, and a launch with no promotional video because editing is too slow or too expensive. Neither problem is new, but both tools just made solving them nearly free, which means the business isn't the software anymore — it's bundling the two into a single 'don't let your launch fail' service and selling the bundle, not either tool alone."
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "owner": "obra",
+  "name": "superpowers",
+  "full_name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars_total": 331280,
+  "stars_today": 1020,
+  "one_liner": "A rulebook and set of habits that forces an AI coding assistant to slow down, plan, and work the way a disciplined senior engineer would, instead of rushing straight into messy code.",
+  "buyer": "An engineering manager at a startup who is frustrated with AI-generated code quality and wants their team's agents to behave more consistently.",
+  "business_use_cases": [
+    "A dev-tools consultant gets paid to install and customize this methodology for a client's engineering team and coding agents.",
+    "A coding bootcamp or course creator teaches it as 'how to actually work with AI agents' and sells the curriculum.",
+    "An agency that ships client software on tight deadlines standardizes every project on this workflow to cut rework from sloppy AI output."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid setup/consulting engagements to roll this workflow out across a company's engineering org",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A video course or workshop teaching teams how to adopt it",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Package a one-day 'agent workflow audit' for a startup: install this, show them the before/after on a real ticket, and charge for the session.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-01T12:20:00Z"
+}

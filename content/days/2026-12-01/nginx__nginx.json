@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-01",
+  "owner": "nginx",
+  "name": "nginx",
+  "full_name": "nginx/nginx",
+  "url": "https://github.com/nginx/nginx",
+  "description": "The official NGINX Open Source repository.",
+  "language": "C",
+  "stars_total": 34094,
+  "stars_today": 145,
+  "one_liner": "The engine that quietly sits in front of a huge share of the world's websites, routing traffic, balancing load, and serving pages fast.",
+  "buyer": "Nobody buys nginx itself directly anymore; it's free, mature infrastructure that hosting providers and enterprises run, with F5 selling the paid support layer on top.",
+  "business_use_cases": [
+    "A hosting company bakes it into every server they sell as table-stakes infrastructure, not a differentiator.",
+    "An enterprise pays F5 for commercial support and training contracts rather than building expertise in-house.",
+    "A DevOps consultant tunes an existing nginx config for a client's traffic spikes as a small piece of a larger infra engagement."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid enterprise support/training contracts, but these already belong to F5, not a new entrant",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Honestly, there isn't a weekend opportunity here — this is commodity infrastructure everyone already uses for free; look for the paid layer *on top* of it (observability, config management) instead.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-01T12:20:00Z"
+}

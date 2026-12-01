@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-01",
+  "owner": "cursor",
+  "name": "plugins",
+  "full_name": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "language": "TypeScript",
+  "stars_total": 20735,
+  "stars_today": 231,
+  "one_liner": "An official pack of ready-made add-ons for the Cursor AI coding editor that teach it specific team workflows, like code review rules or onboarding checklists.",
+  "buyer": "A engineering team lead at a mid-size company who wants Cursor configured to their team's exact standards without building it themselves.",
+  "business_use_cases": [
+    "A dev-tools consultant forks the 'cursor-team-kit' plugin pattern and sells custom versions tailored to a client's CI, review, and shipping process.",
+    "An agency builds and sells a niche plugin (e.g. for a specific framework) to that framework's community through the plugin marketplace.",
+    "A solo developer offers paid 'Cursor setup' sessions for teams, using these official plugins as the starting template."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Custom plugin development for a client's internal workflow",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Paid 1:1 or small-group Cursor setup/consulting sessions",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build one niche plugin for a framework or tool you know well, publish it to the marketplace this weekend, and use it as a lead magnet for paid setup work.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-01T12:20:00Z"
+}
