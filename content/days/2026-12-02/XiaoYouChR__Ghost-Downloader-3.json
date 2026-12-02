@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "owner": "XiaoYouChR",
+  "name": "Ghost-Downloader-3",
+  "full_name": "XiaoYouChR/Ghost-Downloader-3",
+  "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "description": "The only downloader you need. 下载器的集大成者。",
+  "language": "Python",
+  "stars_total": 23180,
+  "stars_today": 771,
+  "one_liner": "A fast, all-purpose download manager for grabbing files and videos off the internet, built to replace the dozen single-purpose downloader apps people juggle.",
+  "buyer": "A general power user who downloads a lot of files and videos and is tired of slow or ad-laden download tools — hard to point to a specific business buyer.",
+  "business_use_cases": [
+    "A freeware publisher bundles optional sponsor/proxy-service ads (as the project already does) for a small cut of referral revenue.",
+    "A tech reviewer or YouTuber reviews it as part of a 'best free downloader' roundup, earning affiliate revenue from the proxy sponsors shown in its README.",
+    "An IT support shop recommends and pre-installs it for clients as a free utility, as a goodwill/retention add-on rather than a revenue line."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Affiliate/referral revenue from sponsor proxy services bundled in or around the tool",
+      "revenue_model": "ads"
+    }
+  ],
+  "steal_this": "There isn't much of a standalone business here — honestly, this is a free consumer utility; the only real money is the sponsor-affiliate angle it already uses.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-02T12:10:00Z"
+}

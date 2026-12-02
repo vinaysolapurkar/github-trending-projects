@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "owner": "elementalsouls",
+  "name": "Claude-BugHunter",
+  "full_name": "elementalsouls/Claude-BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "language": "Python",
+  "stars_total": 32459,
+  "stars_today": 1593,
+  "one_liner": "A giant pre-packed cheat sheet of real-world hacking techniques that plugs into an AI coding assistant, so it can hunt for security holes in a website or app almost like a human penetration tester would.",
+  "buyer": "An independent bug-bounty hunter or a small security consultancy who wants to take on more paid audits without hiring more staff.",
+  "business_use_cases": [
+    "A freelance penetration tester uses it to triage a client's web app overnight and shows up the next morning with a drafted findings report instead of starting from scratch.",
+    "A boutique security consultancy bundles it into their standard engagement workflow so junior staff can cover more ground per billable hour.",
+    "A bug-bounty hunter runs it across their target list to flag likely vulnerability classes before spending manual hours confirming them."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid authorized penetration-testing engagements where this cuts prep and triage time",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A packaged 'AI-assisted audit' service tier sold by a security boutique at a lower price than fully manual audits",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "If you already do freelance security work, spend this weekend wiring this skill bundle into your existing client workflow and offer a cheaper 'AI-accelerated' first-pass audit tier.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-02T12:10:00Z"
+}

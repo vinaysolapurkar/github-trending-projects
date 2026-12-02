@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-02",
+  "owner": "google-labs-code",
+  "name": "stitch-skills",
+  "full_name": "google-labs-code/stitch-skills",
+  "url": "https://github.com/google-labs-code/stitch-skills",
+  "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+  "language": "TypeScript",
+  "stars_total": 15466,
+  "stars_today": 399,
+  "one_liner": "A pack of AI skills that teach coding assistants how to use Google's Stitch design tool, so an agent can design and build app screens instead of a human dragging boxes around.",
+  "buyer": "A freelance web/app designer or small agency already using Stitch who wants to deliver mockups and working front-ends faster.",
+  "business_use_cases": [
+    "A freelance designer uses it to go from a client brief straight to a working Stitch design and exported code in one sitting, taking on more clients per month.",
+    "A no-code agency adds 'AI-assisted Stitch builds' as a faster, cheaper tier of their design service.",
+    "A SaaS founder self-serves their own landing page and app screens instead of hiring a designer."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Faster, cheaper design-delivery packages for freelance/agency clients enabled by the speed-up",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Offer a 48-hour 'landing page design, done' package built entirely on Stitch plus these skills, priced below what a traditional designer would charge.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-02T12:10:00Z"
+}

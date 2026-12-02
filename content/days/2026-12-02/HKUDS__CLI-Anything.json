@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "owner": "HKUDS",
+  "name": "CLI-Anything",
+  "full_name": "HKUDS/CLI-Anything",
+  "url": "https://github.com/HKUDS/CLI-Anything",
+  "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+  "language": "Python",
+  "stars_total": 69708,
+  "stars_today": 578,
+  "one_liner": "A library of ready-made command-line \"remote controls\" so an AI assistant can operate ordinary software (design tools, note apps, media libraries) on your behalf, instead of you clicking through it by hand.",
+  "buyer": "A software vendor or power-user community that wants their desktop app to be usable by AI agents without building an API themselves.",
+  "business_use_cases": [
+    "A niche desktop-software maker (e.g. a music library tool) pays a contributor to build and maintain their CLI so their product shows up as agent-ready in the hub, driving adoption.",
+    "An automation consultant builds custom workflows for clients on top of existing community CLIs instead of writing every integration from scratch.",
+    "A power user publishes their own CLI for a popular niche tool and takes tips or sponsorships from the community that benefits from it."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid contract work building and maintaining a CLI for a specific vendor's software",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sponsorship/tips for maintaining a popular community CLI in the hub",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Pick one piece of software you use daily that has no CLI yet, build a minimal CLI-Anything-style wrapper for it this weekend, and submit it to the hub to claim first-mover visibility.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-02T12:10:00Z"
+}

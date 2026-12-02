@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "owner": "toeverything",
+  "name": "AFFiNE",
+  "full_name": "toeverything/AFFiNE",
+  "url": "https://github.com/toeverything/AFFiNE",
+  "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+  "language": "TypeScript",
+  "stars_total": 81518,
+  "stars_today": 466,
+  "one_liner": "A private, self-hosted all-in-one workspace that combines note-taking, whiteboards, and project planning, built as an alternative to Notion and Miro for people who don't want their data in someone else's cloud.",
+  "buyer": "A privacy-conscious small business or consultant who wants Notion/Miro-style tooling but refuses to put client data on a third party's servers.",
+  "business_use_cases": [
+    "A law firm or healthcare consultant self-hosts it internally so client notes and planning never leave their own infrastructure.",
+    "An IT consultant offers 'self-hosted Notion alternative setup' as a paid service to privacy-sensitive small businesses.",
+    "A team that already pays for both Notion and Miro switches to this single tool to cut two subscriptions down to one self-hosted instance."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid setup, hosting, and maintenance service for businesses that want it self-hosted but don't want to run it themselves",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "One-off migration consulting for teams moving off Notion/Miro",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Offer a flat-fee 'migrate your team from Notion to a self-hosted AFFiNE instance' package this weekend to privacy-conscious small businesses.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-02T12:10:00Z"
+}

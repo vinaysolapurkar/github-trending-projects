@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-02-001",
+  "date": "2026-12-02",
+  "repo_a": "mvanhorn/last30days-skill",
+  "repo_b": "cathrynlavery/diagram-design",
+  "title": "Trend Briefing, Illustrated",
+  "pitch": "last30days-skill pulls a grounded, sourced read on what's actually being said right now across Reddit, X, YouTube, HN and Polymarket for any topic. diagram-design turns a described structure into a clean, client-ready diagram instead of a rough auto-generated chart. Chain them into a weekly 'state of the niche' briefing: research what's really trending in a client's space, then render the shift (who's gaining attention, which narrative is rising, how sentiment moved) as a polished one-page diagram instead of a wall of bullet points. Sell it to marketing agencies and brand strategists as a paid weekly deliverable their own clients can forward straight to a CEO without reformatting.",
+  "why_now": "Both trended today because they remove a skill gap rather than a budget gap: one replaces a research analyst's manual trend-scan, the other replaces a designer's polish pass. Together they let a single freelancer package 'grounded research + boardroom-ready visual' as one weekly product, which previously took a small team to produce on a deadline."
+}

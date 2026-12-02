@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-02",
+  "owner": "mvanhorn",
+  "name": "last30days-skill",
+  "full_name": "mvanhorn/last30days-skill",
+  "url": "https://github.com/mvanhorn/last30days-skill",
+  "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+  "language": "Python",
+  "stars_total": 79270,
+  "stars_today": 691,
+  "one_liner": "An AI research assistant that reads what real people are actually saying right now across Reddit, X, YouTube, Hacker News and prediction markets, then gives you a grounded summary instead of a generic AI guess.",
+  "buyer": "A marketing agency or brand strategist who needs to know what's genuinely trending in a niche this week, not last year's SEO data.",
+  "business_use_cases": [
+    "A marketing agency sells 'what's trending in your niche this week' reports to small-business clients, generated with this tool.",
+    "A content creator uses it every Monday to pick which topics to cover based on real, sourced conversation volume instead of guessing.",
+    "A hedge fund or trader uses the Polymarket + social angle as a cheap sentiment-tracking signal for a niche market."
+  ],
+  "money_ideas": [
+    {
+      "idea": "A paid weekly trend-report subscription sold to small businesses or creators in a specific niche",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "One-off custom research reports sold to agencies or investors",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Pick one niche (fitness, parenting, SaaS), run this weekly, and sell a $20/month 'what's actually trending' newsletter to creators in that niche.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-02T12:10:00Z"
+}
