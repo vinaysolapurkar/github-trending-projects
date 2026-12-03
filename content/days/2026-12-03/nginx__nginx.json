@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "nginx",
+  "name": "nginx",
+  "full_name": "nginx/nginx",
+  "url": "https://github.com/nginx/nginx",
+  "description": "The official NGINX Open Source repository.",
+  "language": "C",
+  "stars_total": 34304,
+  "stars_today": 119,
+  "one_liner": "The web server software that quietly runs a huge share of the internet's websites and apps behind the scenes, handling traffic quickly and reliably.",
+  "buyer": "There isn't really a new buyer here: nginx is free, ubiquitous infrastructure already used by virtually every hosting provider and dev team, and nobody pays for the software itself.",
+  "business_use_cases": [
+    "A hosting company configures and tunes nginx as the backbone of every customer's website without ever mentioning it by name.",
+    "A DevOps consultant charges clients to audit and optimize their existing nginx configuration for speed and security.",
+    "A sysadmin offers a paid 'server hardening' service where a well-configured nginx setup is part of the deliverable."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid consulting to configure, tune, and secure nginx deployments for businesses",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A managed hosting company bundles pre-tuned nginx configs as part of a premium hosting tier",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer a flat-fee 'nginx speed & security audit' for small business websites — something most owners don't know they need until it breaks.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "openvinotoolkit",
+  "name": "openvino",
+  "full_name": "openvinotoolkit/openvino",
+  "url": "https://github.com/openvinotoolkit/openvino",
+  "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+  "language": "C++",
+  "stars_total": 13667,
+  "stars_today": 128,
+  "one_liner": "A toolkit that makes AI models run faster and cheaper on ordinary computer chips, instead of requiring expensive GPUs, so companies can deploy AI without pricey hardware.",
+  "buyer": "A hardware or software vendor building an AI-powered product for laptops, cameras, or edge devices who needs it to run fast without cloud GPU costs.",
+  "business_use_cases": [
+    "A smart-camera or IoT device maker runs AI detection models directly on the device instead of paying for cloud inference.",
+    "An ISV packages a desktop AI app (e.g. local photo tagging) that runs fast on ordinary laptops using this toolkit under the hood.",
+    "A systems integrator offers 'run your AI model on-prem, cheaper' migration services to companies currently paying for cloud GPU inference."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Consulting services helping companies migrate costly cloud-GPU inference workloads to optimized on-device inference",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Bundle optimized models into a paid SDK/plugin for a specific vertical, like retail cameras",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Take one popular open AI model, optimize it with this toolkit for a cheap mini-PC, and sell a '$300 local AI appliance' to small businesses that don't want a cloud bill.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

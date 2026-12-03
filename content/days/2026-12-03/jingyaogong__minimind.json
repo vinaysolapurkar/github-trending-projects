@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "jingyaogong",
+  "name": "minimind",
+  "full_name": "jingyaogong/minimind",
+  "url": "https://github.com/jingyaogong/minimind",
+  "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+  "language": "Python",
+  "stars_total": 75108,
+  "stars_today": 512,
+  "one_liner": "A recipe and code kit that lets anyone train a small, working AI language model from scratch on an ordinary computer in about two hours, instead of needing a research lab.",
+  "buyer": "A university instructor or corporate AI-training provider who wants a hands-on, cheap teaching exercise for 'how LLMs actually work.'",
+  "business_use_cases": [
+    "A coding bootcamp or university adds a paid 'build your own LLM' lab module using this as the curriculum backbone.",
+    "An AI-literacy trainer runs a corporate workshop where non-technical staff watch a model get trained live, to demystify AI.",
+    "A course creator builds a paid tutorial series walking through each training step for hobbyists who want hands-on ML experience."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a polished paid video course/workshop that walks through the repo step by step",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a hosted 'train it in the cloud, no GPU needed' version for a small fee per run",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Turn it into a paid weekend workshop called 'Build Your Own ChatGPT in an Afternoon' for curious non-engineers.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

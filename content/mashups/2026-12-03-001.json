@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-03-001",
+  "date": "2026-12-03",
+  "repo_a": "Tracer-Cloud/opensre",
+  "repo_b": "mjmirza/app-store-compliance",
+  "title": "The Release Guard That Catches Both Kinds of Rejection",
+  "pitch": "OpenSRE watches a CI run, figures out why it failed, and proposes a fix for a human to review. App Store Compliance Playbook encodes 128 known App Store and Google Play rejection patterns, privacy-manifest checks, and tracked regulatory deadlines as an automated pre-submission guard. Chain them into one CI/CD gate for mobile teams: before every build ships, the compliance guard runs as another check alongside the test suite, and OpenSRE's agent explains any rejection-prone change in plain language the same way it already explains a broken test. Package it as a managed 'ship with confidence' CI add-on for app studios, so a team catches both a broken build and a doomed submission in the same pipeline run, instead of finding out from Apple two weeks later.",
+  "why_now": "Both trended today because they attack the same shape of pain from two different angles: wasted engineering hours from pipelines that fail for unclear reasons, and wasted weeks from app store rejections that were knowable in advance. Mobile teams running CI/CD already have the exact hook point, the pipeline, where both checks can live together, so combining them turns two niche tools into one release-confidence product."
+}

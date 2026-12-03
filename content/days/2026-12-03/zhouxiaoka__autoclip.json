@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "zhouxiaoka",
+  "name": "autoclip",
+  "full_name": "zhouxiaoka/autoclip",
+  "url": "https://github.com/zhouxiaoka/autoclip",
+  "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+  "language": "Python",
+  "stars_total": 21353,
+  "stars_today": 702,
+  "one_liner": "A free, local tool that automatically turns long videos — podcasts, interviews, courses — into short, captioned clips ready to post on TikTok, Reels, and Shorts.",
+  "buyer": "A solo podcaster or content creator currently paying a monthly subscription for a tool like OpusClip, who wants the same result without the recurring cost.",
+  "business_use_cases": [
+    "A solo podcaster runs their weekly episode through it to auto-generate five short clips with captions for social media, replacing a paid subscription tool.",
+    "A video-editing freelancer offers 'unlimited short clips from your long-form video' as a flat-fee service built on top of the free tool.",
+    "A social media agency uses it internally to cut client turnaround time and costs on short-form content production."
+  ],
+  "money_ideas": [
+    {
+      "idea": "A freelance editor charges a flat per-episode fee to run, curate, and polish the auto-generated clips for creators",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "An agency uses it to increase margins on existing 'social clipping' retainer packages",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer podcasters a $99/episode 'we'll clip your whole show for TikTok and Reels' service, using this tool for the automated first pass.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

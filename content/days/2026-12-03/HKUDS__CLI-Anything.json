@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "HKUDS",
+  "name": "CLI-Anything",
+  "full_name": "HKUDS/CLI-Anything",
+  "url": "https://github.com/HKUDS/CLI-Anything",
+  "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+  "language": "Python",
+  "stars_total": 70270,
+  "stars_today": 588,
+  "one_liner": "A translator that takes any existing command-line tool and makes it something an AI agent can understand and operate, without the tool's maker having to rebuild it.",
+  "buyer": "A software vendor with an existing CLI product who wants AI agents to be able to use their tool without an engineering rewrite.",
+  "business_use_cases": [
+    "A DevOps tooling vendor plugs its existing CLI into this to instantly make it usable by AI coding agents, driving more agent-era signups.",
+    "A systems integrator offers a paid service converting a client's internal legacy CLI tools into 'agent-native' ones for internal AI automation.",
+    "The CLI-Hub marketplace charges tool publishers to list their agent-ready CLI wrappers to reach AI-agent builders."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Charge CLI tool vendors a listing/certification fee on CLI-Hub to be discoverable by agents",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Paid consulting to wrap a company's internal tools for agent use",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Pick five popular but agent-unfriendly CLIs, wrap them with this, and publish a 'top CLIs your AI agent can now use' directory that links back to the tools.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

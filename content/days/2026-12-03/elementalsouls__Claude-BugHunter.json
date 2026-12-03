@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "elementalsouls",
+  "name": "Claude-BugHunter",
+  "full_name": "elementalsouls/Claude-BugHunter",
+  "url": "https://github.com/elementalsouls/Claude-BugHunter",
+  "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+  "language": "Python",
+  "stars_total": 33839,
+  "stars_today": 1418,
+  "one_liner": "A pre-packaged library of hundreds of known hacking patterns that plugs into Claude Code, so it can spot common security bugs in an app faster and more thoroughly than a person checking by hand.",
+  "buyer": "An independent bug-bounty hunter or boutique pentest firm owner who wants to find more valid vulnerabilities per hour of billable engagement time.",
+  "business_use_cases": [
+    "A solo bug-bounty hunter runs it against a client's app to triage obvious vulnerability classes before spending manual hours on deep testing.",
+    "A boutique pentest shop standardizes attack checklists and report writing across junior testers using the same skill bundle.",
+    "A security training company packages it into a paid 'AI-assisted pentesting' course for aspiring bug-bounty hunters."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a 'pro' tier with more frequently updated vulnerability patterns and private disclosure data",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Offer a paid setup/customization service bundling it into a client's existing pentest workflow",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Package it as a ready-to-run VM 'pentest-in-a-box' and rent time-limited access to solo bug-bounty hunters by the week.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

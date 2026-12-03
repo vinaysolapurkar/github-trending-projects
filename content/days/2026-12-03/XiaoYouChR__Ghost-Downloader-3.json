@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "XiaoYouChR",
+  "name": "Ghost-Downloader-3",
+  "full_name": "XiaoYouChR/Ghost-Downloader-3",
+  "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
+  "description": "The only downloader you need. 下载器的集大成者。",
+  "language": "Python",
+  "stars_total": 23988,
+  "stars_today": 834,
+  "one_liner": "A fast, all-in-one download manager app for grabbing files, videos, and other content off the internet.",
+  "buyer": "Honestly, mostly individual power users who download a lot of files — there's no clear specific business buyer here, it's a free consumer utility.",
+  "business_use_cases": [
+    "A power user replaces several paid download-manager subscriptions with this free tool for personal file and video downloads.",
+    "A small IT shop bundles it, as a free open tool, into a 'set up your new PC' service package for non-technical clients.",
+    "An affiliate blogger writes 'best free download managers' content featuring it to drive traffic to sponsor links."
+  ],
+  "money_ideas": [
+    {
+      "idea": "An affiliate content site earns ad/affiliate revenue reviewing it alongside other download tools",
+      "revenue_model": "ads"
+    },
+    {
+      "idea": "A PC-setup service bundles it for free as part of a paid 'new computer setup' gig",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Add it to a 'new PC starter pack' checklist sold to non-technical clients setting up a computer.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

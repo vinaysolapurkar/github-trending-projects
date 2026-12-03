@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "cathrynlavery",
+  "name": "diagram-design",
+  "full_name": "cathrynlavery/diagram-design",
+  "url": "https://github.com/cathrynlavery/diagram-design",
+  "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+  "language": "HTML",
+  "stars_total": 78270,
+  "stars_today": 761,
+  "one_liner": "A tool that turns a rough description of a process or structure into a polished, good-looking diagram automatically, without needing a designer.",
+  "buyer": "A startup founder or marketing/ops person who needs clean, professional-looking diagrams for pitch decks or client reports but can't afford a designer.",
+  "business_use_cases": [
+    "A startup founder generates clean architecture or process diagrams for an investor deck without hiring a designer.",
+    "A management consultant produces client-ready visuals for every engagement deliverable in-house instead of outsourcing design.",
+    "A content agency offers 'diagram as a service' add-ons to blog or report clients who want visual explainers."
+  ],
+  "money_ideas": [
+    {
+      "idea": "A freelancer offers a flat-fee 'turn your messy notes into a client-ready diagram' service built on top of this tool",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "An agency bundles diagram generation into a monthly content/reporting retainer",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer a $49 'polish your pitch deck diagrams this weekend' service to startup founders prepping for investor meetings.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

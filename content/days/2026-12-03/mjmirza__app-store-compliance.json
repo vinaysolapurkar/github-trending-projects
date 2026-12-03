@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "mjmirza",
+  "name": "app-store-compliance",
+  "full_name": "mjmirza/app-store-compliance",
+  "url": "https://github.com/mjmirza/app-store-compliance",
+  "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+  "language": "Shell",
+  "stars_total": 10793,
+  "stars_today": 399,
+  "one_liner": "A checklist and automated guard that catches the common reasons Apple and Google reject apps before you submit, so you don't waste a review cycle.",
+  "buyer": "A solo mobile app developer or small app studio who can't afford a dedicated compliance reviewer and loses time to app store rejections.",
+  "business_use_cases": [
+    "A solo indie app developer runs the pre-submission guard before every release to catch privacy-manifest and compliance issues before Apple does.",
+    "A small app agency adds it to their release checklist for every client app, reducing costly rejection-and-resubmit cycles.",
+    "A compliance consultant uses the documented rejection patterns as the backbone of a paid 'app store readiness audit' service."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a paid 'pre-launch compliance audit' service for app studios using this as the core methodology",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A hosted dashboard version that tracks regulatory deadlines (EU AI Act, DSA, COPPA) per app for a monthly fee",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Sell a flat $199 'will my app get rejected?' audit to solo app developers the week before they submit.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

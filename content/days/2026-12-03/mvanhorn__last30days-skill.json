@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "mvanhorn",
+  "name": "last30days-skill",
+  "full_name": "mvanhorn/last30days-skill",
+  "url": "https://github.com/mvanhorn/last30days-skill",
+  "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+  "language": "Python",
+  "stars_total": 79943,
+  "stars_today": 687,
+  "one_liner": "An AI research assistant that reads what real people are actually saying right now across Reddit, X, YouTube, TikTok and other sites about any topic, and summarizes it for you.",
+  "buyer": "A marketing agency or brand strategist who needs a fast, grounded read on what's trending in a client's niche without manually scrolling every platform.",
+  "business_use_cases": [
+    "A marketing agency runs it weekly to brief clients on what's actually being said about their brand or competitors across social platforms.",
+    "A trader or analyst uses it to gauge real-time sentiment shifts, including prediction markets, before making a call.",
+    "A content creator uses it to find genuinely trending conversation topics to build videos or posts around, instead of guessing."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a weekly 'state of the niche' briefing report to marketing agencies and brand teams, built on top of it",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Offer it as a paid add-on inside a social-media management tool",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Package a $99/month 'what's actually trending in your niche this week' email briefing for small business marketers.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

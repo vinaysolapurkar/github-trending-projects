@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "toeverything",
+  "name": "AFFiNE",
+  "full_name": "toeverything/AFFiNE",
+  "url": "https://github.com/toeverything/AFFiNE",
+  "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+  "language": "TypeScript",
+  "stars_total": 81945,
+  "stars_today": 448,
+  "one_liner": "A free, privacy-focused alternative to Notion and Miro that lets you write notes, plan projects, and draw diagrams all in one app you fully control.",
+  "buyer": "A privacy-conscious small business or professional who doesn't want their notes and planning data stored on someone else's cloud servers.",
+  "business_use_cases": [
+    "A small law firm or healthcare practice adopts it for internal planning docs where client-data privacy rules out Notion's cloud.",
+    "A self-hosting-focused IT consultant offers 'deploy and manage AFFiNE for your team' as a paid service for privacy-conscious clients.",
+    "A productivity coach builds and sells a paid template pack (project planning, goal tracking) designed specifically for AFFiNE."
+  ],
+  "money_ideas": [
+    {
+      "idea": "A consultant charges a setup/hosting fee to deploy and maintain a self-hosted AFFiNE instance for small businesses",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sell a library of premium AFFiNE templates, like project trackers and OKR boards, to professionals",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build and sell a $29 'privacy-first team OS' template pack for AFFiNE, aimed at small agencies switching off Notion.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}

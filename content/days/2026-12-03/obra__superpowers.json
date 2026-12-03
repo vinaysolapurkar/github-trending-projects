@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-03",
+  "owner": "obra",
+  "name": "superpowers",
+  "full_name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars_total": 331862,
+  "stars_today": 906,
+  "one_liner": "A rulebook and toolkit that makes AI coding assistants follow a disciplined, repeatable development process instead of writing sloppy, inconsistent code.",
+  "buyer": "A CTO or engineering lead at a small startup who wants AI coding agents to follow consistent practices across the whole team without hiring a process consultant.",
+  "business_use_cases": [
+    "A startup CTO installs it across the team's coding agents so every AI-generated pull request follows the same spec-first, tested workflow.",
+    "A dev-tools consultancy sells 'AI coding agent setup' services to clients, using this framework as the backbone.",
+    "An engineering bootcamp teaches it as the 'right way' to work with AI coding agents, selling it as part of a certification course."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid consulting (the repo's own 'Commercial Services' section) to set this methodology up for a company's whole engineering org",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A hosted dashboard that tracks how well teams follow the methodology across their repos",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer a one-day paid 'AI coding agent audit' where you install this methodology for a startup's dev team and show a measurable before/after in code quality.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-03T12:09:10.317Z"
+}
