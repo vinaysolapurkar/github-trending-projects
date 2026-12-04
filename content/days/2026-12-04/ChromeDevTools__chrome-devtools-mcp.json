@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "owner": "ChromeDevTools",
+  "name": "chrome-devtools-mcp",
+  "full_name": "ChromeDevTools/chrome-devtools-mcp",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "description": "Chrome DevTools for coding agents",
+  "language": "TypeScript",
+  "stars_total": 60444,
+  "stars_today": 156,
+  "one_liner": "A bridge that lets an AI coding assistant open a real Chrome browser, click around, take screenshots, and read performance and error data, so the AI can debug a website like a human developer would.",
+  "buyer": "A web agency or solo frontend developer who wants their AI coding assistant to actually test and debug the website it just built, instead of guessing whether it works.",
+  "business_use_cases": [
+    "A web dev agency wires this into their AI coding workflow so the AI auto-verifies that a client's site renders and loads fast before the agency ships it.",
+    "A QA-as-a-service freelancer offers 'AI-automated browser testing setup' for small SaaS teams that have no dedicated QA engineer.",
+    "A performance consultancy uses it to let an AI agent triage and report Core Web Vitals issues across a portfolio of client sites."
+  ],
+  "money_ideas": [
+    { "idea": "Freelance or consulting service setting up AI-driven browser QA pipelines for small dev teams", "revenue_model": "one-off" },
+    { "idea": "A productized monthly 'AI website health check' subscription built on top of this tool", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build a one-page 'AI Website Doctor' service: point it at a client's URL, let an AI agent run through DevTools MCP, and deliver a plain-English bug and slow-page report for $99.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-04T12:06:10.000Z"
+}

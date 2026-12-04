@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "owner": "ravindu644",
+  "name": "Droidspaces-OSS",
+  "full_name": "ravindu644/Droidspaces-OSS",
+  "url": "https://github.com/ravindu644/Droidspaces-OSS",
+  "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+  "language": "Kotlin",
+  "stars_total": 2877,
+  "stars_today": 134,
+  "one_liner": "An app that turns a rooted Android phone into a real Linux computer, letting you run full desktop Linux distributions directly on your phone.",
+  "buyer": "A power-user developer or hobbyist who wants a portable Linux dev environment on their phone instead of carrying a laptop — a narrow, technical audience.",
+  "business_use_cases": [
+    "A phone refurbisher sells 'pocket Linux workstation' phones pre-configured with Droidspaces for developers and makers.",
+    "A tech educator creates a paid course on turning old Android phones into cheap Linux dev boxes for students in lower-income regions.",
+    "A niche hardware shop sells docking kits bundled with a Droidspaces setup for 'phone as your only computer' enthusiasts."
+  ],
+  "money_ideas": [
+    { "idea": "Pre-configured refurbished phones sold as portable Linux dev kits", "revenue_model": "one-off" },
+    { "idea": "Paid setup and support service for non-technical users who want it configured for them", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Buy a batch of cheap used, root-friendly phones, pre-install Droidspaces with a dev distro, and sell them as an '$80 pocket Linux PC' for students.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-04T12:06:10.000Z"
+}

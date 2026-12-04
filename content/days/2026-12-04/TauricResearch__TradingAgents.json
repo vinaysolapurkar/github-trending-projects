@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "owner": "TauricResearch",
+  "name": "TradingAgents",
+  "full_name": "TauricResearch/TradingAgents",
+  "url": "https://github.com/TauricResearch/TradingAgents",
+  "description": "TradingAgents: Towards Agentic Finance Research",
+  "language": "TypeScript",
+  "stars_total": 124731,
+  "stars_today": 212,
+  "one_liner": "A team of AI research assistants that read company filings, market news, and charts to answer investing questions and write cited research reports, like having a junior Wall Street analyst on call.",
+  "buyer": "An independent retail investor or a small registered investment advisor who can't afford a Bloomberg Terminal or a research team, but wants institutional-style analysis before making a trade.",
+  "business_use_cases": [
+    "A small RIA uses it to generate first-draft equity research notes for clients, cutting hours off manual analysis work.",
+    "A finance content creator uses it to generate data-backed, source-cited scripts for 'is this stock a buy?' videos.",
+    "A fintech newsletter automates a daily 'market brief' section using the tool's macro and sector summaries, saving an analyst's salary."
+  ],
+  "money_ideas": [
+    { "idea": "A paid newsletter that packages its daily, cited research briefs for retail investors", "revenue_model": "subscription" },
+    { "idea": "White-labeled research-report generation sold to small RIAs and wealth managers", "revenue_model": "usage" }
+  ],
+  "steal_this": "Launch a $9/month 'AI analyst' newsletter: run this each morning on five watchlist stocks and publish a cited, plain-English summary. Flag clearly that it is research, not financial advice.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-04T12:06:10.000Z"
+}

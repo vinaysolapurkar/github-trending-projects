@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-04-001",
+  "date": "2026-12-04",
+  "repo_a": "TauricResearch/TradingAgents",
+  "repo_b": "andrewyng/openworker",
+  "title": "The Compliance-Safe Robo-Analyst",
+  "pitch": "Wealth managers and small RIAs want AI equity research, but compliance rules often forbid sending client portfolio data to a black-box cloud agent. Wrap TradingAgents' finance-research agents inside OpenWorker's governed desktop harness, with approvals, an audit trail, and sandboxed actions, so every data pull and trade idea is logged and human-approved before it reaches a client. Sell it as an on-premise 'AI research associate' to boutique RIAs who are currently locked out of cloud AI research tools by their own compliance department.",
+  "why_now": "A finance-research agent and a governed, locally-run AI coworker both trended on the same day, and pairing them solves the exact compliance objection that is blocking most small RIAs from adopting AI research tools today."
+}

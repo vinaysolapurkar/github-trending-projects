@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "owner": "bitcoin",
+  "name": "bitcoin",
+  "full_name": "bitcoin/bitcoin",
+  "url": "https://github.com/bitcoin/bitcoin",
+  "description": "Bitcoin Core integration/staging tree",
+  "language": "C++",
+  "stars_total": 90867,
+  "stars_today": 47,
+  "one_liner": "The actual software that runs the Bitcoin network — the program that checks and relays Bitcoin transactions around the world.",
+  "buyer": "There's no direct consumer buyer for the raw software; the real market is Bitcoin-adjacent businesses (exchanges, custodians, payment processors) that need someone to run and maintain nodes on their behalf.",
+  "business_use_cases": [
+    "A hosting company sells 'managed Bitcoin node as a service' to businesses that need their own node but don't want to run the server themselves.",
+    "A consultancy helps payment processors integrate Bitcoin acceptance using a self-hosted, audited node setup.",
+    "An educator sells a course on running and securing a personal Bitcoin full node for privacy-conscious enthusiasts."
+  ],
+  "money_ideas": [
+    { "idea": "Managed Bitcoin node hosting for businesses and developers who don't want to self-host", "revenue_model": "subscription" },
+    { "idea": "Paid consulting for companies adding Bitcoin payment support", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Spin up a simple 'rent-a-node' service: host pruned Bitcoin nodes on cheap VPSes and rent RPC access to small crypto apps that can't afford to run their own.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-04T12:06:10.000Z"
+}

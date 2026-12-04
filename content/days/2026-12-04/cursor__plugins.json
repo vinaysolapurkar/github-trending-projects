@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "owner": "cursor",
+  "name": "plugins",
+  "full_name": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "language": "TypeScript",
+  "stars_total": 21518,
+  "stars_today": 279,
+  "one_liner": "An official directory of plug-ins that connect the Cursor AI coding assistant to other software, like an app store of integrations for an AI coding tool.",
+  "buyer": "A dev-tools SaaS company that wants its product integrated into AI coding tools so developers naturally reach for it while coding.",
+  "business_use_cases": [
+    "A dev-tools SaaS, such as a database, monitoring, or CI company, publishes a plugin here so Cursor users discover and use its product directly from their coding agent.",
+    "A freelance developer takes paid contract work building custom Cursor plugins for companies wiring their internal tools into coding agents.",
+    "An agency packages and maintains a bundle of complementary dev-tool plugins for teams standardizing on Cursor, selling setup and support."
+  ],
+  "money_ideas": [
+    { "idea": "Paid freelance or contract work building custom plugins for companies adopting Cursor", "revenue_model": "one-off" },
+    { "idea": "Treating plugin development as a growth and acquisition channel for an existing SaaS rather than a direct revenue line", "revenue_model": "ads" }
+  ],
+  "steal_this": "Offer small dev-tool startups a paid 'get listed as an official Cursor plugin' packaging service, since most don't have spare engineering time to build and maintain one.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-04T12:06:10.000Z"
+}

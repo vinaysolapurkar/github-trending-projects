@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 338939,
+  "stars_today": 743,
+  "one_liner": "A set of ready-made instruction packs that make an AI coding assistant act more like a disciplined senior engineer instead of an over-eager junior who overbuilds everything.",
+  "buyer": "A solo indie SaaS developer who codes with Claude Code or Cursor and is tired of the AI producing bloated, hard-to-maintain code without a senior engineer around to rein it in.",
+  "business_use_cases": [
+    "A dev-tools YouTuber or bootcamp packages these skills into a paid 'AI pair-programming starter kit' course aimed at junior engineers.",
+    "A freelance 'AI agent consultant' installs and customizes these skills for client engineering teams adopting Claude Code, charging a flat setup fee.",
+    "The author's own newsletter audience (already ~60,000 devs) becomes the top-of-funnel for a paid community or advanced skill pack."
+  ],
+  "money_ideas": [
+    { "idea": "Paid workshops teaching engineering teams how to adopt and customize these skills", "revenue_model": "one-off" },
+    { "idea": "A premium newsletter or community for updates and advanced, non-public skill packs", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package a 3-skill 'AI coding starter kit' with a 1-hour walkthrough video and sell it to indie hackers for $49.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-04T12:06:10.000Z"
+}

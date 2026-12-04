@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "owner": "Universidade-Livre",
+  "name": "ciencia-da-computacao",
+  "full_name": "Universidade-Livre/ciencia-da-computacao",
+  "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+  "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+  "language": null,
+  "stars_total": 21197,
+  "stars_today": 58,
+  "one_liner": "A free, community-curated roadmap of online courses that teaches you computer science from scratch, entirely in Portuguese.",
+  "buyer": "There isn't really a direct paying buyer; it's a free, volunteer-run reading list, so the closest business angle is organizations that serve Brazilian learners who follow it.",
+  "business_use_cases": [
+    "A Brazilian coding bootcamp uses the curriculum as free top-of-funnel content, then upsells paid mentorship or job-placement services.",
+    "A tutoring marketplace recruits tutors to offer paid 1:1 help for learners following this free curriculum.",
+    "A YouTuber builds a paid Portuguese-language 'study group' community around following this roadmap together."
+  ],
+  "money_ideas": [
+    { "idea": "Paid mentorship or tutoring layered on top of the free self-study curriculum", "revenue_model": "subscription" },
+    { "idea": "Sponsored or affiliate placement of paid courses alongside the free ones", "revenue_model": "ads" }
+  ],
+  "steal_this": "Launch a $15/month cohort-based accountability group for people following this free roadmap, with weekly check-ins and a Discord.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-04T12:06:10.000Z"
+}

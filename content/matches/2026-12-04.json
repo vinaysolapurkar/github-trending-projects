@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-04",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing today edits or automates short-form video; we'll notify when it trends." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography tool trended today." },
+    { "problem_id": "p003", "repo": "cursor/plugins", "why": "Its Continual Learning plugin writes incremental memory updates to AGENTS.md so a coding agent keeps project context between sessions.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "These skills are built specifically to stop coding agents from producing bloated, over-engineered code by enforcing leaner, more deliberate workflows.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No PDF or research-organization tool trended today." },
+    { "problem_id": "p006", "repo": null, "why": "Nothing today generates visuals or footage for explainer content." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tool trended today." },
+    { "problem_id": "p008", "repo": "andrewyng/openworker", "why": "OpenWorker can run entirely on local models via Ollama with governed approvals, letting a firm keep an AI assistant that never sends client data to the cloud.", "confidence": "medium" },
+    { "problem_id": "p009", "repo": null, "why": "No blog-to-video narration tool trended today." },
+    { "problem_id": "p010", "repo": null, "why": "Nothing today is a self-owned notes app; Infisical is about secrets, not notes." },
+    { "problem_id": "p011", "repo": null, "why": "Nothing today is specifically built to map or explain an existing legacy codebase." },
+    { "problem_id": "p012", "repo": "andrewyng/openworker", "why": "The OpenWorker Harness SDK is built so a developer can stand up an agentic app without building the agent loop, tool-calling, or approval system from scratch.", "confidence": "high" },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant inventory tool trended today." }
+  ]
+}

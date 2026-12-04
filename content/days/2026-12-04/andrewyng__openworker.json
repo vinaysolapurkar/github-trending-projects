@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-04",
+  "owner": "andrewyng",
+  "name": "openworker",
+  "full_name": "andrewyng/openworker",
+  "url": "https://github.com/andrewyng/openworker",
+  "description": "",
+  "language": "Python",
+  "stars_total": 20180,
+  "stars_today": 291,
+  "one_liner": "A desktop 'AI coworker' app that can read your files, research topics, write documents, and review code for you — like hiring a junior assistant who lives on your computer.",
+  "buyer": "A small business owner or solo consultant, like an independent accountant or marketing freelancer, who needs routine research and admin work done but can't afford a human assistant.",
+  "business_use_cases": [
+    "A bookkeeping freelancer uses it to draft client reports and organize scanned receipts automatically each week.",
+    "A one-person marketing agency schedules it to generate weekly competitor-research briefs and social copy drafts.",
+    "A security consultant uses the built-in security coworker to triage scans and investigate incidents for small clients who can't afford a SOC."
+  ],
+  "money_ideas": [
+    { "idea": "Niche-specific 'coworker' packages (a security-review coworker, a bookkeeping coworker) sold to small businesses as a monthly service", "revenue_model": "subscription" },
+    { "idea": "White-labeled setup-as-a-service for agencies wanting to resell an AI coworker to their clients", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Pick one repeatable task, like a weekly competitor-pricing report for a specific local-business niche, configure OpenWorker to do it on a schedule, and sell it as a $99/month 'set and forget' service.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-04T12:06:10.000Z"
+}
