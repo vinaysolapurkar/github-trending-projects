@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "Niko1221",
+  "name": "Strata",
+  "full_name": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "language": "C++",
+  "stars_total": 51439,
+  "stars_today": 787,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A free app that lets anyone run a private AI chatbot, coding assistant, or image generator on their own computer, with no account, subscription, or internet connection required.",
+  "buyer": "A privacy-conscious professional (therapist, lawyer, consultant) or small business owner who wants AI help but is nervous about sending sensitive client information to a cloud AI provider.",
+  "business_use_cases": [
+    "A solo therapist uses a locally-run chatbot built on Strata to draft session notes without sending client details to any cloud service.",
+    "A small law firm deploys Strata on office machines so paralegals get AI drafting help without client documents ever leaving the building.",
+    "A reseller packages pre-configured 'privacy-first AI workstations' (a mini PC + Strata + a curated model) and sells them to privacy-sensitive small businesses."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell pre-configured 'private AI in a box' hardware bundles to privacy-sensitive professionals (therapists, lawyers, consultants)",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Paid setup and training service: install, configure, and train staff at a small firm on a local-only AI workflow",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build and sell a 'privacy-first AI workstation' \u2014 a cheap mini PC preloaded with Strata and a good local model \u2014 targeted at therapists and small law firms who can't legally use cloud AI with client data.",
+  "opportunity_rating": 4
+}

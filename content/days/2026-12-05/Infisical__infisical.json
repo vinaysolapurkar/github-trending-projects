@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "Infisical",
+  "name": "infisical",
+  "full_name": "Infisical/infisical",
+  "url": "https://github.com/Infisical/infisical",
+  "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+  "language": "TypeScript",
+  "stars_total": 31598,
+  "stars_today": 513,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A control panel for safely storing and managing a company's passwords, API keys, and certificates, so engineers stop hardcoding secrets into code or pasting them in Slack.",
+  "buyer": "An engineering lead or CTO at a 10-200 person startup who has outgrown ad-hoc secret sharing and needs a real system before an audit or a leaked-key incident forces one.",
+  "business_use_cases": [
+    "A startup self-hosts Infisical to satisfy a SOC 2 audit requirement around secrets management without buying an expensive enterprise vault product.",
+    "A managed-DevOps consultancy sells 'secrets management setup' as a fixed-price onboarding package built on Infisical's self-hosted edition.",
+    "An MSP bundles secret scanning, rotation, and access policies into its security-as-a-service offering for small clients who can't hire a security engineer."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid implementation or managed-hosting service for companies that want Infisical without the operational burden of self-hosting it",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Fixed-price 'audit-ready in two weeks' packages built around configuring Infisical plus a rotation policy",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Offer fixed-price 'secrets audit + Infisical setup in one week' packages to Series A startups prepping for their first security review.",
+  "opportunity_rating": 3
+}

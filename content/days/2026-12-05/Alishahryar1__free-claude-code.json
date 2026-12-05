@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "owner": "Alishahryar1",
+  "name": "free-claude-code",
+  "full_name": "Alishahryar1/free-claude-code",
+  "url": "https://github.com/Alishahryar1/free-claude-code",
+  "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+  "language": "Python",
+  "stars_total": 76861,
+  "stars_today": 388,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A tool that tries to let people use paid AI coding assistants like Claude Code for free by routing around the usual sign-up and payment process.",
+  "buyer": "Nobody should be building a legitimate business on this. It exists to get around the terms of service of AI providers, and any business built on top inherits that risk.",
+  "business_use_cases": [
+    "No defensible business use case: this is explicitly about circumventing paid tiers and terms of service of multiple AI vendors, which is the opposite of a sustainable asset to build a company on.",
+    "The only 'use case' that exists today is individual hobbyists avoiding subscription costs, which is not a business, it's a liability."
+  ],
+  "money_ideas": [
+    {
+      "idea": "None recommended. This tool works by circumventing the terms of service of AI providers (Anthropic, OpenAI, etc.); building a paid product on top risks account bans, API shutoffs, and possible legal exposure for you and your customers.",
+      "revenue_model": "n/a"
+    }
+  ],
+  "steal_this": "Don't build on this. If the underlying need is 'AI coding is too expensive for hobbyists,' the honest answer is to use a provider's actual free tier or a genuinely open local model (see Strata or Unsloth above), not a ToS workaround.",
+  "opportunity_rating": 1
+}

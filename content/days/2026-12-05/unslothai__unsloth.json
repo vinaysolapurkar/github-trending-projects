@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "unslothai",
+  "name": "unsloth",
+  "full_name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "language": "Python",
+  "stars_total": 80966,
+  "stars_today": 175,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A desktop app that lets anyone download, run, and fine-tune AI chatbots and image generators on their own computer, without writing any code.",
+  "buyer": "A technical founder or ML hobbyist who wants to customize an open-source AI model on their own data without paying for cloud GPU time or learning a training framework.",
+  "business_use_cases": [
+    "A niche SaaS founder fine-tunes a small open model on their own support tickets to build a cheap, private customer-support bot instead of paying for GPT API calls at scale.",
+    "A freelance ML consultant offers 'custom chatbot fine-tuning in a weekend' packages to small businesses, using Unsloth's desktop app to avoid cloud training costs.",
+    "An art studio fine-tunes a local diffusion model on its own back-catalog of artwork to generate on-brand assets without sending proprietary art to a cloud API."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Freelance/consulting service: fine-tune a client's own small model on their data for a flat fee",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sell pre-fine-tuned, niche-specific model packs (e.g. 'legal contract summarizer') built with the desktop app",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Offer a flat-fee 'fine-tune your own support bot this weekend' service aimed at small e-commerce shops drowning in repetitive support tickets.",
+  "opportunity_rating": 3
+}

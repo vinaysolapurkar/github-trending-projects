@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "VoltAgent",
+  "name": "awesome-design-md",
+  "full_name": "VoltAgent/awesome-design-md",
+  "url": "https://github.com/VoltAgent/awesome-design-md",
+  "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+  "language": null,
+  "stars_total": 134006,
+  "stars_today": 687,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A library of files describing how popular, polished websites are designed (fonts, spacing, colors), so an AI coding tool can copy that professional look when building a new site.",
+  "buyer": "A solo founder or small agency without an in-house designer who needs their AI-built app or landing page to look professionally designed instead of generic, and wants a shortcut to a specific aesthetic.",
+  "business_use_cases": [
+    "A no-code/AI-app-builder freelancer drops the right DESIGN.md file into a client project so the AI-generated UI matches a specific premium aesthetic the client references (e.g. 'make it look like Linear').",
+    "An agency sells 'AI landing page in a day' packages, using curated DESIGN.md files to guarantee the output looks designed rather than templated.",
+    "A SaaS boilerplate seller bundles a curated set of DESIGN.md files as a premium add-on for buyers who want their MVP to not look like every other AI-generated app."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a premium, curated pack of DESIGN.md files (beyond the free community ones) targeting specific verticals (fintech, consumer app, developer tool)",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "'AI landing page in a day' agency service that leans on these files to guarantee a specific premium look",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Curate and sell a small paid pack of 10 extra-polished DESIGN.md files for a specific niche (e.g. 'B2B fintech dashboards') that isn't already covered by the free collection.",
+  "opportunity_rating": 3
+}

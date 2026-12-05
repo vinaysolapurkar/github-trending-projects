@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 339998,
+  "stars_today": 1117,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A free collection of instruction files that make AI coding assistants write more careful, less bloated code, instead of just letting the AI improvise.",
+  "buyer": "This is a free, open developer resource, not something most people would pay for directly \u2014 the realistic buyer is a dev-tools newsletter or course business monetizing the audience around it, not an end customer paying for the skills themselves.",
+  "business_use_cases": [
+    "A paid newsletter/course author (as the creator already does) uses the free repo as a funnel into paid deep-dive courses on disciplined AI-assisted engineering.",
+    "A dev-tools consultancy offers a paid 'audit and install' service that configures these skills plus custom house rules for a client's engineering team.",
+    "A platform like skills.sh builds a discovery/marketplace business around hosting and surfacing repos like this one."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Use the free, popular repo as a lead magnet into paid courses or a newsletter with sponsorships",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Paid 'skills audit and install' consulting for engineering teams who want this configured and extended with house-specific rules",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is honestly a marketing/community asset more than a standalone business \u2014 the real play is a paid newsletter or short course on disciplined AI-assisted engineering, using the repo as free distribution.",
+  "opportunity_rating": 2
+}

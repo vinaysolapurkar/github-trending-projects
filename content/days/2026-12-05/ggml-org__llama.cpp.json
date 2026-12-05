@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "ggml-org",
+  "name": "llama.cpp",
+  "full_name": "ggml-org/llama.cpp",
+  "url": "https://github.com/ggml-org/llama.cpp",
+  "description": "LLM inference in C/C++",
+  "language": "C++",
+  "stars_total": 137398,
+  "stars_today": 169,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "The core engine that lets AI chatbots run efficiently on ordinary computers and phones instead of requiring expensive cloud servers.",
+  "buyer": "A software company building an AI feature into their product who wants to run it on-device or cheaply, rather than paying per-token to a cloud AI provider \u2014 this is infrastructure for developers, not an end-user product.",
+  "business_use_cases": [
+    "A mobile app adds an offline AI assistant feature by embedding llama.cpp instead of calling a cloud API, cutting both cost and latency.",
+    "An embedded-devices company (smart cameras, kiosks, industrial sensors) ships on-device AI features without needing internet connectivity or ongoing API fees.",
+    "A cost-sensitive SaaS replaces expensive cloud LLM calls for simple internal tasks (tagging, summarizing) with a self-hosted llama.cpp server to cut margins-eating API bills."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Consulting/integration service: embed on-device AI into a client's existing mobile or embedded product using llama.cpp",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Managed self-hosted inference hosting for cost-sensitive SaaS companies wanting to cut cloud LLM API bills",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Offer a 'cut your OpenAI bill in half' audit-and-migration service for small SaaS companies doing simple, high-volume LLM tasks that don't need a frontier model.",
+  "opportunity_rating": 3
+}

@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-05-001",
+  "date": "2026-12-05",
+  "repo_a": "ArnasDon/wacrm",
+  "repo_b": "VoltAgent/awesome-design-md",
+  "title": "White-Label WhatsApp CRM, Styled in Minutes",
+  "pitch": "wacrm gives any small business a working WhatsApp sales inbox and pipeline, but a self-hosted open-source tool out of the box looks like a developer built it over a weekend — which is exactly the kind of thing that makes a shop owner distrust it. Feed wacrm's codebase into an AI coding agent along with a DESIGN.md file from VoltAgent's collection (pick one matching the client's brand vibe, e.g. a clean fintech look for a jewelry boutique or a warm consumer look for a cafe), and you can re-skin the CRM to look like a $20k custom build in under an hour. A freelance developer or small agency can then fork-brand-resell wacrm instance after instance for different local clients, each with a distinct, polished look, without hiring a designer for every deal.",
+  "why_now": "wacrm (a real, sellable WhatsApp CRM template) and awesome-design-md (a library of ready-made premium looks for AI coding agents) both trended today, and together they remove the single biggest objection small-business buyers have to a self-hosted tool: that it looks unfinished."
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "ChromeDevTools",
+  "name": "chrome-devtools-mcp",
+  "full_name": "ChromeDevTools/chrome-devtools-mcp",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "description": "Chrome DevTools for coding agents",
+  "language": "TypeScript",
+  "stars_total": 60777,
+  "stars_today": 346,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A tool that lets an AI coding assistant actually open, click around in, and inspect a real Chrome browser \u2014 so it can test a website the way a human QA tester would.",
+  "buyer": "A startup founder or small agency who needs website QA testing done but can't afford a dedicated QA engineer, and wants an AI assistant to catch broken buttons and layout bugs before a release.",
+  "business_use_cases": [
+    "A small agency offers 'AI-assisted QA testing' as a cheap add-on to web development contracts, using this tool to let their coding agent click through a client site and flag bugs before launch.",
+    "A solo SaaS founder sets up automated pre-release checks where an AI agent browses the live site after every deploy and reports anything broken, replacing a manual QA pass.",
+    "A testing-as-a-service startup builds a product around this MCP server, offering 'AI QA testing' subscriptions to small dev teams without in-house QA."
+  ],
+  "money_ideas": [
+    {
+      "idea": "AI-assisted QA testing retainer for small dev shops and agencies who don't have a dedicated QA engineer",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "One-off 'pre-launch bug sweep' service for startups about to ship a new site or feature",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Offer a flat-fee 'AI pre-launch QA sweep' \u2014 point the agent at a client's staging site before every release and hand them a bug report, for less than hiring a QA contractor.",
+  "opportunity_rating": 4
+}

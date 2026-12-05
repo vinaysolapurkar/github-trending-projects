@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "bitcoin",
+  "name": "bitcoin",
+  "full_name": "bitcoin/bitcoin",
+  "url": "https://github.com/bitcoin/bitcoin",
+  "description": "Bitcoin Core integration/staging tree",
+  "language": "C++",
+  "stars_total": 91167,
+  "stars_today": 309,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "The core software that runs the Bitcoin network \u2014 the program that lets a computer verify and relay Bitcoin transactions.",
+  "buyer": "This is foundational infrastructure, not a product \u2014 the realistic buyer is a crypto exchange, custody provider, or payments company that needs to run a compliant, well-maintained Bitcoin node, not an end consumer.",
+  "business_use_cases": [
+    "A crypto exchange or custodian runs Bitcoin Core nodes as mandatory infrastructure to validate deposits/withdrawals independently rather than trusting a third party's node.",
+    "A hosting company sells 'managed Bitcoin node hosting' to smaller exchanges and businesses that need a node but don't want to run the infrastructure themselves.",
+    "A payments startup building Bitcoin-denominated checkout tools relies on Bitcoin Core under the hood but sells the merchant-facing checkout experience, not the node itself."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Managed/hosted Bitcoin node-as-a-service for smaller businesses and exchanges that need a node without the ops burden",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Consulting for businesses that must run a compliant, audited node setup for regulatory reasons",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "There's nothing to 'steal' here for a weekend project \u2014 this is mature, 15-year-old infrastructure. The real opportunity is a managed-node hosting business, not a hobby build.",
+  "opportunity_rating": 2
+}

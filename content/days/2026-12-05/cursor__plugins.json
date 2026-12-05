@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "cursor",
+  "name": "plugins",
+  "full_name": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "language": "TypeScript",
+  "stars_total": 21774,
+  "stars_today": 276,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A set of official add-ons for the Cursor AI coding tool that teach it new tricks \u2014 like remembering context between sessions or reviewing code for security bugs.",
+  "buyer": "A coding agency or in-house engineering team already using Cursor who wants their AI assistant to follow specific team workflows (code review standards, onboarding, CI checks) instead of generic behavior.",
+  "business_use_cases": [
+    "An engineering consultancy builds and sells a custom Cursor plugin for a client that encodes their specific code-review rubric and ships it as a paid 'AI code reviewer' add-on.",
+    "A dev-tools SaaS builds a plugin exposing their own product's API (like the 'Origin Apps' pattern shown here) so Cursor users can script against it directly from their coding agent.",
+    "A bootcamp or training company builds a 'Teaching' style plugin that turns Cursor into a guided tutor for specific curricula, sold as a classroom license."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Custom plugin development for companies who want their internal workflows or APIs wired into Cursor",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A paid plugin marketplace listing for a specialized plugin (e.g. security review, compliance checks)",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build and sell a single high-value plugin (e.g. a 'thermos'-style deep security audit plugin tuned for a specific industry like fintech) rather than trying to compete with Cursor's own official plugins.",
+  "opportunity_rating": 3
+}

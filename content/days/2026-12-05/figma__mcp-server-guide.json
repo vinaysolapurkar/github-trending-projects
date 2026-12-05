@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "figma",
+  "name": "mcp-server-guide",
+  "full_name": "figma/mcp-server-guide",
+  "url": "https://github.com/figma/mcp-server-guide",
+  "description": "A guide on how to use the Figma MCP server",
+  "language": "Python",
+  "stars_total": 2291,
+  "stars_today": 7,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "An official guide explaining how to connect an AI coding assistant to Figma so it can read your design files and turn them into working code.",
+  "buyer": "A design agency or in-house design-to-engineering team that wants to speed up handoff from Figma mockups to real code, and needs a clear playbook for wiring up the connection.",
+  "business_use_cases": [
+    "A design agency offers 'design-to-code in days, not weeks' as a service, using the Figma MCP integration to let AI generate a first working build from client mockups.",
+    "A freelance developer sells a one-time setup service helping small design teams configure the Figma MCP server correctly (a common point of confusion per the rate-limit notes in the guide).",
+    "A no-code/low-code agency builds a packaged workflow around this guide to pitch faster client turnaround on website builds."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid setup/consulting service helping design teams correctly configure Figma MCP integration with their coding agent of choice",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "'Design-to-code sprint' packages for agencies that want a working prototype from Figma files within a week",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Package a fixed-price 'turn your Figma mockup into a working prototype in 48 hours' offer aimed at startup founders who have a design but no engineer yet.",
+  "opportunity_rating": 2
+}

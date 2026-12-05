@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing today edits or automates short-form video; we'll notify when it trends." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography tool trended today." },
+    { "problem_id": "p003", "repo": "cursor/plugins", "why": "Its Continual Learning plugin writes incremental, high-signal memory updates to AGENTS.md so a coding agent keeps project context between sessions.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "These skills are built specifically around disciplined, non-bloated engineering practices to stop coding agents from producing over-engineered, expensive-to-maintain code.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No PDF or research-organization tool trended today." },
+    { "problem_id": "p006", "repo": null, "why": "Nothing today generates visuals or footage for explainer content." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tool trended today." },
+    { "problem_id": "p008", "repo": "Niko1221/Strata", "why": "Strata runs chat, coding, and image models entirely on the user's own computer with no account, so a law firm's client data never leaves the building.", "confidence": "high" },
+    { "problem_id": "p009", "repo": null, "why": "No blog-to-video narration tool trended today." },
+    { "problem_id": "p010", "repo": null, "why": "Strata is a local AI chat/code app, not a notes app, so it doesn't genuinely fit a note-taking need." },
+    { "problem_id": "p011", "repo": null, "why": "Nothing today is specifically built to map or explain an existing legacy codebase." },
+    { "problem_id": "p012", "repo": "thesysdev/openui", "why": "OpenUI gives a solo founder a ready-made way to have their AI product generate rich, interactive UI, skipping the need to build a custom frontend rendering system before launching.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "wacrm is a WhatsApp sales CRM, not an inventory tool, so it doesn't genuinely fit a restaurant inventory need." }
+  ]
+}

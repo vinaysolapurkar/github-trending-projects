@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "thesysdev",
+  "name": "openui",
+  "full_name": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "description": "The Open Standard for Generative UI",
+  "language": "TypeScript",
+  "stars_total": 17680,
+  "stars_today": 969,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A toolkit that lets an AI chatbot design and draw its own buttons, charts, and forms on the fly, instead of just replying with plain text.",
+  "buyer": "A SaaS founder building an AI copilot or chat feature into their product who wants it to show rich interactive UI (tables, charts, forms) instead of a wall of text, without building a custom rendering system from scratch.",
+  "business_use_cases": [
+    "A B2B analytics SaaS adds an AI assistant that answers questions by generating live charts and tables in the chat window instead of just describing numbers in prose.",
+    "A customer-support platform lets its AI agent render an actual refund form or order-status card inline in the chat, instead of asking the customer to go to a different page.",
+    "An agency builds 'AI copilot UI' as a packaged add-on service for SaaS clients who want a ChatGPT-style assistant that can actually show data, not just talk about it."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Agency service: integrate generative-UI chat assistants into existing SaaS dashboards for a flat implementation fee",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A hosted/managed layer on top of the open standard for teams who want the capability without building their own renderer",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Pick one vertical SaaS category (e.g. e-commerce order management) and build a one-weekend demo where their support bot renders live order cards instead of text \u2014 pitch it as a paid upgrade.",
+  "opportunity_rating": 3
+}

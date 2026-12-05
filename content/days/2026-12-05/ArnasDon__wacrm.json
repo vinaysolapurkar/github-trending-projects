@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "ArnasDon",
+  "name": "wacrm",
+  "full_name": "ArnasDon/wacrm",
+  "url": "https://github.com/ArnasDon/wacrm",
+  "description": "Self-hostable CRM template for WhatsApp \u2014 shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "language": "TypeScript",
+  "stars_total": 3068,
+  "stars_today": 156,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A ready-made customer-relationship-management system built specifically for businesses that sell through WhatsApp \u2014 shared inbox, contact lists, sales pipelines, and automated broadcast messages.",
+  "buyer": "A small business owner (boutique retailer, real-estate agent, local service business) in a WhatsApp-commerce-heavy market (India, Brazil, Southeast Asia, Middle East, Africa) who currently manages sales through a single phone and is drowning in missed messages.",
+  "business_use_cases": [
+    "A boutique clothing store in a WhatsApp-commerce market uses wacrm to give three staff members a shared inbox for customer orders, instead of everyone fighting over one phone.",
+    "A real-estate agent sets up automated WhatsApp broadcasts for new listings and tracks leads through a sales pipeline instead of a messy spreadsheet.",
+    "A freelance developer forks and white-labels wacrm, then resells it as a branded 'WhatsApp CRM' to five local small businesses as a monthly-hosted product."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Fork, brand, and resell as a hosted WhatsApp CRM to local small businesses in WhatsApp-commerce markets",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "One-off setup and WhatsApp Business API approval service for non-technical shop owners who can't self-host",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Fork wacrm, rebrand it, and sell it as a hosted monthly product to five local shops in a WhatsApp-commerce-heavy market \u2014 the code already does the hard part; the business is sales and support.",
+  "opportunity_rating": 5
+}

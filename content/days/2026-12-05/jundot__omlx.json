@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-05",
+  "owner": "jundot",
+  "name": "omlx",
+  "full_name": "jundot/omlx",
+  "url": "https://github.com/jundot/omlx",
+  "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon \u2014 managed from the macOS menu bar",
+  "language": "Python",
+  "stars_total": 24312,
+  "stars_today": 75,
+  "generated_at": "2026-12-05T12:05:15.000Z",
+  "one_liner": "A menu-bar app for Mac that runs AI chatbots on your own computer efficiently, so switching between different AI models doesn't slow your machine down or waste memory.",
+  "buyer": "An indie developer or small AI consultancy running Claude Code or other coding agents against local models on a Mac, who is tired of reloading models and wants predictable, fast local inference.",
+  "business_use_cases": [
+    "A solo developer sells a 'local AI dev rig' setup service to other developers who want to cut their monthly cloud LLM bill by running coding assistants locally on a Mac Studio.",
+    "A small agency offers 'air-gapped AI pair-programming' to clients in regulated industries (legal, healthcare) who can't send code to third-party cloud APIs.",
+    "A YouTuber/course creator builds a paid tutorial series on 'running a private AI coding setup on a Mac' using oMLX as the backbone."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid setup/consulting for small teams who want a self-hosted, cost-capped local inference box instead of a cloud API bill",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "A premium model-pack subscription curating pre-tuned configs for specific hardware tiers",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Package a turnkey 'private AI coding box' (Mac Studio + oMLX + a model pack) and sell it to developers who want to stop paying per-token API fees.",
+  "opportunity_rating": 2
+}
