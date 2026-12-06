@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "owner": "debpalash",
+  "name": "VoiceStudio",
+  "full_name": "debpalash/VoiceStudio",
+  "url": "https://github.com/debpalash/VoiceStudio",
+  "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+  "language": "Python",
+  "stars_total": 123810,
+  "stars_today": 756,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A free program that clones voices, dubs videos into other languages, and turns written text into narrated audio — all running on your own computer, no subscription.",
+  "buyer": "A YouTube creator or course seller who currently pays ElevenLabs monthly for narration and dubbing and wants to cut that cost to zero.",
+  "business_use_cases": [
+    "A course creator narrates an entire video course in their own cloned voice, then dubs it into 10 languages to sell internationally without hiring voice actors.",
+    "A local business owner records a short native-language ad once, clones the voice, and auto-generates dubbed versions for immigrant communities nearby.",
+    "A podcaster offers paid 'transcription + multilingual dub' as a value-add service to other small podcasters using this as the backend."
+  ],
+  "money_ideas": [
+    { "idea": "Run a small 'dub your video into 5 languages' service for creators, using VoiceStudio as the engine and charging per video", "revenue_model": "usage" },
+    { "idea": "Sell a hosted, easy-to-use wrapper around VoiceStudio for non-technical creators who don't want to self-host", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Set up VoiceStudio on a spare machine, and offer local small businesses a flat $50 service: clone their voice once, then auto-dub their existing ad or explainer video into the top 3 languages spoken in their neighborhood.",
+  "opportunity_rating": 5
+}

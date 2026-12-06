@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "owner": "ArnasDon",
+  "name": "wacrm",
+  "full_name": "ArnasDon/wacrm",
+  "url": "https://github.com/ArnasDon/wacrm",
+  "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+  "language": "TypeScript",
+  "stars_total": 3406,
+  "stars_today": 357,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A ready-made WhatsApp sales inbox and customer tracker that any business can run themselves and put their own logo on.",
+  "buyer": "A small agency owner in a region where WhatsApp is the primary sales channel (Latin America, India, Southeast Asia) who wants to sell a branded CRM to local shops without building one from scratch.",
+  "business_use_cases": [
+    "A freelance developer forks it, rebrands it, and sells it as 'Your Shop's WhatsApp CRM' to five local retailers in their city, hosting each instance separately.",
+    "A small sales team at a local business uses the shared inbox and pipeline so multiple staff can handle WhatsApp orders without losing track of conversations.",
+    "A regional SaaS reseller white-labels it fully and markets it as their own product to small businesses that already live on WhatsApp for sales."
+  ],
+  "money_ideas": [
+    { "idea": "Fork, rebrand, and host one instance per small-business client as a 'done-for-you WhatsApp CRM' product", "revenue_model": "subscription" },
+    { "idea": "Charge a one-time setup and automation-building fee per client, then a smaller recurring hosting fee", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Fork wacrm, rebrand it with a generic name, deploy one instance for a local shop you know personally, and charge them $30/month to host and maintain it — then repeat for every similar shop in town.",
+  "opportunity_rating": 4
+}

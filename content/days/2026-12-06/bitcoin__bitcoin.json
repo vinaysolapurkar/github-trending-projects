@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06",
+  "owner": "bitcoin",
+  "name": "bitcoin",
+  "full_name": "bitcoin/bitcoin",
+  "url": "https://github.com/bitcoin/bitcoin",
+  "description": "Bitcoin Core integration/staging tree",
+  "language": "C++",
+  "stars_total": 91432,
+  "stars_today": 276,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "The core software that runs the Bitcoin network — the program that validates and relays Bitcoin transactions.",
+  "buyer": "Nobody should start a new business directly on this repo itself; it's deep infrastructure maintained by a global open-source community, not a product to resell.",
+  "business_use_cases": [
+    "No direct small-business use case: running a Bitcoin Core node is for exchanges, custodians, and infrastructure providers, not an everyday business operation.",
+    "At most, a payments company could run a node as part of accepting Bitcoin directly, but that's a cost center, not a product in itself."
+  ],
+  "money_ideas": [
+    { "idea": "None directly sellable; value here is in building payment or custody services on top of a node, which requires serious compliance and security investment, not a weekend build", "revenue_model": "n/a" }
+  ],
+  "steal_this": "Don't build directly on this. If you want a Bitcoin-adjacent weekend project, build a small reporting/analytics dashboard against a hosted node provider's API instead of running your own Bitcoin Core node.",
+  "opportunity_rating": 1
+}

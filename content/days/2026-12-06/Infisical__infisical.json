@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "owner": "Infisical",
+  "name": "infisical",
+  "full_name": "Infisical/infisical",
+  "url": "https://github.com/Infisical/infisical",
+  "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+  "language": "TypeScript",
+  "stars_total": 32268,
+  "stars_today": 702,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A central, locked vault for a company's passwords, API keys, and certificates, so they're not scattered in code and chat messages.",
+  "buyer": "A startup CTO who just found an AWS key hardcoded in a Slack message and needs a cheap, credible place to put every secret before an investor's security review.",
+  "business_use_cases": [
+    "A DevOps freelancer offers a fixed-price 'secrets audit and migration' package: find every exposed key in a client's codebase and move it into self-hosted Infisical.",
+    "An MSP managing multiple small clients' infrastructure runs one Infisical instance to centrally control which client's team can see which credentials.",
+    "A compliance consultant bundles Infisical setup into a SOC 2 readiness package for seed-stage startups, since centralized secrets management is a common audit requirement."
+  ],
+  "money_ideas": [
+    { "idea": "Offer managed hosting and setup of self-hosted Infisical for startups that want control but not the ops burden", "revenue_model": "subscription" },
+    { "idea": "Sell a one-time 'secrets hygiene audit' that finds leaked credentials and migrates them into Infisical", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Build a simple script that scans a client's GitHub org for hardcoded secrets, then offer a flat $500 'secrets cleanup' service that migrates everything found into a self-hosted Infisical instance you set up for them.",
+  "opportunity_rating": 4
+}

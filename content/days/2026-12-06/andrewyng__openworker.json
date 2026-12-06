@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "owner": "andrewyng",
+  "name": "openworker",
+  "full_name": "andrewyng/openworker",
+  "url": "https://github.com/andrewyng/openworker",
+  "description": "",
+  "language": "Python",
+  "stars_total": 21054,
+  "stars_today": 423,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A desktop AI coworker that can research, write, review code, and prepare documents for you, plus a toolkit for developers to build their own version.",
+  "buyer": "An operations manager at a small agency who wants one AI assistant handling research briefs and document prep instead of juggling five separate AI subscriptions.",
+  "business_use_cases": [
+    "A boutique marketing agency uses it to turn a client brief into a researched first-draft report overnight, cutting junior-analyst hours.",
+    "A solo consultant sets permission rules so the assistant can draft emails and pull research, but always asks before sending anything.",
+    "A software agency builds a client-facing custom agent on the Harness SDK and resells it as a branded 'AI assistant' add-on to existing retainer clients."
+  ],
+  "money_ideas": [
+    { "idea": "Offer 'AI coworker setup and tuning' as a paid consulting service for small agencies adopting OpenWorker", "revenue_model": "one-off" },
+    { "idea": "Build and sell a vertical-specific agent (e.g. for real estate or legal intake) on top of the Harness SDK", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build one narrow OpenWorker agent config for a single workflow (e.g. 'turn meeting notes into a client-ready summary') and sell it as a $9/month plugin to freelancers who don't want to build their own agent.",
+  "opportunity_rating": 4
+}

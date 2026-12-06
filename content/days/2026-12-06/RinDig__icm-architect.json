@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-06",
+  "owner": "RinDig",
+  "name": "icm-architect",
+  "full_name": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "language": "Python",
+  "stars_total": 6619,
+  "stars_today": 2810,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A skill that reorganizes a messy folder of notes or files into a tidy, numbered structure so an AI assistant (and a human) can find what's going on at a glance.",
+  "buyer": "Honestly, nobody outside of developers already using AI coding agents day-to-day; this is a power-user productivity trick, not a product a typical business would pay for.",
+  "business_use_cases": [
+    "A freelance AI-consultant uses it internally to keep client project folders organized for their own agents, but wouldn't resell it directly.",
+    "A tooling-focused dev agency might offer 'AI workspace organization setup' as a tiny add-on to a bigger AI automation contract."
+  ],
+  "money_ideas": [
+    { "idea": "No standalone product here; this is a free utility skill, not something end customers would pay for on its own", "revenue_model": "n/a" }
+  ],
+  "steal_this": "Don't build a product around this directly — it's a nice internal habit for people already running AI agents, not something a non-technical buyer would ever pay for.",
+  "opportunity_rating": 1
+}

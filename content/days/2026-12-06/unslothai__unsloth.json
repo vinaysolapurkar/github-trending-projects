@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "owner": "unslothai",
+  "name": "unsloth",
+  "full_name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "language": "Python",
+  "stars_total": 81427,
+  "stars_today": 476,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A free desktop app for running and even fine-tuning AI models on your own computer, instead of renting cloud GPU time.",
+  "buyer": "A small AI startup founder who needs to customize a model on their own data but can't yet afford ongoing cloud GPU bills.",
+  "business_use_cases": [
+    "A niche AI startup fine-tunes a small model on proprietary customer-support transcripts entirely on a local workstation, keeping customer data off the cloud.",
+    "A freelance ML engineer offers 'fine-tune your own chatbot on your data, cheap' as a fixed-price service using Unsloth to avoid cloud training costs.",
+    "A hobbyist-to-business pipeline: someone fine-tunes a niche model (e.g. for legal or medical jargon) locally and sells API access to it."
+  ],
+  "money_ideas": [
+    { "idea": "Offer fixed-price custom model fine-tuning for small businesses who want a chatbot trained on their own documents", "revenue_model": "one-off" },
+    { "idea": "Fine-tune a narrow, defensible niche model and sell API access to it", "revenue_model": "usage" }
+  ],
+  "steal_this": "Pick one boring, narrow niche (e.g. restaurant-menu-question chatbot) and use Unsloth to fine-tune a small local model on sample data over a weekend, then pitch it as a $99 setup + $20/month chatbot to local restaurants.",
+  "opportunity_rating": 4
+}

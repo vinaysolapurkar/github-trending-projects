@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-06",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing today edits or automates short-form video; we'll notify when it trends." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography tool trended today." },
+    { "problem_id": "p003", "repo": "cursor/plugins", "why": "Its Continual Learning plugin writes incremental memory updates so a coding agent keeps project context between sessions; still the best fit from recent days.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "These skills are built around disciplined, non-bloated engineering practices to keep coding agents from over-engineering; still the best fit from recent days.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No PDF or research-organization tool trended today." },
+    { "problem_id": "p006", "repo": null, "why": "Nothing today generates visuals or footage for explainer content." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tool trended today." },
+    { "problem_id": "p008", "repo": "Niko1221/Strata", "why": "Strata runs chat, coding, and image models entirely on the user's own computer with no account, so a law firm's client data never leaves the building.", "confidence": "high" },
+    { "problem_id": "p009", "repo": "debpalash/VoiceStudio", "why": "VoiceStudio narrates and produces audiobook-quality voice in 646 languages, turning a written blog post straight into narrated audio for video.", "confidence": "high" },
+    { "problem_id": "p010", "repo": null, "why": "Nothing today is a private note-taking app; Strata is local AI chat/code, not notes, so it doesn't genuinely fit." },
+    { "problem_id": "p011", "repo": "RinDig/icm-architect", "why": "It audits an existing messy folder or repo, classifies every file, and proposes a migration into a clear, legible structure a new hire could read.", "confidence": "medium" },
+    { "problem_id": "p012", "repo": "andrewyng/openworker", "why": "Its Harness SDK gives a founder with no infra experience a working starting point to build an agentic AI product instead of starting from zero.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "wacrm is a WhatsApp sales CRM, not an inventory tool, so it doesn't genuinely fit a restaurant inventory need." }
+  ]
+}

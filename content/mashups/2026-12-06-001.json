@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-06-001",
+  "date": "2026-12-06",
+  "repo_a": "debpalash/VoiceStudio",
+  "repo_b": "ArnasDon/wacrm",
+  "title": "The WhatsApp Shop That Talks Back In Your Customer's Language",
+  "pitch": "wacrm gives a small business a WhatsApp sales inbox with pipelines and no-code automations, but every reply is still typed text — which feels cold and, in markets where literacy or comfort with written language varies, actually loses sales. VoiceStudio can clone the shop owner's own voice once and then generate short voice-note replies (order confirmations, delivery updates, simple answers) automatically, dubbed into whichever language the customer messaged in. Wire a VoiceStudio step into one of wacrm's automations and a tiny shop in a WhatsApp-first market can send warm, personal-sounding voice replies in dozens of languages, at scale, without ever recording anything beyond the initial voice sample. A reseller could sell this combo as 'the WhatsApp CRM that sounds like a human, in any language' to small retailers across Latin America, India, and Southeast Asia.",
+  "why_now": "wacrm and VoiceStudio both trended today, and together they solve the exact gap self-hosted WhatsApp CRMs have never addressed: text-only replies feel impersonal in markets where a warm voice note closes the sale."
+}

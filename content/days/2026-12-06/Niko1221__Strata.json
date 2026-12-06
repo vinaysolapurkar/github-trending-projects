@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "owner": "Niko1221",
+  "name": "Strata",
+  "full_name": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "language": "C++",
+  "stars_total": 52626,
+  "stars_today": 1171,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A one-click app that lets a regular laptop run powerful AI chat, coding, and image models without sending anything to the cloud.",
+  "buyer": "A small law firm, clinic, or accounting office IT consultant who needs to offer 'private AI' to clients who can't risk their data leaving the building.",
+  "business_use_cases": [
+    "A boutique IT consultancy pre-installs Strata on client machines and sells a 'private AI workstation' setup package to law firms and clinics.",
+    "A regional reseller bundles a mid-range PC with Strata pre-loaded as a 'local ChatGPT in a box' for small businesses wary of cloud AI.",
+    "A trainer runs in-person workshops teaching small business owners to use local AI for drafting and image work, using Strata as the no-setup entry point."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a managed hardware+software bundle (mini PC pre-loaded with Strata and curated models) to privacy-conscious small offices", "revenue_model": "one-off" },
+    { "idea": "Charge for setup, model curation, and ongoing support contracts for firms running Strata internally", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package a $20 'local AI starter kit' PDF guide plus a pre-configured model list for Strata, aimed at small business owners who keep asking 'is my data safe with ChatGPT?' and sell it directly to that fear.",
+  "opportunity_rating": 3
+}

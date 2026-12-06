@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "owner": "thesysdev",
+  "name": "openui",
+  "full_name": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "description": "The Open Standard for Generative UI",
+  "language": "TypeScript",
+  "stars_total": 18726,
+  "stars_today": 1055,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A toolkit that lets an AI product generate real, interactive screens on the fly instead of just plain text answers.",
+  "buyer": "A founder building an AI product (like a chatbot assistant) who wants it to show forms, charts, and buttons instead of walls of text, without building a custom frontend from scratch.",
+  "business_use_cases": [
+    "An early-stage AI startup uses it to make their chatbot show an actual booking calendar or order form instead of describing options in text.",
+    "An agency building custom internal AI tools for clients uses it to quickly add rich, clickable UI to what would otherwise be a plain chat interface.",
+    "A no-code AI app builder integrates it so non-technical users can describe a feature and get a working interactive component back."
+  ],
+  "money_ideas": [
+    { "idea": "Offer 'add rich generative UI to your AI chatbot' as a paid integration service for small AI startups already in production", "revenue_model": "one-off" },
+    { "idea": "Build a template library of pre-made generative UI components for common use cases (booking, checkout, surveys) and sell access to it", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build one polished, reusable OpenUI component (e.g. an appointment-booking widget) and sell it as a drop-in add-on to small AI chatbot builders who don't want to build UI generation themselves.",
+  "opportunity_rating": 4
+}

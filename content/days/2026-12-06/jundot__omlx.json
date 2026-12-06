@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-06",
+  "owner": "jundot",
+  "name": "omlx",
+  "full_name": "jundot/omlx",
+  "url": "https://github.com/jundot/omlx",
+  "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+  "language": "Python",
+  "stars_total": 24604,
+  "stars_today": 307,
+  "generated_at": "2026-12-06T12:00:00.000Z",
+  "one_liner": "A menu-bar app for Mac that makes a Mac run AI chatbots faster and serve more people at once, without needing a server rack.",
+  "buyer": "A Mac-based developer or small studio that wants to run AI chat features for their own app's users without paying a cloud AI provider per request.",
+  "business_use_cases": [
+    "A small SaaS with a Mac Studio in a closet serves its app's AI chatbot feature to paying customers instead of paying per-token cloud fees.",
+    "An agency runs client-facing AI demos locally on a Mac to avoid cloud API costs during the pitch and prototyping phase.",
+    "A niche hosting provider rents out 'Mac Mini AI inference' boxes to small developers who can't afford GPU cloud servers."
+  ],
+  "money_ideas": [
+    { "idea": "Rent pre-configured Mac mini/Studio boxes running oMLX as a cheap inference-hosting service for small AI apps", "revenue_model": "subscription" },
+    { "idea": "Offer paid setup/tuning service helping small dev teams migrate their AI feature from cloud APIs to self-hosted Apple Silicon inference", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Rent a single Mac Studio, install oMLX, and resell it as a $49/month 'private AI inference endpoint' to two or three small apps that just need a cheap drop-in chat API.",
+  "opportunity_rating": 3
+}
