@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "tt-a1i",
+  "name": "archify",
+  "full_name": "tt-a1i/archify",
+  "url": "https://github.com/tt-a1i/archify",
+  "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
+  "language": "JavaScript",
+  "stars_total": 104858,
+  "stars_today": 713,
+  "one_liner": "A tool that turns a messy codebase, plan, or idea into a clean, clickable diagram or one-page explainer — so you can actually see how something works instead of reading pages of text.",
+  "buyer": "An engineering manager or agency owner who needs to explain a complex system to a non-technical stakeholder, a new hire, or a client, and is tired of building diagrams by hand in Lucidchart.",
+  "business_use_cases": [
+    "A dev agency adds 'architecture walkthrough deliverable' to every project handoff, generating client-friendly diagrams automatically instead of charging extra hours for manual diagramming.",
+    "A technical-writing freelancer offers 'understand your own codebase' diagram packages to startups whose original engineers have left.",
+    "An onboarding consultant builds visual 'how this system works' explainers for new engineering hires at client companies, cutting ramp-up time."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a fixed-price 'codebase x-ray' deliverable (diagrams + one-pager) to startups with undocumented legacy code",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer it as a recurring 'living architecture docs' subscription that regenerates diagrams as the codebase changes",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Run Archify against one messy open-source or client codebase this weekend, turn the output into a polished one-page PDF, and pitch it as a $300 'see your own system clearly' deliverable to any founder who's inherited undocumented code.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

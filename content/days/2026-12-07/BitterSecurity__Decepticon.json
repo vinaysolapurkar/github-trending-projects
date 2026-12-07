@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "owner": "BitterSecurity",
+  "name": "Decepticon",
+  "full_name": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "language": "Python",
+  "stars_total": 8204,
+  "stars_today": 73,
+  "one_liner": "An AI agent that acts like an automated hacker: it probes a system for weaknesses and writes up what it found, the way a human penetration tester would.",
+  "buyer": "A boutique cybersecurity consultancy that already does manual penetration testing and wants to speed up the repetitive reconnaissance parts of an engagement without hiring more junior testers.",
+  "business_use_cases": [
+    "A pentest firm uses it as a first-pass recon tool on authorized client engagements, letting human testers focus on the deeper, judgment-heavy findings.",
+    "A managed-security-services provider offers cheaper 'automated vulnerability sweep' tiers for small-business clients who can't afford a full manual pentest.",
+    "A security trainer uses it in a controlled lab environment to teach students what an automated attack chain actually looks like."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a lower-cost automated recon tier alongside full manual pentests for budget-constrained small-business clients",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This only makes sense in the hands of people who already have legal authorization and security expertise — not a casual weekend project. If you're a working pentester, pilot it on one authorized engagement to see how much recon time it saves, then price accordingly.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

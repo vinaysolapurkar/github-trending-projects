@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "magnitudedev",
+  "name": "magnitude",
+  "full_name": "magnitudedev/magnitude",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "language": "Rust",
+  "stars_total": 10977,
+  "stars_today": 1026,
+  "one_liner": "Software that lets a regular Mac or PC run AI models that are normally too big for it, by cleverly splitting the model across the graphics card, memory, and hard drive.",
+  "buyer": "A privacy-conscious small business owner or hobbyist who wants to run a genuinely capable AI model on hardware they already own, without buying a $3,000 GPU or paying monthly cloud fees.",
+  "business_use_cases": [
+    "A refurbished-PC reseller markets 'AI-ready' budget machines running Magnitude, targeting people priced out of high-end AI hardware.",
+    "An IT consultant sets up Magnitude on existing office computers for small businesses so staff get local AI assistance without new hardware spend.",
+    "A YouTuber/blogger builds an audience and affiliate income reviewing 'how big a model can your old laptop actually run' using Magnitude as the engine."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell setup-and-tuning service bundles for small businesses wanting to run AI on existing hardware",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Build an ad-supported or affiliate content channel benchmarking 'AI on everyday hardware'",
+      "revenue_model": "ads"
+    }
+  ],
+  "steal_this": "Install Magnitude on an old laptop you already own, record a short 'I ran a real AI model on a 5-year-old PC' video, and use it to sell $75 'get AI running on your existing computer' house-call sessions locally.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

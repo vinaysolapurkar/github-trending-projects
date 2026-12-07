@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "jackwener",
+  "name": "OpenCLI",
+  "full_name": "jackwener/OpenCLI",
+  "url": "https://github.com/jackwener/OpenCLI",
+  "description": "Make Any Website into CLI & Use your logged-in browser by AI agent.",
+  "language": "JavaScript",
+  "stars_total": 31953,
+  "stars_today": 138,
+  "one_liner": "A tool that turns any website into something a computer program (or AI) can operate automatically, using your own logged-in browser, so it can click, fill forms, and extract data like a human would.",
+  "buyer": "A small-business owner stuck doing the same repetitive task on a website every day (checking a supplier portal, submitting the same form, pulling data from a dashboard) who'd pay to have it automated without API access.",
+  "business_use_cases": [
+    "A freelance automation builder sells 'automate your annoying website chore' as a fixed-price service: wire up OpenCLI against the client's logged-in portal and hand them a one-click script.",
+    "A small e-commerce seller automates daily price-checking and restocking on supplier sites that have no official API, saving hours of manual browsing weekly.",
+    "An agency builds internal AI agents that can use any client's web dashboards (CRM, billing portal, government forms) without needing custom integrations for each one."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer fixed-price 'automate this website task' gigs sourced from freelance marketplaces",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Build a recurring monitoring service (price checks, status checks) for clients on sites with no API",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Find one small business owner complaining about a repetitive manual task on a supplier or government website, build them an OpenCLI script this weekend, and charge $150-300 flat — then repeat the same script pattern for similar businesses.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "owner": "avelino",
+  "name": "awesome-go",
+  "full_name": "avelino/awesome-go",
+  "url": "https://github.com/avelino/awesome-go",
+  "description": "A curated list of awesome Go frameworks, libraries and software",
+  "language": "Go",
+  "stars_total": 198013,
+  "stars_today": 210,
+  "one_liner": "A giant hand-curated list of Go programming libraries and tools — a reference page for developers, not something a non-coder would ever use.",
+  "buyer": "There's no realistic non-developer buyer for a raw list like this; its only audience is Go developers who already use it for free.",
+  "business_use_cases": [
+    "A Go-focused dev bootcamp uses the list as free curriculum reference material to attract students into a paid course.",
+    "A technical recruiter skims it to identify trending Go libraries, helping them sound credible when pitching Go engineering candidates.",
+    "A Go consultancy cites specific battle-tested libraries from the list when scoping client projects, saving research time."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Use it as free supporting material to market a paid Go engineering course or consultancy",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Honestly, there's nothing to 'steal' here for a business — it's a dev-only reference list with zero direct monetization path. Skip it.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

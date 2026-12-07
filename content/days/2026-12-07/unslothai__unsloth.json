@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "unslothai",
+  "name": "unsloth",
+  "full_name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "language": "Python",
+  "stars_total": 81895,
+  "stars_today": 483,
+  "one_liner": "A desktop app that lets anyone run AI models on their own computer and, crucially, also train or customize those models, no coding required.",
+  "buyer": "A domain expert (a doctor, a lawyer, a tutoring business owner) who wants an AI assistant customized on their own specialized documents, without hiring an ML engineer or sending data to the cloud.",
+  "business_use_cases": [
+    "A freelance AI consultant offers 'train a private AI on your own documents' as a packaged service to small professional practices, using Unsloth to do the fine-tuning locally.",
+    "An online course creator sells a cohort-based 'build your own custom AI model' class for non-engineers, using Unsloth as the hands-on tool.",
+    "A niche industry (e.g. real estate agents, insurance brokers) gets a white-labeled 'your firm's AI, trained on your firm's files' product built on top of Unsloth."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell one-time 'custom AI model training' engagements to small professional practices",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Run a paid cohort course teaching non-engineers to fine-tune their own local model",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Pick one local business with a pile of its own documents (a law office, a clinic), fine-tune a small model on their files using Unsloth over a weekend, and demo it back to them as a $500-1000 'your firm's private AI' pilot.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

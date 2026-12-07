@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "RinDig",
+  "name": "icm-architect",
+  "full_name": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "language": "Python",
+  "stars_total": 7902,
+  "stars_today": 1292,
+  "one_liner": "A template and set of rules that organizes an AI coding assistant's work into clearly numbered folders, so a human can open the project and immediately see what the agent did and why.",
+  "buyer": "A freelance AI-automation consultant who sets up Claude Code or Cursor workflows for non-technical clients and needs those clients to trust and audit what the agent produced.",
+  "business_use_cases": [
+    "A consultant restructures a chaotic client repo into an ICM workspace as part of an 'AI-readiness audit' service, charging for the cleanup and the ongoing structure.",
+    "An agency building bespoke AI agents for clients uses the ICM pattern so each client's agent output is self-documenting, cutting support tickets about 'what did the AI just do'.",
+    "A solo technical writer sells 'agent skill install' packages that wire ICM into a client's existing docs or vault so AI tools leave an audit trail managers can read."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a one-time 'agent audit trail setup' service for small teams adopting AI coding tools",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Package ICM plus a few companion skills into a paid template bundle for freelancers",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Spend a weekend installing icm-architect on three friends' messy side-project repos for free, screenshot the before/after folder structure, and use that as the portfolio to sell a $200 'AI-agent audit' to small dev shops.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

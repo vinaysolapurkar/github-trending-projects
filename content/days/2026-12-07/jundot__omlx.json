@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "jundot",
+  "name": "omlx",
+  "full_name": "jundot/omlx",
+  "url": "https://github.com/jundot/omlx",
+  "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+  "language": "Python",
+  "stars_total": 24910,
+  "stars_today": 305,
+  "one_liner": "A small background app that lives in the Mac menu bar and makes AI models run faster and smoother on Apple computers, without needing a terminal.",
+  "buyer": "A Mac-owning developer or power user running local AI tools who wants better performance without fiddling with command-line inference servers.",
+  "business_use_cases": [
+    "A Mac-focused IT reseller bundles oMLX with a curated model set as a 'local AI starter kit' for Mac-owning small businesses.",
+    "A productivity YouTuber reviews it as part of a 'best local AI setup for Mac in 2026' content series, monetized via ads and affiliate hardware links.",
+    "A freelance Mac consultant adds oMLX setup and tuning to their existing 'optimize your Mac' service menu for professionals who've started using local AI."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Add 'local AI setup and tuning' as a paid add-on to an existing Mac consulting service",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Build ad/affiliate-supported comparison content around Mac local-AI tools",
+      "revenue_model": "ads"
+    }
+  ],
+  "steal_this": "This is a genuinely useful but narrow power-user utility — worth including as a line item in a broader 'optimize your Mac for local AI' consulting offer rather than a standalone business.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

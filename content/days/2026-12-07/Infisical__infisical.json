@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "Infisical",
+  "name": "infisical",
+  "full_name": "Infisical/infisical",
+  "url": "https://github.com/Infisical/infisical",
+  "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+  "language": "TypeScript",
+  "stars_total": 32842,
+  "stars_today": 582,
+  "one_liner": "A locked vault for all the passwords, API keys, and certificates a company's software needs, so engineers stop pasting secrets into Slack or code.",
+  "buyer": "A startup's first DevOps or security hire who needs to pass a SOC 2 audit or a customer security questionnaire and currently has secrets scattered across spreadsheets and Slack DMs.",
+  "business_use_cases": [
+    "A security consultant runs a 'secrets sprawl cleanup' engagement for seed-stage startups: migrate every hardcoded key into self-hosted Infisical, bill a flat project fee.",
+    "A managed-DevOps shop offers Infisical hosting and maintenance as a line item in its retainer, so small clients get enterprise-grade secrets management without hiring staff.",
+    "An AI-agent tooling startup uses Infisical's agent-access features to safely hand API keys to autonomous agents on behalf of clients, selling the wrapper as a compliance feature."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a one-time 'secrets audit and migration' package for startups preparing for a security review",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Run managed, hosted Infisical instances for small clients who don't want to self-host",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Pick one startup you know that's hoarding API keys in a shared doc, migrate them into a self-hosted Infisical instance over a weekend, and turn that into a repeatable $500 'secrets cleanup' offer for other small teams.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

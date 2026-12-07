@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "thesysdev",
+  "name": "openui",
+  "full_name": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "description": "The Open Standard for Generative UI",
+  "language": "TypeScript",
+  "stars_total": 20008,
+  "stars_today": 1306,
+  "one_liner": "A shared set of rules so an AI can generate real, interactive app interfaces (buttons, forms, charts) on the fly instead of just plain text answers.",
+  "buyer": "A SaaS founder building a chat-based product who wants the AI's answers to show up as proper UI widgets (tables, forms, charts) instead of walls of text, to make the product feel more like a 'real app'.",
+  "business_use_cases": [
+    "A no-code tool builder adds 'AI generates the screen for you' as a premium feature, using OpenUI as the rendering layer instead of building a custom one.",
+    "An internal-tools agency builds client dashboards where the AI chat can render live interactive widgets, selling this as a faster alternative to custom frontend work.",
+    "A customer-support SaaS upgrades its chatbot so it can render account-management forms directly in the chat window, reducing clicks to a separate settings page."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Build and sell a component library of OpenUI-compatible widgets to agencies building AI chat products",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a 'generative UI integration' service to SaaS teams wanting to add this to an existing chatbot",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build a small demo chatbot this weekend that answers questions with live OpenUI widgets instead of text (e.g. a form to book a thing, a chart of data), then pitch it to a local SaaS team as a one-week integration job.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

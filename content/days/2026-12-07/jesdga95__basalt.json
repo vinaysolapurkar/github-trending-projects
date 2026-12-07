@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "jesdga95",
+  "name": "basalt",
+  "full_name": "jesdga95/basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "description": "Local inference engine optimized for NVIDIA Blackwell",
+  "language": "C++",
+  "stars_total": 3767,
+  "stars_today": 304,
+  "one_liner": "Software that squeezes the most speed out of a specific high-end Nvidia gaming/workstation chip when running big AI models locally.",
+  "buyer": "A small AI research shop or power-user enthusiast who already owns the specific Nvidia Blackwell hardware this targets and wants maximum tokens-per-second without cloud GPU bills.",
+  "business_use_cases": [
+    "A boutique AI hardware reseller bundles a Blackwell workstation pre-tuned with Basalt as a 'local inference rig' for small AI teams avoiding cloud GPU costs.",
+    "A freelance ML engineer offers 'squeeze more performance out of your GPU' tuning consultations to startups who bought expensive hardware but are getting mediocre throughput.",
+    "A niche benchmarking blog/newsletter builds an audience (and ad/affiliate revenue) comparing Basalt against other local inference engines on real hardware."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell pre-tuned Blackwell inference workstations with Basalt installed and benchmarked",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer paid GPU performance-tuning consultations for teams already on this hardware",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is squarely a dev/hardware-enthusiast tool with a very small addressable market right now — worth watching, but not a weekend business yet unless you already own the specific GPU and know this space.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

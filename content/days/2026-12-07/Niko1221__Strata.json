@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-07",
+  "owner": "Niko1221",
+  "name": "Strata",
+  "full_name": "Niko1221/Strata",
+  "url": "https://github.com/Niko1221/Strata",
+  "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+  "language": "C++",
+  "stars_total": 55424,
+  "stars_today": 2847,
+  "one_liner": "An app you install like any other program that lets your own computer run powerful AI chat, coding, and image models — no subscription, no sending your data to a cloud company.",
+  "buyer": "A small business owner (bookkeeper, lawyer, clinic) who wants ChatGPT-style help but is legally or personally uncomfortable sending client data to OpenAI or Google.",
+  "business_use_cases": [
+    "An IT consultant who serves small law firms and clinics sells 'private AI' setup: install Strata on an office PC, pick the right local model, and train staff to use it instead of ChatGPT.",
+    "A regional computer shop bundles a beefy PC pre-loaded with Strata and a chosen model as a 'your own private AI assistant, no monthly fee' product for home office buyers.",
+    "A freelance IT support person offers a recurring 'local AI maintenance' plan — model updates, hardware tuning, backup of chat history — for the small businesses they already support."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell pre-configured 'private AI' desktop or mini-PC bundles with Strata and a good general model installed",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a monthly remote-support retainer for small businesses running Strata on their own machines",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Buy one used workstation PC, install Strata and a solid 7-13B model, and sell it on Facebook Marketplace or to a local small business as a 'ChatGPT that never leaves your office' for a flat price plus a small monthly check-in fee.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

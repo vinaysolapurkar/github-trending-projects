@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "owner": "flectar",
+  "name": "mail",
+  "full_name": "flectar/mail",
+  "url": "https://github.com/flectar/mail",
+  "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+  "language": "Rust",
+  "stars_total": 2537,
+  "stars_today": 268,
+  "one_liner": "A fast, lightweight email app for your computer that starts instantly and barely uses any memory, instead of feeling slow like big mail clients.",
+  "buyer": "A busy professional or small-business owner frustrated with a bloated, slow email client (like a heavy webmail tab or Outlook) who just wants mail to feel instant again.",
+  "business_use_cases": [
+    "An IT consultant for small offices offers 'declutter your computer' visits that include swapping a sluggish mail setup for Flectar Mail as a quick, visible performance win.",
+    "A productivity coach recommends and helps set up Flectar Mail (with custom rules/filters) as part of a paid 'inbox zero' coaching package.",
+    "A reseller of refurbished budget laptops pre-installs Flectar Mail to make low-spec machines feel snappier for email, as a selling point."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer paid 'fast inbox setup' house calls for small-business owners frustrated with slow email",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Add 'switch you to a mail client that doesn't make your five-year-old laptop crawl' as a $40 add-on to any computer-tuneup service you already offer — it's a tangible, visible win clients notice immediately.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

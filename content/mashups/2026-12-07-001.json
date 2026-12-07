@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-07-001",
+  "date": "2026-12-07",
+  "repo_a": "unslothai/unsloth",
+  "repo_b": "tt-a1i/archify",
+  "title": "The Private AI That Explains Its Own Training",
+  "pitch": "Unsloth lets a non-engineer fine-tune a model on their own business documents entirely on their own machine, but the output is a black box — the client has no idea what the model actually learned or why it answers the way it does. Archify turns any codebase, process, or idea into a clear diagram or one-page explainer. Wire Archify to run against the fine-tuning pipeline and the resulting model's behavior, and a consultant can hand a law firm or clinic not just a custom private AI, but a plain-English, diagrammed explanation of exactly what data trained it and how it reasons — the missing trust layer that turns 'mysterious local AI' into something a non-technical owner will actually sign off on and pay for.",
+  "why_now": "Both trended today, and together they close the one gap that keeps small businesses from adopting local, custom-trained AI: they'll pay for privacy, but not for a black box they can't explain to their own staff or regulators."
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "owner": "lukasz-madon",
+  "name": "awesome-remote-job",
+  "full_name": "lukasz-madon/awesome-remote-job",
+  "url": "https://github.com/lukasz-madon/awesome-remote-job",
+  "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
+  "language": null,
+  "stars_total": 53441,
+  "stars_today": 1076,
+  "one_liner": "A big, hand-curated list of links to remote-job boards and resources — not a tool, just a reference page on GitHub.",
+  "buyer": "Honestly, nobody pays for a link list like this directly; any value would come from building an audience or product on top of it, not from the list itself.",
+  "business_use_cases": [
+    "A career coach uses the curated list as free lead-magnet content to attract remote-job seekers into a paid resume/interview coaching funnel.",
+    "A newsletter curator repackages the freshest entries from this list each week into a paid 'best new remote jobs' digest.",
+    "A job-board aggregator scrapes the linked sources (with permission) to seed a niche remote-jobs search product, monetized via job-posting fees."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Launch a paid weekly remote-jobs newsletter curated from and inspired by this list",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This is a plain reference list with no inherent monetization — if anything, use it as a free source of credibility ('as featured in Awesome Remote Job') while building your own paid newsletter or coaching offer around remote job seekers.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}

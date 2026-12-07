@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-07",
+  "owner": "bitcoin",
+  "name": "bitcoin",
+  "full_name": "bitcoin/bitcoin",
+  "url": "https://github.com/bitcoin/bitcoin",
+  "description": "Bitcoin Core integration/staging tree",
+  "language": "C++",
+  "stars_total": 91961,
+  "stars_today": 573,
+  "one_liner": "The core software that runs the Bitcoin network itself — the base-layer code, not an app or wallet you'd use day to day.",
+  "buyer": "There isn't really a small-business buyer here; the realistic customers are crypto exchanges, custodians, and mining operations that already run dedicated engineering teams.",
+  "business_use_cases": [
+    "A specialized infrastructure consultancy runs and hardens Bitcoin Core nodes for exchanges and custodians as a paid managed-node service.",
+    "A hosting provider offers 'run your own full node' turnkey servers to enthusiasts who want sovereignty over their Bitcoin verification.",
+    "A niche security auditor reviews merchants' or exchanges' node configurations against this exact codebase for a flat audit fee."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Managed full-node hosting for enthusiasts and small businesses who want self-custody without running their own server",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Honestly, there's no realistic weekend project here for an individual — this is protocol-level infrastructure that only makes sense as a business for teams with deep Bitcoin and systems expertise. Skip this one.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-07T12:06:49.000Z"
+}
