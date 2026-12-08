@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "unslothai",
+  "name": "unsloth",
+  "full_name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "language": "Python",
+  "stars_total": 82353,
+  "stars_today": 464,
+  "one_liner": "A desktop app that lets anyone run and customize their own AI chatbot or image generator on their own computer, no coding or cloud account required.",
+  "buyer": "A solo creator, small agency, or privacy-minded professional who wants a custom AI assistant trained on their own material without paying ongoing cloud AI fees or exposing data to a third party.",
+  "business_use_cases": [
+    "A consultant fine-tunes a client's own writing style or product docs into a local model and delivers it as a custom 'brand voice' AI assistant.",
+    "A small business owner runs their own AI chatbot for internal use (drafting replies, summarizing documents) with zero per-message cost.",
+    "A reseller sets up pre-configured local AI machines for clients who want AI capability without a subscription or data-privacy risk."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell custom fine-tuned 'brand voice' or domain-specific local AI assistants as one-time builds",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a flat monthly fee to maintain and update a client's local AI setup",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Fine-tune a small open model on one client's own writing or FAQ docs this weekend, package it with this app, and sell it as a $300-800 'your own AI assistant, trained on your content' delivery.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

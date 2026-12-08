@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "magnitudedev",
+  "name": "magnitude",
+  "full_name": "magnitudedev/magnitude",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "language": "Rust",
+  "stars_total": 12395,
+  "stars_today": 1416,
+  "one_liner": "A program that lets powerful AI models run on an ordinary laptop or desktop by cleverly splitting the work across the graphics card, memory, and storage \u2014 no cloud subscription or server needed.",
+  "buyer": "A privacy-conscious small business owner (lawyer, therapist, boutique consultancy) who wants to use AI on sensitive client data without sending it to a cloud provider.",
+  "business_use_cases": [
+    "A consultant sets up a fully local AI assistant on a client's own office machine for firms (legal, medical, financial) that are barred from sending data to the cloud.",
+    "A small business runs its own custom AI chatbot for internal use at zero ongoing API cost, just the one-time setup fee.",
+    "An IT reseller bundles a pre-configured 'private AI in a box' desktop as a product line for regulated-industry clients."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell one-time 'private AI setup' installations to law firms, clinics, and financial advisors who can't use cloud AI",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer an ongoing support/maintenance plan for the local AI setup",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Set this up on a spare machine this weekend, load a capable open model, and pitch it to one local law firm or clinic as a $500-1500 'your own private AI, data never leaves the building' install.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

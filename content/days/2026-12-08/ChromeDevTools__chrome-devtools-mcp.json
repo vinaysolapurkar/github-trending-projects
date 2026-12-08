@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "ChromeDevTools",
+  "name": "chrome-devtools-mcp",
+  "full_name": "ChromeDevTools/chrome-devtools-mcp",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "description": "Chrome DevTools for coding agents",
+  "language": "TypeScript",
+  "stars_total": 61988,
+  "stars_today": 400,
+  "one_liner": "A tool that lets an AI coding assistant open a real Chrome browser, click around, and read the screen like a human tester would.",
+  "buyer": "A freelance web developer who wants to sell 'AI-assisted QA' to small business clients without hiring a human tester.",
+  "business_use_cases": [
+    "A solo web dev offers automated bug-hunting on client sites: the AI browses the site, screenshots broken pages, and writes a report.",
+    "A small QA shop wires this into a nightly check that catches visual regressions on a client's e-commerce site before customers do.",
+    "An agency uses it to generate 'before/after' performance reports for website speed-up projects, as proof of value to the client."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a recurring 'AI website health check' report (broken links, slow pages, console errors) to small business website owners",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Offer one-time automated QA sweeps for agencies launching new client sites",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build a weekend script that uses this MCP server to crawl a client's site nightly, screenshot any JS console errors, and email a plain-English weekly report \u2014 sell it to small e-commerce owners for $29/month.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

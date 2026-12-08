@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-08",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing today or recently edits or automates short-form video; we'll notify when it trends." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography tool has trended." },
+    { "problem_id": "p003", "repo": "cursor/plugins", "why": "Its Continual Learning plugin writes incremental memory updates so a coding agent keeps project context between sessions; still the best fit from recent days.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "These skills enforce disciplined, non-bloated engineering practices to keep coding agents from over-engineering; still the best fit from recent days.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No PDF or research-organization tool trended today." },
+    { "problem_id": "p006", "repo": null, "why": "Nothing today generates visuals or footage for explainer content." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tool trended today." },
+    { "problem_id": "p008", "repo": "magnitudedev/magnitude", "why": "It runs capable AI models entirely on a law firm's own Mac or PC by splitting the work across GPU, RAM, and SSD, so client data never has to leave the building or reach a cloud provider.", "confidence": "high" },
+    { "problem_id": "p009", "repo": "debpalash/VoiceStudio", "why": "VoiceStudio narrates and produces audiobook-quality voice in hundreds of languages, turning a written blog post straight into narrated audio for video.", "confidence": "high" },
+    { "problem_id": "p010", "repo": null, "why": "Nothing today is a private note-taking app; the local-AI tools trending are chat/code assistants, not notes, so they don't genuinely fit." },
+    { "problem_id": "p011", "repo": "RinDig/icm-architect", "why": "It restructures a messy existing folder, repo, or vault into clearly numbered, labeled workspaces, which is the fastest way for a new hire to see how an inherited codebase fits together.", "confidence": "high" },
+    { "problem_id": "p012", "repo": "andrewyng/openworker", "why": "Its Harness SDK gives a founder with no infra experience a working starting point and a desktop app to build an agentic AI product instead of starting from zero.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "Nothing today or recently is a restaurant inventory tool." }
+  ]
+}

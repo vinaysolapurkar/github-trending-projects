@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "ruvnet",
+  "name": "ruflo",
+  "full_name": "ruvnet/ruflo",
+  "url": "https://github.com/ruvnet/ruflo",
+  "description": "\ud83c\udf0a The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+  "language": "TypeScript",
+  "stars_total": 83184,
+  "stars_today": 135,
+  "one_liner": "A framework for running teams of AI agents together on a task, like a project manager coordinating a crew of interns who never sleep.",
+  "buyer": "A technical founder who wants to launch an 'AI operations team' product for small businesses but doesn't want to build multi-agent coordination from scratch.",
+  "business_use_cases": [
+    "An agency builds a packaged 'AI back office' (research, drafting, QA agents working together) and resells it to small businesses as a monthly service.",
+    "A SaaS startup uses it internally to automate multi-step support workflows (triage, draft reply, escalate) without hiring a support team.",
+    "A dev shop offers it as the engine behind custom 'automated workflow' builds for clients who want several AI tasks chained together reliably."
+  ],
+  "money_ideas": [
+    {
+      "idea": "License a packaged multi-agent workflow (built on this) as a subscription product for a specific vertical (e.g. e-commerce support)",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Charge agencies a usage-based fee for running their client workflows through a hosted version",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Pick one repetitive multi-step business task (lead qualification, content research + draft, support triage) and wire up a 3-agent pipeline this weekend; pitch it to one small business as a $99/month 'AI team' add-on.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

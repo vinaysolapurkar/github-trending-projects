@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "owner": "grafana",
+  "name": "loki",
+  "full_name": "grafana/loki",
+  "url": "https://github.com/grafana/loki",
+  "description": "Like Prometheus, but for logs.",
+  "language": "Go",
+  "stars_total": 29417,
+  "stars_today": 28,
+  "one_liner": "A system that collects and makes searchable all the logs (the behind-the-scenes text messages) that a company's software constantly produces, so engineers can find the cause of a problem fast.",
+  "buyer": "There's no non-developer buyer; it's engineering infrastructure bought by ops and platform teams.",
+  "business_use_cases": [
+    "A DevOps consultancy includes log aggregation setup in incident-response readiness packages for clients.",
+    "A SaaS company uses it internally to debug customer-reported issues faster, cutting support resolution time.",
+    "An MSP bundles centralized logging across all client infrastructure it manages."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Fold log aggregation setup into a paid 'production readiness' consulting package",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Nothing to steal as a standalone product \u2014 purely internal tooling with value only inside a larger paid infrastructure engagement.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

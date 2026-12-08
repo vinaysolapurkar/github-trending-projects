@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "owner": "nodejs",
+  "name": "node",
+  "full_name": "nodejs/node",
+  "url": "https://github.com/nodejs/node",
+  "description": "Node.js JavaScript runtime \u2728\ud83d\udc22\ud83d\ude80\u2728",
+  "language": "JavaScript",
+  "stars_total": 123675,
+  "stars_today": 79,
+  "one_liner": "The engine that lets JavaScript \u2014 the language web pages use \u2014 also run servers and apps outside the browser.",
+  "buyer": "There's no realistic buyer; it's free, foundational infrastructure that every JavaScript developer already uses without paying for it.",
+  "business_use_cases": [
+    "Every JavaScript-based SaaS product in existence runs on it, but nobody pays for Node.js itself, only for products built with it.",
+    "A hosting company sells managed Node.js runtimes as part of its platform pricing.",
+    "A consultancy bills clients for building and maintaining Node.js backends, not for the runtime itself."
+  ],
+  "money_ideas": [
+    {
+      "idea": "No direct monetization path for the runtime itself \u2014 value is entirely in what's built on top of it",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Nothing to steal \u2014 it's the plumbing everything else runs on, not a product. Skip it.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

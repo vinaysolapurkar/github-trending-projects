@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "jesdga95",
+  "name": "basalt",
+  "full_name": "jesdga95/basalt",
+  "url": "https://github.com/jesdga95/basalt",
+  "description": "Local inference engine optimized for NVIDIA Blackwell",
+  "language": "C++",
+  "stars_total": 4360,
+  "stars_today": 616,
+  "one_liner": "Software that lets powerful AI chatbots run entirely on a company's own high-end computer instead of a cloud service, so data never leaves the building.",
+  "buyer": "A mid-size firm with strict data rules (finance, legal, defense contractor) that wants ChatGPT-level AI capability but is contractually or legally barred from sending data to outside cloud providers.",
+  "business_use_cases": [
+    "A systems integrator sells and installs a dedicated on-premise AI server for a regulated client, built around this engine.",
+    "A financial firm runs internal document analysis and drafting entirely on hardware it owns, avoiding any cloud AI vendor risk.",
+    "A reseller bundles the right GPU hardware plus this software as a turnkey 'private AI appliance' product line."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell turnkey on-premise AI server builds (hardware + this software + setup) to regulated-industry clients",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Charge an annual support and model-update contract for the installed system",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This needs specific high-end GPU hardware, so it's not a cheap weekend build \u2014 but if you have access to that hardware, package one install for a local firm with strict data rules and charge for the setup plus a support contract.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

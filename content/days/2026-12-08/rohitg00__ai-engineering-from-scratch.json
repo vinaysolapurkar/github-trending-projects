@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "rohitg00",
+  "name": "ai-engineering-from-scratch",
+  "full_name": "rohitg00/ai-engineering-from-scratch",
+  "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+  "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+  "language": "Python",
+  "stars_total": 82143,
+  "stars_today": 219,
+  "one_liner": "A free, structured course that teaches people how to actually build and ship AI products, step by step, instead of just reading about AI.",
+  "buyer": "A career-switcher or junior developer who wants a credible, structured path into AI engineering roles and would pay for a guided version with feedback.",
+  "business_use_cases": [
+    "A bootcamp uses the free curriculum as marketing, then upsells a paid cohort with mentorship, code review, and a job-placement track.",
+    "A corporate L&D team adapts the material into an internal 'upskill our engineers for AI' training program they pay a consultant to deliver.",
+    "A content creator builds a paid newsletter or Discord community around working through the curriculum together with live office hours."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Run a paid cohort-based course layered on top of the free curriculum, with mentorship and projects reviewed live",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sell corporate training workshops built from the same material",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Turn the first three modules into a 4-week paid cohort with weekly live Q&A and project reviews; charge $199 and validate demand with one small cohort before building more.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

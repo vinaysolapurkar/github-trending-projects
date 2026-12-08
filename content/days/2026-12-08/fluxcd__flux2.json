@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "owner": "fluxcd",
+  "name": "flux2",
+  "full_name": "fluxcd/flux2",
+  "url": "https://github.com/fluxcd/flux2",
+  "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+  "language": "Go",
+  "stars_total": 8602,
+  "stars_today": 5,
+  "one_liner": "A tool that automatically keeps a company's live servers in sync with what's written in a Git repository, so deployments happen without a human clicking buttons.",
+  "buyer": "There's no non-developer buyer; this is infrastructure plumbing bought by platform teams, not individuals.",
+  "business_use_cases": [
+    "A DevOps consultancy sets up GitOps pipelines with Flux as a fixed deliverable when migrating a client to Kubernetes.",
+    "An agency managing several clients' infrastructure uses it to standardize deployments across all of them, reducing their own ops overhead.",
+    "A platform-as-a-service startup builds its deployment pipeline on top of Flux instead of writing custom deploy tooling."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Fold GitOps setup with Flux into a flat-fee 'Kubernetes migration' consulting package",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Nothing to steal as a standalone product \u2014 valuable but purely internal infrastructure tooling with no direct buyer.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

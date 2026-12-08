@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "owner": "rancher",
+  "name": "rancher",
+  "full_name": "rancher/rancher",
+  "url": "https://github.com/rancher/rancher",
+  "description": "Complete container management platform",
+  "language": "Go",
+  "stars_total": 26137,
+  "stars_today": 2,
+  "one_liner": "A dashboard that lets a company manage many Kubernetes servers across different cloud providers from one place, instead of juggling separate tools for each.",
+  "buyer": "There's no non-developer buyer; it's enterprise infrastructure bought by IT and platform teams managing their own server fleets.",
+  "business_use_cases": [
+    "A managed-infrastructure provider uses it as the dashboard behind a 'we manage your Kubernetes for you' service for mid-size companies.",
+    "A consultancy standardizes multi-cloud deployments across several clients using Rancher as the common management layer.",
+    "An enterprise IT team cuts the headcount needed to manage scattered Kubernetes clusters by centralizing control in Rancher."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a managed multi-cluster Kubernetes service built on Rancher, billed per cluster",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Not a weekend project \u2014 valuable only as part of a larger paid infrastructure-management offering aimed at companies already running Kubernetes at scale.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "BitterSecurity",
+  "name": "Decepticon",
+  "full_name": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "language": "Python",
+  "stars_total": 8903,
+  "stars_today": 713,
+  "one_liner": "An AI agent that automatically probes a computer system for security weaknesses the way a hired hacker would, then writes up what it found.",
+  "buyer": "A boutique cybersecurity firm or freelance penetration tester who wants to offer faster, cheaper security assessments to small and mid-size businesses.",
+  "business_use_cases": [
+    "A security consultant uses it to run an initial automated sweep on a client's systems before doing deeper manual testing, cutting billable hours.",
+    "A small MSP (managed service provider) adds 'automated vulnerability scanning' as a new recurring line item for its existing client base.",
+    "A startup building a security-testing SaaS uses this as the engine behind a self-serve 'scan my app' product for other small businesses."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer discounted automated-first-pass security assessments to small businesses that can't afford full manual pentests",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Bundle recurring automated scans into an MSP's existing monthly security retainer",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This is a genuine dual-use security tool \u2014 only use it on systems you're authorized to test. If you already do security consulting, trial it on one client's staging environment (with written permission) and offer the faster turnaround as a new tier.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

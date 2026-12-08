@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "owner": "prometheus",
+  "name": "prometheus",
+  "full_name": "prometheus/prometheus",
+  "url": "https://github.com/prometheus/prometheus",
+  "description": "The Prometheus monitoring system and time series database.",
+  "language": "Go",
+  "stars_total": 68312,
+  "stars_today": 42,
+  "one_liner": "A system that constantly watches a company's servers and software, collecting numbers like 'how busy is this' so engineers get alerted before things break.",
+  "buyer": "There's no non-developer buyer; it's monitoring infrastructure bought by engineering and ops teams, not individuals.",
+  "business_use_cases": [
+    "A DevOps consultancy sets up monitoring dashboards for clients as part of a reliability-focused engagement.",
+    "A startup uses it to catch outages before customers notice, protecting its own reputation.",
+    "An MSP adds server monitoring as a recurring line item on top of existing infrastructure contracts."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer managed monitoring setup and alerting as a recurring add-on to infrastructure clients",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Nothing to steal as a standalone product \u2014 valuable only bundled into a broader paid infrastructure or reliability service.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

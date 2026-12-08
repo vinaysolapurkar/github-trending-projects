@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "zeux",
+  "name": "meshoptimizer",
+  "full_name": "zeux/meshoptimizer",
+  "url": "https://github.com/zeux/meshoptimizer",
+  "description": "Mesh optimization library that makes meshes smaller and faster to render",
+  "language": "C++",
+  "stars_total": 9227,
+  "stars_today": 60,
+  "one_liner": "A tool that shrinks 3D models (like characters or objects in a video game) so they load faster and run smoother, without looking noticeably worse.",
+  "buyer": "An indie game studio or 3D web developer who needs their game or product configurator to load fast on phones and low-end PCs without hiring a dedicated graphics engineer.",
+  "business_use_cases": [
+    "A freelance graphics engineer offers a 'make your game load faster' optimization pass as a paid service to indie studios.",
+    "An e-commerce platform selling 3D product configurators (furniture, sneakers) uses it to keep models light enough to load instantly on mobile.",
+    "A web agency building browser-based 3D experiences bakes it into their pipeline to guarantee smooth performance across devices."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer fixed-price 3D asset optimization passes to indie game studios before launch",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Bundle it into a broader 3D web development agency's service as a performance guarantee",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Find one indie game studio or 3D e-commerce site with slow-loading models, run their assets through this, and sell the before/after speed improvement as a $200-500 optimization pass.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

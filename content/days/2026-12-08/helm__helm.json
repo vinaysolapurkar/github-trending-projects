@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "owner": "helm",
+  "name": "helm",
+  "full_name": "helm/helm",
+  "url": "https://github.com/helm/helm",
+  "description": "The Kubernetes Package Manager",
+  "language": "Go",
+  "stars_total": 30648,
+  "stars_today": 17,
+  "one_liner": "A tool that packages up Kubernetes software so engineers can install it with one command instead of configuring dozens of files by hand.",
+  "buyer": "There's no realistic non-developer buyer; its only audience is platform engineers who already install it for free as plumbing.",
+  "business_use_cases": [
+    "A DevOps consultancy uses Helm charts as a deliverable when onboarding clients onto Kubernetes, bundling it into a larger infrastructure contract.",
+    "A SaaS vendor packages its own product as a Helm chart so enterprise customers can self-host it, as part of an enterprise sales tier.",
+    "A platform engineering team standardizes internal deployments with Helm to cut the time spent configuring new services."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Bundle Helm chart authoring and maintenance into a paid Kubernetes consulting retainer",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Honestly, nothing to steal here as a standalone product \u2014 it's foundational dev infrastructure with no direct consumer monetization path. Skip it.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

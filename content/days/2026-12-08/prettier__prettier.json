@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "owner": "prettier",
+  "name": "prettier",
+  "full_name": "prettier/prettier",
+  "url": "https://github.com/prettier/prettier",
+  "description": "Prettier is an opinionated code formatter.",
+  "language": "JavaScript",
+  "stars_total": 52536,
+  "stars_today": 17,
+  "one_liner": "A tool that automatically reformats code into a consistent, tidy style so programmers stop arguing about spacing and indentation.",
+  "buyer": "There's no non-developer buyer; it's free developer tooling used by programmers who would never pay for it directly.",
+  "business_use_cases": [
+    "A coding bootcamp includes it in curriculum so students learn industry-standard formatting habits for free.",
+    "A code-quality consultancy configures it as part of a 'clean up your codebase' audit engagement for client teams.",
+    "A dev tooling vendor bundles it invisibly inside a broader paid IDE or CI product as expected baseline tooling."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Include formatting setup as a line item in a paid 'codebase health audit' for engineering teams",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Nothing to build here \u2014 it's a mature, free utility every serious JS project already uses. Skip it.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

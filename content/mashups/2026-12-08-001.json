@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-08-001",
+  "date": "2026-12-08",
+  "repo_a": "jackwener/OpenCLI",
+  "repo_b": "andrewyng/openworker",
+  "title": "The Agency-in-a-Box for Any Business Without an API",
+  "pitch": "OpenCLI turns any website into something an AI agent can operate through a user's own logged-in browser, even sites with no official API — supplier portals, government forms, billing dashboards. OpenWorker gives anyone a working AI 'employee' and a Harness SDK to build custom automated workflows without writing agent infrastructure from scratch. Wire them together and a one-person shop can sell small businesses a genuinely useful 'AI employee' that doesn't just chat — it logs into the client's actual tools and does the chore: checking a supplier's stock page every morning, filing the same recurring form, pulling numbers off a billing portal into a spreadsheet. That's the exact gap between 'AI assistant demo' and 'AI assistant clients will actually pay a monthly fee for': it has to touch the real, API-less tools small businesses already use.",
+  "why_now": "Both trended today and solve opposite halves of the same problem — OpenWorker gives the AI a body to do office work, OpenCLI gives it hands that work on any website — so together they close the gap that keeps 'AI employee' products from being more than a chatbot."
+}

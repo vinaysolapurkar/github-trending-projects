@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-08",
+  "owner": "goharbor",
+  "name": "harbor",
+  "full_name": "goharbor/harbor",
+  "url": "https://github.com/goharbor/harbor",
+  "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+  "language": "Go",
+  "stars_total": 29893,
+  "stars_today": 22,
+  "one_liner": "A secure storage locker for the software packages ('container images') a company's apps are built from, with checks to make sure nothing malicious sneaks in.",
+  "buyer": "There's no non-developer buyer; it's security infrastructure bought by engineering and security teams, not individuals.",
+  "business_use_cases": [
+    "A DevOps consultancy sets up Harbor as part of a 'secure your software supply chain' package for compliance-conscious clients.",
+    "A regulated industry (finance, healthcare) uses it to satisfy audit requirements around where and how software images are stored and scanned.",
+    "A platform team centralizes image storage across multiple product teams to reduce duplicated infrastructure."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Fold Harbor setup and policy configuration into a paid security/compliance consulting engagement",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Nothing to steal as a standalone product \u2014 pure backend infrastructure with value only inside a larger paid compliance or DevOps engagement.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

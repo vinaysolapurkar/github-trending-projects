@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-08",
+  "owner": "RinDig",
+  "name": "icm-architect",
+  "full_name": "RinDig/icm-architect",
+  "url": "https://github.com/RinDig/icm-architect",
+  "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+  "language": "Python",
+  "stars_total": 9573,
+  "stars_today": 1704,
+  "one_liner": "An AI helper that takes a messy pile of files, notes, or an old project and reorganizes it into clearly labeled, numbered folders so anyone can see what's going on at a glance.",
+  "buyer": "A solo consultant or agency owner drowning in client folders (contracts, research, deliverables scattered across Drive/Dropbox) who wants order without hiring an ops person.",
+  "business_use_cases": [
+    "An operations consultant offers a 'folder detox' service: feed in a client's messy shared drive, get back a clean, numbered, self-explanatory workspace within a day.",
+    "A law firm or accounting shop uses it to restructure case files so any new hire can find the right document without asking a senior partner.",
+    "A content agency applies it to reorganize years of scattered campaign assets into a structure new freelancers can navigate on day one."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer flat-fee 'organize my digital mess' sessions to solo professionals and small firms",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sell it as an onboarding add-on inside a broader ops-consulting retainer",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Pick one overwhelmed freelancer or small-firm owner this week, run this against their shared drive, hand back a reorganized workspace with a one-page map \u2014 charge $200-400 flat.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-08T12:10:00.000Z"
+}

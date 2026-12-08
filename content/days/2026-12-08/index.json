@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-08",
+  "projects": [
+    "BitterSecurity__Decepticon",
+    "ChromeDevTools__chrome-devtools-mcp",
+    "RinDig__icm-architect",
+    "andrewyng__openworker",
+    "elastic__elasticsearch",
+    "fluxcd__flux2",
+    "goharbor__harbor",
+    "grafana__loki",
+    "helm__helm",
+    "jackwener__OpenCLI",
+    "jesdga95__basalt",
+    "magnitudedev__magnitude",
+    "nodejs__node",
+    "prettier__prettier",
+    "prometheus__prometheus",
+    "rancher__rancher",
+    "rohitg00__ai-engineering-from-scratch",
+    "ruvnet__ruflo",
+    "thesysdev__openui",
+    "unslothai__unsloth",
+    "zeux__meshoptimizer"
+  ]
+}
