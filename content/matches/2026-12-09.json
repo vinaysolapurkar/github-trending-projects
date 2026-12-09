@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-09",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing trending today handles video editing for social media; we'll notify when it trends." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photo tool trended today." },
+    { "problem_id": "p003", "repo": "hindsightai/hindsight", "why": "It's built specifically so AI agents remember and learn across sessions instead of forgetting everything, exactly this complaint.", "confidence": "high" },
+    { "problem_id": "p004", "repo": null, "why": "Today's agent tools focus on coordination and memory, not on curbing bloated or over-engineered AI-generated code." },
+    { "problem_id": "p005", "repo": null, "why": "No research/PDF organization tool trended today." },
+    { "problem_id": "p006", "repo": null, "why": "No video/visual-explainer tool trended today." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tool trended today." },
+    { "problem_id": "p008", "repo": "unslothai/unsloth", "why": "It's a desktop app for running AI chat entirely on your own machine, no cloud, which is exactly the no-leak requirement for client data.", "confidence": "medium" },
+    { "problem_id": "p009", "repo": null, "why": "No blog-to-video narration tool trended today." },
+    { "problem_id": "p010", "repo": null, "why": "Today's local-AI apps are chat/image/coding tools, not note-taking apps, so it would be a forced fit for a notes alternative." },
+    { "problem_id": "p011", "repo": null, "why": "No tool trended today aimed specifically at mapping or explaining an unfamiliar codebase." },
+    { "problem_id": "p012", "repo": "XiaomingX/ai-money-maker-handbook", "why": "It's a crowd-sourced list of concrete AI side-hustle ideas, a reasonable starting point for someone who doesn't know where to begin, though it's inspiration, not a product to build on.", "confidence": "low" },
+    { "problem_id": "p013", "repo": null, "why": "No inventory-management tool trended today." }
+  ]
+}

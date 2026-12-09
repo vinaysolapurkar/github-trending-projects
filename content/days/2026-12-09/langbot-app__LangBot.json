@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "owner": "langbot-app",
+  "name": "LangBot",
+  "full_name": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "description": "Production-grade platform for building agentic IM bots - Agent, knowledge base orchestration, plugin system - Bots for Discord / Slack / LINE / Telegram / WeChat / Feishu / DingTalk / QQ / Matrix, integrated with ChatGPT, DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi and more.",
+  "language": "Python",
+  "stars_total": 20270,
+  "stars_today": 282,
+  "one_liner": "A toolkit for building an AI chatbot that lives inside apps people already use, like Discord, Slack, Telegram, or WeChat, and can answer questions using a company's own documents.",
+  "buyer": "A small business owner or community manager who wants a smart chatbot in their existing Discord, Slack, or WeChat group without hiring a developer to build one from scratch.",
+  "business_use_cases": [
+    "A community manager for a paid Discord membership sets up a bot that answers member questions instantly using the group's FAQs and rules, cutting moderator workload.",
+    "An agency builds and sells custom branded chatbots on this platform for small businesses' Telegram or WeChat customer channels, billing a setup fee plus monthly maintenance.",
+    "An e-commerce seller in a region where WeChat/QQ dominate deploys a sales assistant bot that answers product questions and nudges customers toward checkout."
+  ],
+  "money_ideas": [
+    { "idea": "Build and sell custom branded chatbots for small businesses' chat platforms, with a setup fee plus monthly hosting/maintenance", "revenue_model": "subscription" },
+    { "idea": "Offer a 'bot for your community' package to paid Discord or Telegram group owners", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Pick one active paid community (Discord server, WeChat group) you have access to and build them a bot this weekend that answers their top 10 recurring questions, then pitch it as a monthly-maintained service.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "owner": "mksglu",
+  "name": "context-mode",
+  "full_name": "mksglu/context-mode",
+  "url": "https://github.com/mksglu/context-mode",
+  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "language": "JavaScript",
+  "stars_total": 35213,
+  "stars_today": 117,
+  "one_liner": "A plugin that keeps an AI coding assistant from drowning in its own output, so it stays fast and focused on long tasks instead of forgetting earlier context.",
+  "buyer": "A development team running AI coding agents all day who is frustrated by agents losing track mid-task or burning through usage limits on long sessions.",
+  "business_use_cases": [
+    "A dev agency installs it across its team's machines so AI-assisted coding sessions run longer and more reliably without constantly restarting context.",
+    "A platform that resells AI coding subscriptions to developers bundles this as a free efficiency tip to reduce client complaints about agents 'losing the thread.'",
+    "A consultant who sets up AI coding workflows for other companies includes this as part of a paid 'AI coding setup' service."
+  ],
+  "money_ideas": [
+    { "idea": "Charge companies a flat fee to audit and tune their team's AI coding agent setup, including tools like this", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is free, developer-only tooling with no real business model of its own (the project's own paid tier is a separate hosted product, not this repo). If you set up AI coding workflows for clients, add it to your standard setup checklist and mention the improvement as part of a paid consulting engagement.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

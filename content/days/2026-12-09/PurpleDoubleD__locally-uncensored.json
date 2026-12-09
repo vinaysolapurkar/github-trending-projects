@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "owner": "PurpleDoubleD",
+  "name": "locally-uncensored",
+  "full_name": "PurpleDoubleD/locally-uncensored",
+  "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+  "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "language": "TypeScript",
+  "stars_total": 5747,
+  "stars_today": 463,
+  "one_liner": "A single desktop app that gives anyone AI chat, image generation, video generation, and a coding helper, all running on their own computer with no sign-up or cloud subscription required to get started.",
+  "buyer": "A small creative studio or solo creator who wants AI image and video tools without paying multiple monthly subscriptions to different cloud AI services.",
+  "business_use_cases": [
+    "A freelance designer uses the bundled image/video generation to produce client mockups and social content without juggling five separate AI subscriptions.",
+    "A reseller sets up and configures this app on client machines for small businesses that want 'AI capability' without ongoing cloud bills, charging a setup fee.",
+    "A YouTuber or course creator builds tutorial content around the app's free local AI stack, monetized through ads or a paid deep-dive course."
+  ],
+  "money_ideas": [
+    { "idea": "Charge a one-time setup and training fee to install and configure the app for non-technical small business owners", "revenue_model": "one-off" },
+    { "idea": "Create and sell a paid tutorial course on getting the most out of free local AI tools like this one", "revenue_model": "one-off" }
+  ],
+  "steal_this": "The app itself is free, so the money is in the install-and-teach gap. Offer a one-hour paid 'set this up on your computer and show you how to use it' session to a local creator or small business this weekend.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

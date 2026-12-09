@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "owner": "unslothai",
+  "name": "unsloth",
+  "full_name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+  "language": "Python",
+  "stars_total": 82678,
+  "stars_today": 344,
+  "one_liner": "A desktop app that lets anyone download, run, and even custom-train AI models on their own computer, without writing code or using the cloud.",
+  "buyer": "A small company's in-house 'AI champion' who wants to fine-tune a model on the company's own documents or data without sending anything to an outside AI provider.",
+  "business_use_cases": [
+    "A customer-support manager fine-tunes a local model on past support tickets so it can draft replies in the company's own voice, with no data leaving the office.",
+    "A boutique AI consultant offers 'train your own custom chatbot in a day' sessions to small businesses, using this app to do the training live on the client's hardware.",
+    "An indie app developer uses it to prototype and test fine-tuned models cheaply before deciding which one is worth deploying to paying customers."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a half-day 'custom AI model workshop' to small businesses, where you fine-tune a model on their own data live", "revenue_model": "one-off" },
+    { "idea": "Offer ongoing fine-tuning and maintenance retainers for companies that adopt a custom local model", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Find one business owner sitting on a pile of past emails, tickets, or documents and offer to fine-tune a free local model on that data as a one-day paid pilot, so they see a usable custom assistant before committing to anything bigger.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

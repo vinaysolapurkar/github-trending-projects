@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "owner": "magnitudedev",
+  "name": "magnitude",
+  "full_name": "magnitudedev/magnitude",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "language": "Rust",
+  "stars_total": 13992,
+  "stars_today": 1585,
+  "one_liner": "Software that lets a regular laptop or desktop run big AI models that would normally need an expensive server, by cleverly splitting the model across the computer's memory and storage.",
+  "buyer": "A small AI-powered app or consultancy that wants to offer 'runs fully on your machine, no cloud fees, no data leaves the building' as a selling point to privacy-conscious clients.",
+  "business_use_cases": [
+    "A boutique IT consultancy sells a 'private AI assistant' package to law firms and clinics, installed on office desktops with no cloud API bills.",
+    "A software reseller builds and sells pre-configured 'AI workstation' PCs to small businesses that want AI features without recurring subscription costs.",
+    "An indie developer offers a one-time-purchase desktop app (writing, coding, research) that uses this engine instead of charging users a monthly AI subscription."
+  ],
+  "money_ideas": [
+    { "idea": "Sell pre-built 'local AI' hardware + software bundles to privacy-sensitive small businesses", "revenue_model": "one-off" },
+    { "idea": "Charge a setup and support fee for installing and tuning local AI on a client's existing office machines", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Pick one privacy-sensitive local business (a law firm, a clinic, an accountant) and offer them a one-time install of a local AI assistant on their existing office PC this weekend, pitched purely on 'nothing leaves this building.'",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

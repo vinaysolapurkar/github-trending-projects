@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "owner": "ruvnet",
+  "name": "ruflo",
+  "full_name": "ruvnet/ruflo",
+  "url": "https://github.com/ruvnet/ruflo",
+  "description": "The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems with adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes integrations.",
+  "language": "TypeScript",
+  "stars_total": 83624,
+  "stars_today": 470,
+  "one_liner": "A toolkit that lets a coding AI assistant spin up a whole team of smaller AI helpers to tackle a software project together instead of working alone.",
+  "buyer": "A software agency or solo developer who wants to take on more client coding work than they have hours for, by having AI do more of the legwork under supervision.",
+  "business_use_cases": [
+    "A solo freelance developer uses it to delegate repetitive parts of client projects (writing tests, cleaning up a module) to AI helpers, taking on more clients at once.",
+    "A small dev agency standardizes this as their internal 'first pass' step on every project, then bills clients for the faster turnaround.",
+    "A coding bootcamp or course creator builds a paid tutorial series teaching developers how to use agent swarms for real client work."
+  ],
+  "money_ideas": [
+    { "idea": "Advertise 'faster delivery, same price' to clients while using agent swarms internally to cut your own hours", "revenue_model": "one-off" },
+    { "idea": "Sell a course or coaching package teaching other freelancers to use agent-swarm workflows profitably", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is a developer productivity tool, not something a non-technical buyer pays for directly. If you freelance, use it on your next client project to finish faster, then pocket the time saved or take on a second client in parallel.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

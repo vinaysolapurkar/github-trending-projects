@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "owner": "ethanplusai",
+  "name": "sellbird",
+  "full_name": "ethanplusai/sellbird",
+  "url": "https://github.com/ethanplusai/sellbird",
+  "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+  "language": "Python",
+  "stars_total": 9355,
+  "stars_today": 241,
+  "one_liner": "An AI salesperson that finds businesses who might want what you're selling, finds the right person to contact, writes them a personal-sounding email, sends it, and manages the replies, so you don't have to do cold outreach yourself.",
+  "buyer": "A freelancer, consultant, or small B2B company founder who needs new clients but has no time or budget for a sales team.",
+  "business_use_cases": [
+    "A freelance web designer uses it to find local businesses without a decent website and sends personalized pitches automatically every week.",
+    "A B2B SaaS founder runs it to find companies hiring for a role their tool replaces or supports, and reaches out with a relevant pitch.",
+    "A sales-as-a-service agency offers 'done-for-you outbound' to other small businesses, using this as the engine behind a managed service they resell."
+  ],
+  "money_ideas": [
+    { "idea": "Run it for your own business to generate a steady stream of warm leads instead of paying for ads", "revenue_model": "one-off" },
+    { "idea": "Offer it as a managed 'outbound sales' service to other small businesses who don't want to run it themselves", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Point it at a narrow, specific niche (e.g. 'dentists without online booking in your city') this weekend, let it find and draft outreach to 20 of them, and review the drafts before sending; approving sends stays manual by design.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

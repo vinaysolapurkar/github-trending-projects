@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "owner": "rancher",
+  "name": "rancher",
+  "full_name": "rancher/rancher",
+  "url": "https://github.com/rancher/rancher",
+  "description": "Complete container management platform",
+  "language": "Go",
+  "stars_total": 26298,
+  "stars_today": 168,
+  "one_liner": "A dashboard that helps technical teams manage the servers and software containers that run their company's apps, across many machines at once.",
+  "buyer": "A mid-size company's IT or DevOps team that runs its own servers and wants an easier way to manage them without hiring a dedicated infrastructure specialist.",
+  "business_use_cases": [
+    "An IT consultancy sets up and manages Rancher for client companies who run their own servers instead of fully committing to a big cloud provider, saving them cloud spend.",
+    "A managed-hosting provider uses Rancher internally to run many clients' apps on shared infrastructure more efficiently, improving their own margins.",
+    "A freelance DevOps contractor offers 'cut your cloud bill' audits, migrating overpriced cloud setups onto self-managed, Rancher-run infrastructure."
+  ],
+  "money_ideas": [
+    { "idea": "Offer DevOps consulting to set up and maintain Rancher-based infrastructure for companies trying to cut cloud costs", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is pure infrastructure plumbing for technical teams, not something a non-technical buyer evaluates directly. If you do DevOps consulting, use it to pitch a 'reduce your AWS bill' engagement to one overspending client.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

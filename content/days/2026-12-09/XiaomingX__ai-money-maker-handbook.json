@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "owner": "XiaomingX",
+  "name": "ai-money-maker-handbook",
+  "full_name": "XiaomingX/ai-money-maker-handbook",
+  "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+  "description": "ai副业赚钱大集合, a Chinese-language collection of ideas and case studies for making money with AI side projects.",
+  "language": "CSS",
+  "stars_total": 9313,
+  "stars_today": 217,
+  "one_liner": "A crowd-sourced list of ideas (mostly in Chinese) for side hustles that use AI, like making AI-generated images, cloning voices, or reselling AI tools.",
+  "buyer": "Honestly, nobody should pay for this directly. It's a free idea list, not a product, service, or tool.",
+  "business_use_cases": [
+    "A content creator skims it for inspiration on a new AI-assisted side project, like AI-generated children's books or voice cloning services.",
+    "A blogger summarizes and translates the best ideas into English content for their own audience, monetized through their own site, not the list itself.",
+    "An aspiring AI founder uses it as a scan of what's already saturated before picking a less crowded niche."
+  ],
+  "money_ideas": [
+    { "idea": "Translate and curate the best ideas into a paid newsletter or mini-course for an English-speaking audience", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Don't build around this repo itself, it's a link dump with no moat. If anything, read it for inspiration, then pick one specific idea from it (like AI photo restoration) and go build that, not a copy of the list.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

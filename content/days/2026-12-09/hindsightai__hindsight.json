@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-09",
+  "owner": "hindsightai",
+  "name": "hindsight",
+  "full_name": "hindsightai/hindsight",
+  "url": "https://github.com/hindsightai/hindsight",
+  "description": "Hindsight: Agent Memory That Learns",
+  "language": "Python",
+  "stars_total": 66940,
+  "stars_today": 1563,
+  "one_liner": "A memory system that lets AI assistants actually remember and learn from past conversations and tasks, instead of forgetting everything each time.",
+  "buyer": "A company building its own AI-powered product (support bot, internal assistant, sales agent) that needs it to remember customer history across sessions without building that from scratch.",
+  "business_use_cases": [
+    "A SaaS company bolts this onto their support chatbot so it remembers a customer's past issues and preferences across multiple conversations.",
+    "An agency building custom AI agents for clients uses it as the memory layer, saving weeks of custom engineering per project.",
+    "A startup offers a 'memory as a service' add-on to other AI tool builders who don't want to build long-term memory themselves."
+  ],
+  "money_ideas": [
+    { "idea": "Charge AI agent builders a per-seat or per-project integration fee to wire this memory layer into their product", "revenue_model": "one-off" },
+    { "idea": "Resell hosted memory infrastructure to smaller AI startups who don't want to self-host", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is deep infrastructure, valuable to people already building AI products, not to a non-technical buyer. If you build AI agents for clients, integrate it into your next project and charge for the 'your assistant remembers you' feature as a premium tier.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}

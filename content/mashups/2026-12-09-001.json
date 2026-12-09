@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-09-001",
+  "date": "2026-12-09",
+  "repo_a": "ethanplusai/sellbird",
+  "repo_b": "langbot-app/LangBot",
+  "title": "The Outbound Bot That Lives Where Your Leads Already Chat",
+  "pitch": "Sellbird finds companies and decision-makers, verifies their email, and writes personal cold outreach, but it still lives in your inbox. LangBot lets you deploy an AI agent directly into Discord, Telegram, WeChat, Slack and a dozen other chat platforms. Combine them: use Sellbird's discovery and signal-detection engine to find and qualify prospects, then hand the warm lead off to a LangBot-powered agent that reaches them (or replies to them) natively inside the platform where they already hang out, be it a WeChat group, a Discord community, or a Telegram channel, instead of a cold email that lands in spam. A solo consultant or small agency could sell this as a 'full-funnel outbound bot' to B2B companies selling into communities (SaaS tools for Discord server owners, services for WeChat-based merchants) where email is a weak channel but chat platforms are the default.",
+  "why_now": "Both projects trended today for the same underlying reason: businesses want AI to do outbound work autonomously, but for very different channels (email vs. chat). Combining the two targets the growing number of B2B sellers whose actual customers live inside chat communities rather than inboxes, a gap neither tool covers alone."
+}

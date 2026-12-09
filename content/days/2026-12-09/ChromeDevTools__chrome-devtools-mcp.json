@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-09",
+  "owner": "ChromeDevTools",
+  "name": "chrome-devtools-mcp",
+  "full_name": "ChromeDevTools/chrome-devtools-mcp",
+  "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+  "description": "Chrome DevTools for coding agents",
+  "language": "TypeScript",
+  "stars_total": 62579,
+  "stars_today": 577,
+  "one_liner": "A plug-in that lets an AI coding assistant open a real Chrome browser, click around, and read the console and network logs like a human developer debugging a website.",
+  "buyer": "A web development agency that wants its AI coding tools to actually test the sites they build, instead of just writing code blind.",
+  "business_use_cases": [
+    "A freelance web developer has their AI assistant open the client's site, click through the checkout flow, and catch a broken button before the client notices.",
+    "A QA contractor offers 'AI-assisted browser testing' as a cheaper add-on service for small businesses that can't afford a dedicated QA team.",
+    "An agency uses it internally to let their AI coding tools self-verify every page they build before handing it to a human reviewer."
+  ],
+  "money_ideas": [
+    { "idea": "Offer an 'AI QA pass' as a flat-fee add-on to existing web dev or agency contracts", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is plumbing for developer tools, not a product people pay for directly. If you already build websites for clients, wire it into your workflow this weekend to catch bugs before delivery, and quietly bill the time saved as faster turnaround.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-09T12:04:48.000Z"
+}
