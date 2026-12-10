@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "magnitudedev",
+  "name": "magnitude",
+  "full_name": "magnitudedev/magnitude",
+  "url": "https://github.com/magnitudedev/magnitude",
+  "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+  "language": "Rust",
+  "stars_total": 15711,
+  "stars_today": 1750,
+  "one_liner": "Software that lets a regular laptop or desktop run big AI models that would normally need an expensive server, by cleverly juggling the model between the graphics card, memory, and hard drive.",
+  "buyer": "A small software shop or freelance developer who wants to offer clients a 'private AI, runs on your own office PC, no monthly API bill' setup instead of a cloud subscription.",
+  "business_use_cases": [
+    "An IT consultant installs it on a client's existing office workstation so staff get an AI assistant with no per-token cloud bill and no data leaving the building.",
+    "A reseller of refurbished or mid-range PCs bundles this with a pre-picked model as a 'local AI box' product for small businesses that don't want cloud AI subscriptions.",
+    "A hobbyist YouTuber/blogger builds an audience and affiliate income reviewing which consumer hardware runs which models best using this engine's benchmarks."
+  ],
+  "money_ideas": [
+    { "idea": "Sell pre-configured 'local AI appliance' PCs or setup services to small offices wanting data privacy", "revenue_model": "one-off" },
+    { "idea": "Paid support/tuning retainer for businesses running it in production on shared hardware", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build and sell a one-time 'local AI setup' package for a small office: a mid-range PC or existing machine, this engine, and a model picked for their RAM/VRAM, pitched purely on 'no subscription, no data leaves the building'.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

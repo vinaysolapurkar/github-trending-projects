@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "NousResearch",
+  "name": "hermes-agent",
+  "full_name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "language": "Python",
+  "stars_total": 269873,
+  "stars_today": 376,
+  "one_liner": "A personal AI assistant you can text like a friend on Telegram, Discord, WhatsApp or Slack, that remembers things about you over time and can run scheduled tasks like daily reports on its own, even while your phone is off.",
+  "buyer": "A busy solo professional or small-business owner who wants a personal assistant for reminders, research, and daily reports without hiring a human VA.",
+  "business_use_cases": [
+    "A solo real estate agent sets it up on WhatsApp to draft listing descriptions, summarize new leads, and send themselves a daily market-activity report every morning.",
+    "A freelance consultant runs it on a $5 cloud server so it keeps working overnight: nightly backups of client files, a weekly summary of invoices due, delivered to Telegram.",
+    "An agency offers 'set up your own AI assistant' as a productized service for small-business owners who want the benefits of an AI agent but don't want to configure servers themselves."
+  ],
+  "money_ideas": [
+    { "idea": "Done-for-you setup and configuration service for non-technical small-business owners who want a personal AI assistant on their phone", "revenue_model": "one-off" },
+    { "idea": "Ongoing hosting + maintenance package (cloud VM, model costs, tuning) billed monthly to clients who don't want to run their own server", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Set this up for yourself on a cheap VPS with Telegram as the channel, configure two or three cron automations (daily digest, weekly summary), then package that exact setup as a $150 'personal AI assistant, ready in a day' offer for local business owners.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "zed-industries",
+  "name": "gpui",
+  "full_name": "zed-industries/gpui",
+  "url": "https://github.com/zed-industries/gpui",
+  "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+  "language": "Rust",
+  "stars_total": 4007,
+  "stars_today": 918,
+  "one_liner": "A toolkit programmers use to build fast, smooth-looking desktop apps (the same technology behind the Zed code editor), rather than something a non-programmer could use directly.",
+  "buyer": "A software development agency or indie app studio that wants to build a snappy desktop app and is choosing which technical toolkit to build it with.",
+  "business_use_cases": [
+    "A small app studio builds a niche desktop tool (e.g. a specialized editor for a professional trade) on top of it to get a fast, native feel without a huge team.",
+    "A dev agency pitches 'buttery-smooth desktop app' builds to clients who tried Electron and found it sluggish, using this as their technical edge.",
+    "An open-source maintainer builds a community of UI components/examples around it and sells a paid component library or starter kit to other developers using the framework."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a paid starter kit or component library for developers building apps with this framework", "revenue_model": "one-off" },
+    { "idea": "Client app-development services positioned around performance for teams switching off Electron", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is a library for other developers to build with, not an end-user product. The realistic weekend project is a small paid component pack or starter template for other developers adopting the framework, not a consumer app.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

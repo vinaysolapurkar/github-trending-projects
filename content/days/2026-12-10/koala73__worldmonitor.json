@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "koala73",
+  "name": "worldmonitor",
+  "full_name": "koala73/worldmonitor",
+  "url": "https://github.com/koala73/worldmonitor",
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "language": "TypeScript",
+  "stars_total": 91979,
+  "stars_today": 104,
+  "one_liner": "A live dashboard that tracks world news, conflicts, shipping routes, and markets in one place, so you don't have to check a dozen different news sites to know what's happening globally right now.",
+  "buyer": "A logistics or trading company's risk/operations manager who needs to know fast when a shipping route, port, or region gets disrupted.",
+  "business_use_cases": [
+    "A freight forwarder or import/export business monitors shipping chokepoints to re-route cargo before a blockage or conflict adds weeks of delay.",
+    "A boutique investment newsletter writer uses the live feed as a fast research source for daily geopolitical-risk commentary sold to subscribers.",
+    "A consultancy sells a 'country risk briefing' service to mid-size companies expanding internationally, using this as the live data backbone instead of expensive enterprise intelligence tools."
+  ],
+  "money_ideas": [
+    { "idea": "Paid daily/weekly geopolitical risk briefing newsletter built on top of its live feed, for SMBs doing international trade", "revenue_model": "subscription" },
+    { "idea": "White-labeled version sold to logistics or trading firms as an internal ops dashboard with their own branding", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Stand up the dashboard this weekend, pick one narrow vertical (shipping/logistics risk), and launch a $20/month email digest that just summarizes the day's relevant chokepoint and conflict events for import/export business owners.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

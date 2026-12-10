@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-10",
+  "owner": "XiaomingX",
+  "name": "ai-money-maker-handbook",
+  "full_name": "XiaomingX/ai-money-maker-handbook",
+  "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+  "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+  "language": "CSS",
+  "stars_total": 10505,
+  "stars_today": 1193,
+  "one_liner": "A crowd-sourced Chinese-language list of ideas for making extra money with AI, like selling AI-made avatars, voice clones, or ad images, plus links to other idea lists.",
+  "buyer": "Someone with no existing business idea who wants inspiration for a side hustle; this is a reading list, not a product anyone would pay to use.",
+  "business_use_cases": [
+    "An aspiring side-hustler browses it for a starting idea (e.g. AI avatar generation, AI logo design) rather than building anything from the list itself.",
+    "A content creator mines it for video topics ('10 AI side hustles you can start this weekend') and monetizes the resulting audience, not the repo.",
+    "A Chinese-market consultant uses it as a quick primer on which AI service categories (voice cloning, product photos) already have paying demand locally."
+  ],
+  "money_ideas": [
+    { "idea": "Nothing to monetize in the list itself; value is purely as free inspiration for other projects", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Don't build on this directly. Instead, pick one single concrete idea from the list (e.g. 'AI product photo generation for e-commerce sellers') and go build and sell that narrow service this weekend, ignoring the rest of the list.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

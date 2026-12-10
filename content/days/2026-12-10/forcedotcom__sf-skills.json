@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "forcedotcom",
+  "name": "sf-skills",
+  "full_name": "forcedotcom/sf-skills",
+  "url": "https://github.com/forcedotcom/sf-skills",
+  "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+  "language": "Python",
+  "stars_total": 1236,
+  "stars_today": 4,
+  "one_liner": "A pack of ready-made instructions that teaches AI coding assistants how to build Salesforce apps correctly, so a developer can describe what they want in plain English instead of learning Salesforce's own tools from scratch.",
+  "buyer": "A Salesforce consulting shop or freelance Salesforce developer who wants to take on more client projects without hiring more senior engineers.",
+  "business_use_cases": [
+    "A small Salesforce consultancy uses it to let junior staff (or AI assistants supervised by one senior dev) build client apps faster, taking on more fixed-price projects per month.",
+    "A freelance Salesforce developer offers a 'describe your process, get a working app' service, using the skills to turn a client's plain-English request into a working Lightning app or Flow in a single sitting.",
+    "An agency builds a niche template library (e.g. for nonprofits or dental clinics) on top of these skills and resells customized Salesforce setups faster than competitors."
+  ],
+  "money_ideas": [
+    { "idea": "Fixed-price Salesforce app builds for small businesses, delivered faster using AI-assisted skills", "revenue_model": "one-off" },
+    { "idea": "Monthly retainer maintaining and extending client Salesforce orgs using the same AI-assisted workflow", "revenue_model": "subscription" }
+  ],
+  "steal_this": "If you already know Salesforce basics, use this to take on one small-business client this weekend (e.g. a simple custom object + Lightning app for tracking something they currently track in a spreadsheet) and deliver it in a day instead of a week.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

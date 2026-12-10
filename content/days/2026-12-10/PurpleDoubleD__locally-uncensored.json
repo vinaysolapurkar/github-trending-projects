@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "PurpleDoubleD",
+  "name": "locally-uncensored",
+  "full_name": "PurpleDoubleD/locally-uncensored",
+  "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+  "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+  "language": "TypeScript",
+  "stars_total": 6826,
+  "stars_today": 1094,
+  "one_liner": "A single desktop app that gives you AI chat, AI image and video generation, and an AI coding helper, all running on your own computer with no account, no subscription, and no cloud required.",
+  "buyer": "A privacy-conscious small business owner or creator who wants AI image/video/chat tools but doesn't want to pay monthly cloud subscriptions or send their data to a third party.",
+  "business_use_cases": [
+    "A small marketing freelancer generates client social-media images and short video clips locally, avoiding per-image cloud generation fees that eat into thin project margins.",
+    "A local business owner (law firm, clinic) gets an in-house AI chat assistant for drafting documents without client data ever leaving their own machine.",
+    "A reseller sets up and sells 'AI-in-a-box' desktop packages (pre-installed, pre-configured) to non-technical small-business owners who are intimidated by terminals and Docker."
+  ],
+  "money_ideas": [
+    { "idea": "Sell done-for-you setup and model-selection service for non-technical users ('your private AI studio, installed in an hour')", "revenue_model": "one-off" },
+    { "idea": "The project itself upsells optional hosted GPU credits for users without a capable local graphics card", "revenue_model": "usage" }
+  ],
+  "steal_this": "Offer a flat-fee 'install and configure your private AI studio' service for local professionals (photographers, marketers, clinics) who want AI tools but are nervous about cloud privacy or ongoing subscription costs, bundling hardware advice with the install.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-10",
+  "owner": "elastic",
+  "name": "elasticsearch",
+  "full_name": "elastic/elasticsearch",
+  "url": "https://github.com/elastic/elasticsearch",
+  "description": "Free and Open Source, Distributed, RESTful Search Engine",
+  "language": "Java",
+  "stars_total": 79336,
+  "stars_today": 233,
+  "one_liner": "The engine that powers fast search boxes on big websites and apps, letting you instantly search huge amounts of data.",
+  "buyer": "A software team at a company building any product with a search feature (an app, an internal tool, an e-commerce site) who needs reliable search without building it from scratch.",
+  "business_use_cases": [
+    "An e-commerce agency uses it to build fast product-search features for client stores, billed as part of a larger build project.",
+    "A SaaS company builds its 'search your data' feature on top of it instead of spending months building search infrastructure in-house.",
+    "A consultancy specializes in tuning and hosting Elasticsearch for companies whose in-house search is slow or unreliable, charging ongoing retainers."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a specialized 'fix your slow search' consulting service to companies already running or needing Elasticsearch", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is foundational infrastructure, already mature and widely adopted, not a fresh opportunity on its own. If you're a developer, the money is in client implementation work, not in building a new product around Elasticsearch itself.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

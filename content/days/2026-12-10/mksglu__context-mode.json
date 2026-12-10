@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "mksglu",
+  "name": "context-mode",
+  "full_name": "mksglu/context-mode",
+  "url": "https://github.com/mksglu/context-mode",
+  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "language": "JavaScript",
+  "stars_total": 35649,
+  "stars_today": 438,
+  "one_liner": "A free add-on for AI coding assistants that stops them from getting 'full' and sluggish by storing the boring bulk of command output on your computer and only showing the assistant the relevant bit.",
+  "buyer": "This is a free developer tool with no built-in way to charge end users; the project itself is not a business, though the company behind it sells a separate paid hosted add-on.",
+  "business_use_cases": [
+    "A solo developer installs it to keep long debugging sessions with their AI coding agent from slowing down or losing earlier context.",
+    "A dev tools consultancy recommends and configures it as part of a paid 'speed up your AI coding workflow' audit for engineering teams.",
+    "The project's own maker up-sells a hosted companion product (cross-session memory and search) to teams who outgrow the free local plugin."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid setup/optimization consulting for engineering teams adopting AI coding agents at scale, using this as part of the toolkit", "revenue_model": "one-off" },
+    { "idea": "The project's own hosted 'Gateway' add-on charges for cross-session memory and recall", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is plumbing for developers, not a product to resell as-is. The buildable weekend project here isn't the tool itself but a short paid write-up or workshop teaching teams how to configure AI coding agents (this plugin included) for long, context-heavy sessions.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-10-001",
+  "date": "2026-12-10",
+  "repo_a": "NousResearch/hermes-agent",
+  "repo_b": "koala73/worldmonitor",
+  "title": "The Risk Butler: A Personal Assistant That Watches the World For You",
+  "pitch": "Hermes Agent is a personal AI assistant that lives in your Telegram/WhatsApp/Discord and can run scheduled jobs unattended, nudging itself with memory across sessions. World Monitor is a live feed and API tracking shipping chokepoints, conflicts, and country risk in real time. Wire World Monitor's API into Hermes Agent as a tool, give it a memory of what the client's business actually cares about (their shipping lanes, their supplier countries, their target markets), and schedule it to check in daily or the moment something relevant breaks. The result is a 'risk butler': instead of a logistics manager or small importer checking five news sites each morning, they get one WhatsApp message that says 'the strait your supplier ships through just had a disruption alert, here's what changed.' Sell it as a $50-150/month retainer to small import/export businesses and freight brokers who can't justify an enterprise intelligence subscription but still get hurt badly by a missed disruption.",
+  "why_now": "Both tools trended today for the same reason: businesses want always-on AI that works unattended and acts on live data, not just answers questions when asked. Combining a personal always-on assistant with a live geopolitical feed turns passive dashboard-watching into proactive alerts, closing a real gap for small import/export operators who currently rely on manually checking news."
+}

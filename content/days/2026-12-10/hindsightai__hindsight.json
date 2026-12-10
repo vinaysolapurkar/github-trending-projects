@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "hindsightai",
+  "name": "hindsight",
+  "full_name": "hindsightai/hindsight",
+  "url": "https://github.com/hindsightai/hindsight",
+  "description": "Hindsight: Agent Memory That Learns",
+  "language": "Python",
+  "stars_total": 69041,
+  "stars_today": 2236,
+  "one_liner": "A memory system for AI assistants that lets them actually learn and remember facts about you across weeks and months, instead of forgetting everything the moment a chat ends.",
+  "buyer": "A founder or small team building their own AI chatbot or assistant product who needs it to remember customers between visits, without building a memory system from scratch.",
+  "business_use_cases": [
+    "A small SaaS company building a customer-facing AI assistant plugs this in so it remembers a returning customer's preferences and past issues instead of asking the same questions every session.",
+    "An agency building custom AI chatbots for clients (e.g. a tutoring bot, a personal coaching bot) uses it as the memory layer, charging the client for a 'remembers you' feature their competitors lack.",
+    "A solo developer building a niche AI companion app (fitness coach, study buddy) uses it to make the product feel personalized over time, a key differentiator for subscription retention."
+  ],
+  "money_ideas": [
+    { "idea": "License or build it into a niche AI companion/coaching app and charge a monthly subscription for the 'it remembers you' experience", "revenue_model": "subscription" },
+    { "idea": "Offer integration consulting to agencies bolting memory onto client chatbots", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is infrastructure, not a consumer product by itself. The weekend project is to bolt it onto a narrow AI companion idea (e.g. a daily check-in habit coach bot) where 'it remembers what you told it last week' is the entire selling point, then charge a small monthly fee.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

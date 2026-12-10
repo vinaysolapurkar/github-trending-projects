@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-10",
+  "owner": "langbot-app",
+  "name": "LangBot",
+  "full_name": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "language": "Python",
+  "stars_total": 21116,
+  "stars_today": 845,
+  "one_liner": "A toolkit that lets anyone plug an AI chatbot into Discord, Slack, Telegram, WeChat, and a dozen other chat apps, with a drag-and-drop screen to design how it responds instead of writing code.",
+  "buyer": "A small marketing or customer-support agency that wants to offer 'AI chatbot setup' as a paid service to local businesses without hiring a developer for each client.",
+  "business_use_cases": [
+    "A WeChat-based merchant (common in China) hires someone to set up an order-FAQ bot that answers 'where's my order' and 'do you have this in blue' automatically.",
+    "A Discord community for a paid course or software product runs a support bot that answers common questions from the knowledge base before a human ever sees the ticket.",
+    "A freelancer builds and resells near-identical 'lead qualification bot' setups to multiple small businesses on Telegram, charging a flat setup fee plus monthly hosting."
+  ],
+  "money_ideas": [
+    { "idea": "White-label bot setup and hosting service for small businesses on WeChat/Telegram/Discord", "revenue_model": "subscription" },
+    { "idea": "One-off paid implementation gigs building custom bot workflows for specific clients via the visual workflow editor", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Pick one chat platform (e.g. WeChat for a Chinese merchant, or Discord for a creator community), use the visual workflow builder to wire up a simple FAQ/order-status bot backed by the client's own docs, and sell it as a $200-500 weekend setup plus a small monthly fee for hosting and tweaks.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-10T12:05:02.000Z"
+}

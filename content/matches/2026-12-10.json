@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-10",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing trending today is built for social-media video editing." },
+    { "problem_id": "p002", "repo": "PurpleDoubleD/locally-uncensored", "why": "It includes free local image generation in the same desktop app, which an e-commerce owner could use for product shots instead of hiring a photographer.", "confidence": "medium" },
+    { "problem_id": "p003", "repo": "hindsightai/hindsight", "why": "It's purpose-built agent memory that learns and persists across sessions, which is exactly what's missing when a coding assistant forgets the project.", "confidence": "high" },
+    { "problem_id": "p004", "repo": null, "why": "Today's coding-agent tools (MiniMax Code, context-mode) target cost and context efficiency, not the quality or restraint of the code the AI writes; nothing here directly fixes over-engineered output." },
+    { "problem_id": "p005", "repo": null, "why": "No document/PDF organization tool trended today." },
+    { "problem_id": "p006", "repo": null, "why": "World Monitor tracks news and events but doesn't generate explainer footage or visuals, so it would be a forced fit for a video-less news explainer." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tool trended today." },
+    { "problem_id": "p008", "repo": "PurpleDoubleD/locally-uncensored", "why": "It's a chat app that runs entirely on local hardware with no cloud and no account, which is exactly the no-leak requirement a law firm needs.", "confidence": "high" },
+    { "problem_id": "p009", "repo": null, "why": "Locally Uncensored can generate video, but nothing today is built specifically to narrate existing written blog posts, so claiming a fit would be a stretch." },
+    { "problem_id": "p010", "repo": null, "why": "Today's local-AI tools are chat, image, video and coding apps, not note-taking apps, so none is a real substitute for a notes app." },
+    { "problem_id": "p011", "repo": null, "why": "No tool trending today is built for mapping or explaining an existing unfamiliar codebase; the coding agents here write new code, not explain old code." },
+    { "problem_id": "p012", "repo": "XiaomingX/ai-money-maker-handbook", "why": "It's a crowd-sourced list of concrete AI side-hustle ideas, a reasonable first browse for someone with no starting idea, though it's inspiration rather than a product to build on.", "confidence": "low" },
+    { "problem_id": "p013", "repo": null, "why": "No inventory-management tool trended today." }
+  ]
+}
