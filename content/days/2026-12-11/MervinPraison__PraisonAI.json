@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "MervinPraison",
+  "name": "PraisonAI",
+  "full_name": "MervinPraison/PraisonAI",
+  "url": "https://github.com/MervinPraison/PraisonAI",
+  "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+  "language": "Python",
+  "stars_total": 9933,
+  "stars_today": 24,
+  "one_liner": "A toolkit for building AI assistants and bots that can run entirely on your own computer with no internet and no cloud company seeing your data, aimed at teams that handle sensitive information.",
+  "buyer": "An IT lead at a bank, insurer, hospital, or law firm who needs AI automation but is restricted from sending data to outside cloud AI providers.",
+  "business_use_cases": [
+    "A regional bank's internal tools team builds an offline document-review assistant for compliance staff, so no data ever leaves their network.",
+    "A hospital IT department automates routine patient-intake chat workflows on-premise, satisfying strict data-residency rules.",
+    "A boutique AI consultancy specializes in deploying fully offline, private AI agents for regulated clients who can't send data to cloud AI providers."
+  ],
+  "money_ideas": [
+    { "idea": "Specialized consulting and implementation service deploying private, offline AI agents for regulated industries such as healthcare, finance or law", "revenue_model": "one-off" },
+    { "idea": "Paid support and maintenance retainer once the offline deployment is live", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Position yourself as the 'offline AI agent' specialist for one regulated niche, such as small law firms, and offer a fixed-price 'private AI assistant, no cloud, no leaks' package built on this toolkit.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

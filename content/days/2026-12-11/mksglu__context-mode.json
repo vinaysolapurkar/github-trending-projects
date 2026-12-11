@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "mksglu",
+  "name": "context-mode",
+  "full_name": "mksglu/context-mode",
+  "url": "https://github.com/mksglu/context-mode",
+  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "language": "JavaScript",
+  "stars_total": 36139,
+  "stars_today": 469,
+  "one_liner": "A free add-on for AI coding assistants that stores everything the AI reads or runs in a small local database on your computer, instead of stuffing it all into the AI's memory, so long coding sessions stay fast and cheap.",
+  "buyer": "A freelance developer or small dev shop owner paying per-token for Claude Code or Codex usage, who wants to cut their monthly AI bill without switching tools.",
+  "business_use_cases": [
+    "A solo developer running long multi-hour AI coding sessions installs it to stop hitting context limits and stop paying to re-read the same files over and over.",
+    "A dev agency standardizes it across the team's coding-agent setup to shave shared API costs across every client project.",
+    "A YouTuber or course creator making 'make your AI coding agent faster and cheaper' content features it as the star tool in a tutorial, earning ad and affiliate revenue."
+  ],
+  "money_ideas": [
+    { "idea": "Paid 'optimize your AI coding setup' audit/consulting for dev teams, using this plugin as the core fix", "revenue_model": "one-off" },
+    { "idea": "Sell access to the paid hosted Gateway companion service (cross-session memory and recall) as the upsell layer", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Write and sell a short paid guide or course, 'cut your Claude Code / Codex bill by 90%', using this plugin as the centerpiece, aimed at the indie-hacker and solo-developer audience.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

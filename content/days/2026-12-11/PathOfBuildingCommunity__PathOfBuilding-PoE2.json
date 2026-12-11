@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "PathOfBuildingCommunity",
+  "name": "PathOfBuilding-PoE2",
+  "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "description": "",
+  "language": "Lua",
+  "stars_total": 2031,
+  "stars_today": 12,
+  "one_liner": "A free offline tool for Path of Exile 2 players to plan out their character build, skills and gear before committing to it in the actual game.",
+  "buyer": "Hardcore Path of Exile 2 players optimizing their builds; this is a free community tool with no real business buyer behind it.",
+  "business_use_cases": [
+    "A gaming content creator uses it to design and showcase optimized builds in YouTube guides, monetized through ad revenue and sponsorships rather than the tool itself.",
+    "A Path of Exile 2 coaching service uses it as a shared visual aid when selling paid build-optimization coaching sessions to players.",
+    "A gaming gear or merchandise seller sponsors build-guide content that references the tool to reach the Path of Exile 2 player audience."
+  ],
+  "money_ideas": [
+    { "idea": "Paid build-coaching sessions for players, using the tool as the shared visual reference", "revenue_model": "one-off" },
+    { "idea": "Sponsored or ad-supported build-guide content built around the tool", "revenue_model": "ads" }
+  ],
+  "steal_this": "This is a beloved free community tool with no monetization path of its own; the real money is in paid coaching or ad-supported content built around it, not in the software itself.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

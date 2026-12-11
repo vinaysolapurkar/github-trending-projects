@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "zed-industries",
+  "name": "gpui",
+  "full_name": "zed-industries/gpui",
+  "url": "https://github.com/zed-industries/gpui",
+  "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+  "language": "Rust",
+  "stars_total": 5057,
+  "stars_today": 1078,
+  "one_liner": "A technical building block, a 'UI framework', that lets programmers build very fast, native-feeling desktop apps, the same technology behind the Zed code editor.",
+  "buyer": "A startup CTO choosing a technology stack for a new high-performance desktop app, not an end consumer.",
+  "business_use_cases": [
+    "A startup building a performance-sensitive desktop app, such as a code editor, creative tool or trading terminal, chooses this to get a faster, snappier product than Electron-based competitors.",
+    "A dev agency specializing in native desktop apps adds 'built with GPUI, Zed's framework' as a selling point for performance-critical client projects.",
+    "A tooling vendor builds and sells plugins or components for apps built on this framework as the ecosystem grows."
+  ],
+  "money_ideas": [
+    { "idea": "Build and sell a commercial desktop app or developer tool using this framework as the performance differentiator", "revenue_model": "one-off" },
+    { "idea": "Consulting for teams porting a slow Electron app to this framework for speed", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is foundational dev tooling, not a product; the realistic move is to use it as the engine under a specific fast desktop app idea, not to try to monetize the framework itself.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

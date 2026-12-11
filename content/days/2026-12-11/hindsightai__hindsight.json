@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "hindsightai",
+  "name": "hindsight",
+  "full_name": "hindsightai/hindsight",
+  "url": "https://github.com/hindsightai/hindsight",
+  "description": "Hindsight: Agent Memory That Learns",
+  "language": "Python",
+  "stars_total": 70223,
+  "stars_today": 1288,
+  "one_liner": "A memory system for AI agents that actually learns from past conversations over time, instead of just remembering what was said recently, like giving an AI assistant real long-term judgment.",
+  "buyer": "A product lead at a company building a customer-facing AI agent, such as a support bot or personal assistant app, who needs it to remember user preferences and improve over months of use.",
+  "business_use_cases": [
+    "A startup building a personal AI assistant app plugs this in so the assistant remembers a user's preferences and past requests across weeks, differentiating from forgetful competitors.",
+    "An enterprise support-bot vendor uses it to let their bot learn company-specific terminology and recurring customer issues over time, improving answers without retraining.",
+    "A coding-agent SaaS integrates it so the AI remembers a specific codebase's quirks and past decisions across sessions, reducing repeated mistakes."
+  ],
+  "money_ideas": [
+    { "idea": "Integration and consulting services helping AI product teams wire this memory layer into their existing chatbot or agent", "revenue_model": "one-off" },
+    { "idea": "Resell a managed 'memory as a service' layer, built on the hosted Hindsight Cloud tier, to smaller AI startups who don't want to self-host", "revenue_model": "usage" }
+  ],
+  "steal_this": "Build a thin SaaS wrapper, 'drop-in long-term memory for your chatbot', as a hosted API on top of this open-source core, billed by usage and aimed at small AI product teams.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

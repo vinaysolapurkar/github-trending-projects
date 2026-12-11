@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-11",
+  "owner": "KKKKhazix",
+  "name": "khazix-skills",
+  "full_name": "KKKKhazix/khazix-skills",
+  "url": "https://github.com/KKKKhazix/khazix-skills",
+  "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+  "language": "Python",
+  "stars_total": 23320,
+  "stars_today": 175,
+  "one_liner": "A free bundle of AI 'skills' (mini add-on programs) that let a coding AI clean up your hard drive, pull daily AI news, tidy up project documentation, write long research reports, and write in one specific person's voice.",
+  "buyer": "Mostly other developers and AI power-users customizing their own coding assistant; there is no business buyer with a real budget here.",
+  "business_use_cases": [
+    "A solo developer installs the storage-analyzer skill to find and clear disk clutter instead of paying for a separate cleanup utility.",
+    "A content creator reuses the khazix-writer skill as a starting template to build their own 'write in my voice' tool for a newsletter business.",
+    "An AI consultant demos these skills to clients as examples of what a custom skill pack could do for their team, as a lead-in to paid custom skill-development work."
+  ],
+  "money_ideas": [
+    { "idea": "Build custom skill packs for specific businesses or writers for a fee, using this collection as a reference implementation", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Fork the khazix-writer pattern to build a paid 'write in my exact voice' tool for one specific newsletter writer or small brand, sold as a one-off setup fee.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-11",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing trending today is built for social-media video editing." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography or image-generation tool trended today." },
+    { "problem_id": "p003", "repo": "hindsightai/hindsight", "why": "It's purpose-built agent memory that learns and persists across sessions, exactly what's missing when a coding assistant forgets the project.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "DietrichGebert/ponytail", "why": "This skill's entire purpose is making an AI agent write the smallest working code instead of bloated, over-engineered code, a direct fix for this problem.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No document or PDF organization tool trended today." },
+    { "problem_id": "p006", "repo": null, "why": "World Monitor surfaces live news and risk data but doesn't generate footage or visuals, so it would be a forced fit for a video-less news explainer." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tool trended today." },
+    { "problem_id": "p008", "repo": "MervinPraison/PraisonAI", "why": "It's an agent framework explicitly built to run fully offline for regulated teams, which matches a law firm's no-data-leak requirement directly.", "confidence": "high" },
+    { "problem_id": "p009", "repo": null, "why": "Nothing today is built specifically to narrate existing written blog posts into video." },
+    { "problem_id": "p010", "repo": null, "why": "Today's tools are chat bots, memory layers and dev tooling, not note-taking apps, so none is a real substitute for a notes app." },
+    { "problem_id": "p011", "repo": null, "why": "The closest tool, cloudflare's security-audit-skill, hunts for vulnerabilities rather than mapping or explaining an unfamiliar codebase's architecture, so it would be a stretch to call it a fit." },
+    { "problem_id": "p012", "repo": "XiaomingX/ai-money-maker-handbook", "why": "It's a crowd-sourced list of concrete AI side-hustle ideas, a reasonable first browse for someone with no starting idea, though it's inspiration rather than a product to build on.", "confidence": "low" },
+    { "problem_id": "p013", "repo": null, "why": "No inventory-management tool trended today." }
+  ]
+}

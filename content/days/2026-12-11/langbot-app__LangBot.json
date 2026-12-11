@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "langbot-app",
+  "name": "LangBot",
+  "full_name": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "language": "Python",
+  "stars_total": 22604,
+  "stars_today": 1555,
+  "one_liner": "Open-source software that plugs any AI chatbot straight into Slack, Discord, Telegram, WeChat and more, so it can answer questions, run workflows and handle routine chat work automatically.",
+  "buyer": "A community manager or small business owner running customer support or community Q&A across Discord, WeChat or Telegram who wants to automate repetitive answers without hiring extra staff.",
+  "business_use_cases": [
+    "A Discord community owner deploys it to auto-answer new-member FAQs and route escalations to humans, cutting moderator workload.",
+    "A small e-commerce brand connects it to WeChat/WeCom customer service to answer product and shipping questions around the clock instead of paying for night-shift support staff.",
+    "An agency sets up and manages LangBot instances for multiple small-business clients as an 'AI chat support in a box' service, billed monthly."
+  ],
+  "money_ideas": [
+    { "idea": "Managed setup-and-hosting service for small businesses who want a chat bot but can't self-host", "revenue_model": "subscription" },
+    { "idea": "Build and sell custom workflow and knowledge-base templates for specific verticals such as restaurants, clinics or shops", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Offer a 'WhatsApp/Telegram/Discord AI receptionist, set up in a weekend' service to local small businesses: self-host LangBot, connect their FAQs and knowledge base, and charge a monthly retainer.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

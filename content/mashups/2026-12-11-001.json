@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-11-001",
+  "date": "2026-12-11",
+  "repo_a": "langbot-app/LangBot",
+  "repo_b": "koala73/worldmonitor",
+  "title": "ShipWatch Bot: A Chat-Native Early-Warning System for Importers",
+  "pitch": "LangBot lets you plug any AI model into Discord, Telegram, WeChat, Slack and more, with workflow and knowledge-base orchestration built in. World Monitor gives a live, structured feed (REST API and MCP server) of shipping chokepoints, conflicts and country risk. Wire World Monitor's API into a LangBot workflow as a data source, and give the bot a short brief per client: which shipping lanes, supplier countries and markets they actually care about. The bot then posts straight into the client's existing Telegram, WeChat or WhatsApp group the moment a chokepoint or country-risk event matches their profile, and answers ad-hoc questions like 'what's happening near the Red Sea right now?' by pulling from the live feed. Sell it as a $50-150/month subscription to small freight brokers, import/export traders and procurement teams who currently read five news sites a day and would happily pay to have one bot read them instead.",
+  "why_now": "Both tools trended today for the same underlying shift: businesses want AI that lives where they already work, inside chat apps, and that acts on live external data instead of waiting to be asked. Pairing a chat-native agent platform with a live geopolitical-risk feed turns a dashboard that only a few people remember to check into a bot that proactively pings an entire team the moment something relevant happens."
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-11",
+  "owner": "XiaomingX",
+  "name": "ai-money-maker-handbook",
+  "full_name": "XiaomingX/ai-money-maker-handbook",
+  "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+  "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+  "language": "CSS",
+  "stars_total": 11789,
+  "stars_today": 1312,
+  "one_liner": "A free, crowd-sourced Chinese-language list of ideas and resources for making extra money with AI tools as a side hustle.",
+  "buyer": "No real paying buyer; this is a free curated list aimed at people browsing for side-hustle inspiration, not a business.",
+  "business_use_cases": [
+    "An aspiring side-hustler browses the list for inspiration before picking one specific idea to actually pursue, though the list itself has little direct business use.",
+    "A content creator mines the list for video or article topics about 'AI side hustles', monetized through their own audience rather than through the list.",
+    "A reader uses it as a starting map of what other people are already trying, mainly to avoid overcrowded or already-saturated ideas."
+  ],
+  "money_ideas": [
+    { "idea": "Create ad-supported or sponsored content curating and expanding on the list's best ideas for an audience", "revenue_model": "ads" }
+  ],
+  "steal_this": "There is nothing to steal here directly, since it is a list of other people's ideas; the honest move is to pick one specific idea from it and go validate that, instead of building anything around the list itself.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

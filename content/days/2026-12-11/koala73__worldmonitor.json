@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "koala73",
+  "name": "worldmonitor",
+  "full_name": "koala73/worldmonitor",
+  "url": "https://github.com/koala73/worldmonitor",
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "language": "TypeScript",
+  "stars_total": 92637,
+  "stars_today": 673,
+  "one_liner": "A live dashboard, app and API that tracks world news, conflicts, shipping routes and market risk in real time, like a 24/7 newsroom for anyone who needs to know the moment something risky happens somewhere in the world.",
+  "buyer": "A freight broker, import/export business owner, or small trading desk that needs an early warning when a geopolitical event disrupts their shipping lanes or markets.",
+  "business_use_cases": [
+    "A freight or logistics broker monitors shipping chokepoints to warn clients before a route gets disrupted, becoming a value-add over competitors who only react after the fact.",
+    "A small import/export business owner uses the country-risk feed to decide which supplier countries are getting too risky to depend on.",
+    "A boutique research or newsletter service repackages the live data into a daily geopolitics-for-traders briefing sold to retail investors."
+  ],
+  "money_ideas": [
+    { "idea": "Paid daily or weekly risk briefing built on the live data, targeted at traders or import/export owners", "revenue_model": "subscription" },
+    { "idea": "White-label the dashboard or API for logistics and trading firms who want it under their own brand", "revenue_model": "usage" }
+  ],
+  "steal_this": "Launch a $15-30/month 'shipping and supply-chain risk alert' email or SMS service for small import/export businesses, built entirely on this open API.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

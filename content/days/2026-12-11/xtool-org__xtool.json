@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "xtool-org",
+  "name": "xtool",
+  "full_name": "xtool-org/xtool",
+  "url": "https://github.com/xtool-org/xtool",
+  "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+  "language": "Swift",
+  "stars_total": 17187,
+  "stars_today": 531,
+  "one_liner": "A tool that lets you build and publish iPhone apps from a Windows or Linux computer, without needing to own a Mac.",
+  "buyer": "An indie developer or small dev shop that wants to build iOS apps but can't afford or doesn't want a Mac, or an agency expanding into iOS without extra Mac hardware costs.",
+  "business_use_cases": [
+    "A Windows-based freelance developer takes on iOS app-building client work for the first time, without buying a Mac.",
+    "A small dev shop builds and maintains both Android and iOS versions of a client's app from the same Linux build servers, cutting hardware and infrastructure cost.",
+    "A bootcamp or course creator builds a 'build your first iPhone app without a Mac' paid course, using this tool as the hook since it removes the biggest cost barrier to iOS development."
+  ],
+  "money_ideas": [
+    { "idea": "Paid course or tutorial series teaching iOS development on Windows or Linux using this tool", "revenue_model": "one-off" },
+    { "idea": "Freelance iOS development services marketed specifically at clients who assumed they'd need to find a Mac-owning developer", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Build and sell a short paid course, 'build and publish your first iPhone app without buying a Mac', using this tool, aimed at the large pool of Windows and Linux developers currently locked out of iOS development by hardware cost.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

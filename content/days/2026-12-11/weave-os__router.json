@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "weave-os",
+  "name": "router",
+  "full_name": "weave-os/router",
+  "url": "https://github.com/weave-os/router",
+  "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+  "language": "Go",
+  "stars_total": 5851,
+  "stars_today": 65,
+  "one_liner": "A smart traffic cop for AI requests: it looks at each request your app or coding tool sends and automatically picks the cheapest AI model that can still do the job well, cutting the AI bill by 40-70%.",
+  "buyer": "A startup founder or engineering lead running meaningful AI API spend, such as a chatbot, coding tool, or internal AI feature, who wants to cut costs without manually picking models per request.",
+  "business_use_cases": [
+    "A startup running a customer-facing AI chatbot routes requests through it to use cheaper models for simple questions and expensive models only for hard questions, cutting the monthly API bill.",
+    "A dev agency sets every client's coding-agent setup to route through it as a standard cost-saving measure, improving project margins.",
+    "An indie SaaS builder with thin margins on an AI feature uses it to stay profitable at scale instead of absorbing rising API costs."
+  ],
+  "money_ideas": [
+    { "idea": "Resell the hosted managed router service to clients as part of an 'AI cost optimization' package", "revenue_model": "usage" },
+    { "idea": "Cost-audit consulting that analyzes a company's AI spend and installs routing to cut it, billed as a percentage of the savings", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Offer a 'cut your AI API bill in half' audit-and-install service to small AI-powered startups, installing this router and taking a cut of the first few months' savings.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

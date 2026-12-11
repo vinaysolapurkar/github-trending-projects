@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "MiniMax-AI",
+  "name": "minimax-code",
+  "full_name": "MiniMax-AI/minimax-code",
+  "url": "https://github.com/MiniMax-AI/minimax-code",
+  "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+  "language": "TypeScript",
+  "stars_total": 3198,
+  "stars_today": 413,
+  "one_liner": "A free, open-source coding AI assistant, similar to Claude Code or Codex, built to get similar results for much less computing cost, aimed at developers watching their AI bill.",
+  "buyer": "A startup CTO or dev agency owner trying to cut the team's monthly AI-coding-tool spend without losing output quality.",
+  "business_use_cases": [
+    "A bootstrapped dev agency migrates its team to this to cut the AI tooling line item in their budget, improving project margins.",
+    "A startup building its own AI-coding product uses the open runtime instead of paying for a closed API, keeping more margin on their own subscription product.",
+    "A consultant builds a paid migration and cost-audit service helping dev teams move from pricier AI coding tools to this one."
+  ],
+  "money_ideas": [
+    { "idea": "Cost-migration consulting for dev teams switching from pricier AI coding tools", "revenue_model": "one-off" },
+    { "idea": "Build a product, such as a CI code-review bot, on top of the open runtime instead of paying a closed-API vendor", "revenue_model": "usage" }
+  ],
+  "steal_this": "This is developer tooling aimed at other developers managing AI spend; the buildable weekend project is a short 'switch and save X%' cost-comparison report sold to small dev shops, not a consumer product.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

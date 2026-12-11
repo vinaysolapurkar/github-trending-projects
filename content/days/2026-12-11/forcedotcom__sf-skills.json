@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "forcedotcom",
+  "name": "sf-skills",
+  "full_name": "forcedotcom/sf-skills",
+  "url": "https://github.com/forcedotcom/sf-skills",
+  "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+  "language": "Python",
+  "stars_total": 1439,
+  "stars_today": 213,
+  "one_liner": "Salesforce's official pack of AI skills that lets a coding assistant build and deploy Salesforce apps, forms and workflows for you, instead of hiring a Salesforce developer for every small change.",
+  "buyer": "A Salesforce admin or small business operations manager who needs custom Salesforce features built but can't justify hiring or contracting a full-time Salesforce developer.",
+  "business_use_cases": [
+    "A Salesforce consulting freelancer uses it to deliver small custom-object and workflow requests to clients faster, taking on more clients per month.",
+    "An operations manager at a mid-size company self-serves small Salesforce customizations, such as new fields or simple flows, instead of opening an IT ticket.",
+    "A boutique Salesforce agency builds a fixed-price 'quick customization' service tier, since turnaround time drops dramatically with AI-assisted building."
+  ],
+  "money_ideas": [
+    { "idea": "Fixed-price 'Salesforce quick customization' service for small businesses, delivered faster using this toolkit", "revenue_model": "one-off" },
+    { "idea": "Monthly retainer for ongoing small Salesforce changes and maintenance", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer a flat $200-500 'same-week Salesforce customization' service to small businesses already on Salesforce, using this skill pack to deliver fast.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}

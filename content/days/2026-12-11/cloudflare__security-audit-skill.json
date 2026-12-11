@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-11",
+  "owner": "cloudflare",
+  "name": "security-audit-skill",
+  "full_name": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "language": "JavaScript",
+  "stars_total": 84432,
+  "stars_today": 453,
+  "one_liner": "A skill that turns your coding AI into an automatic security auditor: point it at your codebase and it hunts for real vulnerabilities, double-checks its own findings, and hands you a report with the bug, the risk, and the fix.",
+  "buyer": "A startup CTO or freelance security consultant who needs to show clients or investors a security review was done, without paying for a full manual penetration test.",
+  "business_use_cases": [
+    "A freelance security consultant offers an 'AI-assisted audit' package to small SaaS clients at a fraction of a traditional pentest price, using this skill for the first pass.",
+    "A startup preparing for a SOC2 or investor due-diligence review runs it on their repo to find and fix issues before an external audit, avoiding a costly surprise.",
+    "A dev agency adds 'security-reviewed' as a paid add-on line item on every client project, running this skill in CI before delivery."
+  ],
+  "money_ideas": [
+    { "idea": "Flat-fee AI-assisted security audit service for small SaaS startups, using this skill as the engine plus human review of the findings", "revenue_model": "one-off" },
+    { "idea": "Ongoing CI security-review service that re-audits every pull request, billed per repository", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package a one-page 'AI Security Audit' service: run this skill on a client's repo over a weekend, write up the findings cleanly, and sell it as a $500-1500 one-off to small startups who can't afford a real pentest.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-11T12:06:49.000Z"
+}
