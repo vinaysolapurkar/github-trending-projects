@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "owner": "CopilotKit",
+  "name": "OpenBot",
+  "full_name": "CopilotKit/OpenBot",
+  "url": "https://github.com/CopilotKit/OpenBot",
+  "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+  "language": "TypeScript",
+  "stars_total": 15317,
+  "stars_today": 223,
+  "one_liner": "A self-hosted AI chat workspace a company can run entirely on its own servers, so employees get an AI coworker without sending company data to someone else's cloud.",
+  "buyer": "An IT or compliance lead at a mid-size company (law, healthcare, finance) who's been told they can't use ChatGPT-style tools because of data-privacy rules.",
+  "business_use_cases": [
+    "A law firm deploys it internally so staff get an AI assistant for drafting and research without client data ever leaving the firm's own infrastructure.",
+    "A regulated healthcare company rolls it out as an internal 'AI coworker' that can use company tools, avoiding the compliance risk of public AI chatbots.",
+    "An MSP (managed service provider) offers 'private AI chat, hosted on your servers' as a new line item for clients worried about data leakage."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid setup, hosting, and integration services for companies self-hosting OpenBot", "revenue_model": "one-off" },
+    { "idea": "Run a managed version of it for clients who want the privacy benefits without managing infrastructure themselves", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Deploy a self-hosted instance for one regulated client (a law firm or clinic) this weekend, wire it to their internal docs, and pitch it as 'your own private ChatGPT, nothing leaves your servers' for a flat setup fee plus monthly support retainer.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

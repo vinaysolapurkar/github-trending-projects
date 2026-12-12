@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "owner": "langbot-app",
+  "name": "LangBot",
+  "full_name": "langbot-app/LangBot",
+  "url": "https://github.com/langbot-app/LangBot",
+  "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+  "language": "Python",
+  "stars_total": 23514,
+  "stars_today": 926,
+  "one_liner": "An open-source toolkit that drops an AI helper straight into the chat apps a business already uses, like Discord, Slack, Telegram or WeChat, so it can answer questions and do small jobs automatically.",
+  "buyer": "A community manager or small-business owner running a Discord, Telegram or WeChat group who's tired of answering the same customer questions by hand.",
+  "business_use_cases": [
+    "An online course creator deploys it in their Discord to answer FAQ-style student questions instantly instead of hiring a moderator.",
+    "A small e-commerce brand connects it to WeChat Official Account so the bot handles routine customer-service questions using the brand's own knowledge base.",
+    "A consulting agency builds client-specific bots on top of it (one workflow per client) and resells 'AI chat support' as a monthly service."
+  ],
+  "money_ideas": [
+    { "idea": "White-label it as a managed 'AI community helper' service for Discord/Telegram communities", "revenue_model": "subscription" },
+    { "idea": "Charge a setup fee to configure the workflow, knowledge base, and chat-platform connections for a client", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Stand up a LangBot instance over a weekend, feed it one client's FAQ docs as a knowledge base, and sell it to a local business as a $49/month 'AI chat assistant for your Discord or WhatsApp'.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "owner": "koala73",
+  "name": "worldmonitor",
+  "full_name": "koala73/worldmonitor",
+  "url": "https://github.com/koala73/worldmonitor",
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "language": "TypeScript",
+  "stars_total": 93207,
+  "stars_today": 608,
+  "one_liner": "A live dashboard and data feed that tracks world events, from wars to shipping routes to market risk, in one place instead of reading a dozen news sites.",
+  "buyer": "A freight broker, import/export trader, or supply-chain manager who needs to know the moment a shipping lane or supplier country becomes risky.",
+  "business_use_cases": [
+    "A logistics company wires the API into its internal ops dashboard so staff see shipping-chokepoint disruptions the moment they happen, instead of hearing about it from a client.",
+    "A boutique investment newsletter uses the live feed as a sourcing tool to write a 'what's actually happening in the world this week' briefing for subscribers.",
+    "An import/export trading firm sets country-risk alerts for the specific regions it sources from, catching tariff or conflict risk early."
+  ],
+  "money_ideas": [
+    { "idea": "Launch a paid daily/weekly geopolitical-risk briefing newsletter built on top of the live feed", "revenue_model": "subscription" },
+    { "idea": "Resell a filtered, client-specific version of the dashboard to logistics and trading firms as a monitoring tool", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build a simple alert bot this weekend: hook its API or MCP server to a Telegram or Slack channel that pings the moment a tracked shipping chokepoint or country-risk score changes, and sell it to one freight broker as a pilot.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

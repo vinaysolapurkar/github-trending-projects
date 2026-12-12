@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "owner": "weave-os",
+  "name": "router",
+  "full_name": "weave-os/router",
+  "url": "https://github.com/weave-os/router",
+  "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+  "language": "Go",
+  "stars_total": 6138,
+  "stars_today": 293,
+  "one_liner": "A piece of plumbing that sits between your AI coding tool and the AI models it uses, automatically picking the cheapest model that can handle each request to shrink your AI bill.",
+  "buyer": "An engineering manager at a startup or agency whose monthly AI API bill across the team has become a real budget line item.",
+  "business_use_cases": [
+    "An engineering team wires it in as a drop-in endpoint swap and immediately cuts its monthly Claude Code/Codex spend without changing workflow.",
+    "A dev agency running AI coding tools across many client projects standardizes on it to control costs at scale.",
+    "A consultant offers 'cut your team's AI bill' as a paid audit, installing and tuning this router as the deliverable."
+  ],
+  "money_ideas": [
+    { "idea": "Paid setup-and-tuning service for teams adopting the self-hosted router with their own provider keys", "revenue_model": "one-off" },
+    { "idea": "Refer clients to the managed hosted router and earn an affiliate cut, or resell a managed tier directly", "revenue_model": "usage" }
+  ],
+  "steal_this": "Offer a free 15-minute 'how much could you save' audit to three dev teams, show them the real before/after cost with their own usage, then charge a flat fee to set up the router for them.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

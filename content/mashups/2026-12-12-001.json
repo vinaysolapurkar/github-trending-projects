@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-12-001",
+  "date": "2026-12-12",
+  "repo_a": "BaaRai/ARTEX",
+  "repo_b": "cloudflare/security-audit-skill",
+  "title": "Full-Stack Shield: Code-to-Live-System Security Bundle",
+  "pitch": "security-audit-skill reads a codebase before it ships and flags real vulnerabilities with verified evidence; ARTEX then behaves like an attacker against the running system, probing live infrastructure and backing every finding with captured traffic. Chained together, a dev agency or boutique security consultancy can offer one package that covers both ends of the problem: catch the bug in the source before launch, then prove (or disprove) that it's actually exploitable once deployed. Sell it as a fixed-price 'ship-safe' bundle to startups and small SaaS teams who need real assurance but can't afford a full in-house AppSec team or a traditional multi-week pentest engagement.",
+  "why_now": "Both tools trended today for the same reason: AI agents are now trusted to do security work that used to require scarce human specialists. Pairing a static code auditor with an autonomous live-system pentester turns two separate point tools into one coherent, sellable 'security in a box' offering that a small team could realistically run and resell this month."
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "owner": "BaaRai",
+  "name": "ARTEX",
+  "full_name": "BaaRai/ARTEX",
+  "url": "https://github.com/BaaRai/ARTEX",
+  "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+  "language": "Go",
+  "stars_total": 38525,
+  "stars_today": 1501,
+  "one_liner": "A self-hosted AI system that behaves like a human penetration tester: it probes a company's own systems for security holes and hands back proof, not just a guess.",
+  "buyer": "A boutique cybersecurity consultancy or an in-house security lead at a mid-size company who needs frequent penetration tests but can't afford a full-time red team.",
+  "business_use_cases": [
+    "A security consultancy runs it against client infrastructure between quarterly human-led pentests, catching new exposures faster and cheaper.",
+    "A SaaS company's security team runs it continuously against staging environments before every release to catch regressions.",
+    "A freelance security researcher uses it to speed up reconnaissance and evidence-gathering on authorized engagements, then sells the polished findings report."
+  ],
+  "money_ideas": [
+    { "idea": "Offer 'continuous automated pentesting' as a monthly retainer for startups that can't afford a full security team", "revenue_model": "subscription" },
+    { "idea": "Sell one-off authorized security assessments for clients, using ARTEX to cut the hours needed per engagement", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Package it as a $500/month 'always-on pentest' add-on for small SaaS companies, with a human reviewing and signing off on the AI's findings before they're sent.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

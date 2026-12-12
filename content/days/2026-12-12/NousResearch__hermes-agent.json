@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "owner": "NousResearch",
+  "name": "hermes-agent",
+  "full_name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "language": "Python",
+  "stars_total": 270835,
+  "stars_today": 336,
+  "one_liner": "A personal AI assistant that remembers you across conversations, lives inside the chat apps you already use (Telegram, Discord, Slack), and can run small jobs on a schedule, like a 24/7 virtual helper that actually learns your habits.",
+  "buyer": "A solo founder or busy professional who wants a personal assistant that remembers context between conversations but can't justify hiring a human one.",
+  "business_use_cases": [
+    "A solo consultant runs it on a cheap cloud server as a personal assistant that tracks their projects, drafts replies, and nudges them with reminders inside Telegram.",
+    "A small agency sets it up for a client as an always-on research and scheduling assistant that remembers the client's preferences over time.",
+    "A productivity coach or 'AI setup' freelancer configures and sells pre-built Hermes Agent instances to non-technical clients as a personal AI assistant service."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid setup-and-configuration packages for non-technical clients who want a personal AI assistant but can't install it themselves", "revenue_model": "one-off" },
+    { "idea": "Run a managed, hosted version with a curated set of skills for a niche audience (e.g. solo founders) as a monthly subscription", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Set up one instance on a $5 VPS this weekend, connect it to your own Telegram, and offer 'I'll set up your own private AI assistant' as a $99 one-time service to freelancers and small-business owners.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

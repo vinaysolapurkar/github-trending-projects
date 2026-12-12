@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "owner": "twobirdsfly",
+  "name": "Hentai-Park",
+  "full_name": "twobirdsfly/Hentai-Park",
+  "url": "https://github.com/twobirdsfly/Hentai-Park",
+  "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "language": "TypeScript",
+  "stars_total": 9011,
+  "stars_today": 1638,
+  "one_liner": "A free app that searches and organizes adult content scattered across many third-party websites into one reading/viewing app with offline downloads and privacy features.",
+  "buyer": "Honestly, no legitimate business buyer. This is a personal hobby app for an 18+ content niche, not infrastructure another business would license or build on.",
+  "business_use_cases": [
+    "The only realistic 'use case' is an individual developer running ads or a tip jar inside their own fork for personal income, which is not a repeatable business pattern.",
+    "A content aggregator in this space could in theory sell premium features (ad-free, faster downloads), but this sits in a legal and app-store gray area in most jurisdictions."
+  ],
+  "money_ideas": [
+    { "idea": "Ad-supported or donation-based personal project; not a model worth copying for a real business", "revenue_model": "ads" }
+  ],
+  "steal_this": "There's nothing to responsibly steal here. The pattern worth noticing instead is purely technical: it's a cross-platform content-aggregation app with offline sync and privacy controls, the same architecture used by legitimate read-later and media apps, aimed at a mainstream niche instead.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

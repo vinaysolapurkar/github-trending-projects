@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "owner": "DietrichGebert",
+  "name": "ponytail",
+  "full_name": "DietrichGebert/ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "language": "JavaScript",
+  "stars_total": 209936,
+  "stars_today": 1110,
+  "one_liner": "A free add-on that trains your AI coding assistant to write the smallest, simplest working code instead of bloated code, cutting your AI bill and cleanup time.",
+  "buyer": "A startup engineering lead whose AI-written codebase has become expensive to maintain and wants their AI coding tool to stop over-engineering everything.",
+  "business_use_cases": [
+    "An engineering lead installs it across the team's AI coding tools to cut both token spend and the time spent cleaning up AI-generated bloat.",
+    "A solo indie developer uses it to ship smaller, cheaper, more maintainable code from their AI coding assistant on every project.",
+    "A dev-tools educator builds a paid course or workshop around 'getting better code out of your AI agent' with this skill as the centerpiece example."
+  ],
+  "money_ideas": [
+    { "idea": "Paid 'AI coding setup optimization' consulting for teams, using this skill as part of the fix", "revenue_model": "one-off" },
+    { "idea": "Sell a short paid guide on configuring AI coding agents to write leaner, cheaper code", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Record a short before/after video showing a real feature built with and without this skill, and sell it as part of a $29 'make your AI coding agent write less bloat' mini-course.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

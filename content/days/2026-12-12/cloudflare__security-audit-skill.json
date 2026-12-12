@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-12",
+  "owner": "cloudflare",
+  "name": "security-audit-skill",
+  "full_name": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "language": "JavaScript",
+  "stars_total": 85824,
+  "stars_today": 1418,
+  "one_liner": "A free add-on that turns an AI coding assistant into a security reviewer, reading a whole codebase and producing a report of real vulnerabilities, each double-checked before it's shown to you.",
+  "buyer": "A dev agency or freelance developer who wants to offer 'security audit' as a paid add-on service without hiring a dedicated security specialist.",
+  "business_use_cases": [
+    "A dev agency runs it against every client codebase before launch and sells the resulting report as a paid 'pre-launch security review'.",
+    "A startup's one engineer uses it to catch obvious vulnerabilities before a real paid pentest, saving hours of the pricier human audit.",
+    "A freelance developer offers 'AI-assisted security audit' as a fixed-price service to small businesses that could never afford Cloudflare-style tooling on their own."
+  ],
+  "money_ideas": [
+    { "idea": "Sell fixed-price 'AI security audit' reports to small businesses and indie SaaS founders", "revenue_model": "one-off" },
+    { "idea": "Bundle it into an existing dev agency's service menu as a paid add-on for every project", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Run it against five open-source or client codebases this weekend, write up the findings as sample reports, and use them to pitch a $300 'AI security audit' service to small SaaS founders.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}

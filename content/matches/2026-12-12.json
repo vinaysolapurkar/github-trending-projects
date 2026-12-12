@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-12",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing trending today is built for social-media video editing." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography or image-generation tool trended today." },
+    { "problem_id": "p003", "repo": "hindsightai/hindsight", "why": "Still the best fit from recent trending days: purpose-built agent memory that persists across sessions, which is exactly what's missing when a coding assistant forgets the project.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "DietrichGebert/ponytail", "why": "Trending again today; its entire purpose is making an AI agent write the smallest working code instead of bloated, over-engineered code.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No document or PDF organization tool trended today." },
+    { "problem_id": "p006", "repo": null, "why": "World Monitor surfaces live geopolitical data but doesn't generate footage or visuals, so it would be a forced fit for a video-less news explainer." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tool trended today." },
+    { "problem_id": "p008", "repo": "CopilotKit/OpenBot", "why": "It's explicitly a self-hostable AI workspace built to 'own your infrastructure,' which is exactly what a law firm worried about client-data leakage needs.", "confidence": "high" },
+    { "problem_id": "p009", "repo": null, "why": "Nothing today is built specifically to narrate existing written blog posts into video." },
+    { "problem_id": "p010", "repo": null, "why": "Today's tools are chat bots, memory layers, security scanners and dev tooling, not note-taking apps, so none is a real substitute for a notes app." },
+    { "problem_id": "p011", "repo": null, "why": "cloudflare's security-audit-skill hunts for vulnerabilities, not architecture; nothing today is built to map or explain an unfamiliar codebase's structure." },
+    { "problem_id": "p012", "repo": null, "why": "Nothing trending today is an ideas list or starting point for an aspiring AI founder; the earlier match (XiaomingX/ai-money-maker-handbook) was already a weak, low-confidence fit and nothing stronger appeared today." },
+    { "problem_id": "p013", "repo": null, "why": "No inventory-management tool trended today." }
+  ]
+}

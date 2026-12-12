@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-12",
+  "owner": "PathOfBuildingCommunity",
+  "name": "PathOfBuilding-PoE2",
+  "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+  "description": "",
+  "language": "Lua",
+  "stars_total": 2140,
+  "stars_today": 108,
+  "one_liner": "A free offline calculator for the video game Path of Exile 2 that lets players plan out their character's skills and gear before committing to them in-game.",
+  "buyer": "No real buyer. It's a free, volunteer-run fan tool for a single video game's community, not a product anyone pays for.",
+  "business_use_cases": [
+    "A streamer or guide-writer uses it to plan and show off builds in videos, but that's content marketing for their own channel, not a use of this tool as a business.",
+    "A community Discord links it as a resource for new players, which drives goodwill, not revenue."
+  ],
+  "money_ideas": [
+    { "idea": "None realistic: it's a free, open-source fan project for a game whose publisher owns all the IP, with no path to monetizing the tool itself", "revenue_model": "n/a" }
+  ],
+  "steal_this": "There isn't a weekend business here. The honest move is to study how its community sustains an all-volunteer open-source project for years, not to copy it for revenue.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-12T12:05:31.000Z"
+}
