@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "AlexsJones",
+  "name": "llmfit",
+  "full_name": "AlexsJones/llmfit",
+  "url": "https://github.com/AlexsJones/llmfit",
+  "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+  "language": "Rust",
+  "stars_total": 39984,
+  "stars_today": 193,
+  "one_liner": "A command that tells you which AI models will actually run on the computer you own, instead of guessing and downloading a 40GB file that crashes your laptop.",
+  "buyer": "A small company's IT lead evaluating which local AI models to deploy on existing office laptops without buying new GPUs.",
+  "business_use_cases": [
+    "A hardware reseller or refurbished-laptop shop uses it to advise customers 'here's what AI models this machine can run', turning a sales pitch into a demo.",
+    "A consultant doing 'local AI for privacy-conscious businesses' engagements uses it to quickly scope which models a client's existing fleet can run before recommending a setup.",
+    "A YouTuber/reviewer builds a recurring content series ranking laptops and mini-PCs by what local AI models they can fit, monetized via affiliate hardware links."
+  ],
+  "money_ideas": [
+    { "idea": "Paid 'local AI readiness' audit for small businesses evaluating on-device AI instead of cloud subscriptions", "revenue_model": "one-off" },
+    { "idea": "Affiliate commissions from hardware upgrade recommendations surfaced by the tool's output", "revenue_model": "ads" }
+  ],
+  "steal_this": "Build a one-page 'can my laptop run AI?' web tool around this (upload your specs, get a ranked model list) and monetize with hardware affiliate links.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

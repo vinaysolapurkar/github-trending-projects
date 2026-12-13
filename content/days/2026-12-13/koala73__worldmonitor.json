@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "koala73",
+  "name": "worldmonitor",
+  "full_name": "koala73/worldmonitor",
+  "url": "https://github.com/koala73/worldmonitor",
+  "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+  "language": "TypeScript",
+  "stars_total": 93802,
+  "stars_today": 606,
+  "one_liner": "A live dashboard that pulls together news, conflict zones, shipping routes, and market data into one map so you can see 'what's happening in the world right now' at a glance.",
+  "buyer": "A supply-chain or logistics manager at a mid-size importer who needs to know fast when a shipping chokepoint or regional conflict will delay their containers.",
+  "business_use_cases": [
+    "A freight forwarder embeds it (or its API/MCP server) into their ops dashboard so dispatchers see shipping chokepoint disruptions before customers call asking why a shipment is late.",
+    "A boutique macro research shop sells a paid newsletter built on top of the country-risk and markets feed, adding their own analysis.",
+    "A corporate risk/security team self-hosts it to feed alerts into their existing incident-response Slack channel instead of paying for an enterprise geopolitical-risk subscription."
+  ],
+  "money_ideas": [
+    { "idea": "Hosted, white-labeled version for logistics and trading firms with SLA and alerting", "revenue_model": "subscription" },
+    { "idea": "Paid add-on data feeds (historical risk scoring, custom alert rules) layered on the open-source core", "revenue_model": "usage" }
+  ],
+  "steal_this": "Stand up the self-hosted dashboard, wire its MCP server into a Slack bot that pings a logistics team the moment a chokepoint or conflict alert fires near their shipping lanes, and sell that integration as a weekend-built micro-SaaS.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

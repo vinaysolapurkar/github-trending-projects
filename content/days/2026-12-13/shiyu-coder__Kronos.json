@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "shiyu-coder",
+  "name": "Kronos",
+  "full_name": "shiyu-coder/Kronos",
+  "url": "https://github.com/shiyu-coder/Kronos",
+  "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+  "language": "Python",
+  "stars_total": 48898,
+  "stars_today": 65,
+  "one_liner": "An AI model trained specifically on financial market price data, meant to spot patterns and forecast price movement the way a language model predicts the next word.",
+  "buyer": "A quant at a small trading fund or a retail algo-trading enthusiast who wants a ready-made forecasting model instead of training one from scratch.",
+  "business_use_cases": [
+    "A boutique trading-signals newsletter builds forecasts on top of it and sells subscriptions to retail traders.",
+    "A fintech startup fine-tunes it on a specific asset class (crypto, commodities) and licenses the resulting signal feed to smaller funds.",
+    "An educator builds a paid course teaching retail traders how to backtest strategies using this model as the engine."
+  ],
+  "money_ideas": [
+    { "idea": "Paid signal/forecast subscription for a specific market niche built on top of the model", "revenue_model": "subscription" },
+    { "idea": "Pay-per-forecast API for developers building their own trading tools", "revenue_model": "usage" }
+  ],
+  "steal_this": "Fine-tune it on one liquid, well-documented market (e.g. a major crypto pair) and ship a simple daily forecast email as a paid newsletter — honest disclaimer included, since financial forecasting models are famously unreliable.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

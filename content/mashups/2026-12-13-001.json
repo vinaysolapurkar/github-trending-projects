@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-13-001",
+  "date": "2026-12-13",
+  "repo_a": "cloudflare/security-audit-skill",
+  "repo_b": "KeygraphHQ/shannon",
+  "title": "Audit, Then Attack",
+  "pitch": "Chain the two into a single pipeline: security-audit-skill does the broad, multi-phase static sweep of a codebase and flags candidate vulnerabilities with machine-readable findings, then Shannon takes each flagged attack surface and actually tries to exploit it, so every finding in the final report comes with a working proof-of-concept instead of a theoretical CVSS score. Sell this as a 'verified vulnerability report' service to startups who need to show investors or enterprise prospects a security posture that isn't just an AI's opinion — it's a provably exploitable (or provably patched) list. The buyer is the same CTO who'd use either tool alone, but the combined pipeline removes the biggest complaint about AI security tools: false positives nobody trusts.",
+  "why_now": "Both tools landed on GitHub Trending the same day, both are agent skills built to be chained into pipelines rather than used as standalone apps, and the market of startups needing cheap, credible security assurance for enterprise deals is large and underserved by $15k+ manual pentest firms."
+}

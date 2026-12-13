@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "cloudflare",
+  "name": "security-audit-skill",
+  "full_name": "cloudflare/security-audit-skill",
+  "url": "https://github.com/cloudflare/security-audit-skill",
+  "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+  "language": "JavaScript",
+  "stars_total": 86616,
+  "stars_today": 835,
+  "one_liner": "A skill you add to your AI coding assistant that turns it into a security auditor: it reads your codebase, finds real vulnerabilities, proves they're exploitable in a sandbox, and hands you a verified report.",
+  "buyer": "A startup CTO who can't afford a full-time security engineer but needs to show investors or enterprise customers that the codebase has been audited.",
+  "business_use_cases": [
+    "A boutique security consultancy runs it as the first pass on client codebases, then sells a human-reviewed report on top for a fraction of a manual audit's time.",
+    "A SaaS company wires it into CI so every pull request gets an automated security review before a human ever looks at it, cutting breach risk and insurance costs.",
+    "An agency building client apps uses it to generate a 'security audit certificate' they can show skittish enterprise prospects before signing a contract."
+  ],
+  "money_ideas": [
+    { "idea": "Offer 'AI-audited, human-verified' security review packages for startups needing SOC2-adjacent assurance", "revenue_model": "one-off" },
+    { "idea": "Run it as a hosted CI check with tiered scan depth and report volume", "revenue_model": "usage" }
+  ],
+  "steal_this": "Run this skill against five popular open-source repos, publish the (responsibly disclosed) findings as a 'we found bugs in code you use' blog series to market a security-audit-as-a-service offer.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

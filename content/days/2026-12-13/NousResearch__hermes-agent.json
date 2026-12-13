@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "NousResearch",
+  "name": "hermes-agent",
+  "full_name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "language": "Python",
+  "stars_total": 271370,
+  "stars_today": 342,
+  "one_liner": "An AI assistant that teaches itself new skills over time as you use it, instead of staying exactly as capable as the day you installed it.",
+  "buyer": "A power-user solopreneur who wants one AI assistant to handle a growing range of recurring personal and business tasks without re-explaining context every time.",
+  "business_use_cases": [
+    "A virtual-assistant agency deploys it per client so each client's agent learns that client's specific workflows over months, becoming a stickier, harder-to-churn product.",
+    "An indie SaaS builder uses it as the backbone for a 'personal AI that remembers your business' product aimed at solo founders.",
+    "A training company builds a course on 'how to build self-improving AI agents', using this repo as the hands-on project."
+  ],
+  "money_ideas": [
+    { "idea": "Managed hosting of a personal instance per customer, priced for how much it 'remembers' and can do", "revenue_model": "subscription" },
+    { "idea": "Done-for-you setup and skill-training service for small businesses wanting a custom agent", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Stand up a hosted version scoped to one narrow job (e.g. a self-improving customer-support agent for a single Shopify store) and sell it as a managed product rather than the general-purpose agent itself.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-13",
+  "owner": "twobirdsfly",
+  "name": "Hentai-Park",
+  "full_name": "twobirdsfly/Hentai-Park",
+  "url": "https://github.com/twobirdsfly/Hentai-Park",
+  "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "language": "TypeScript",
+  "stars_total": 10625,
+  "stars_today": 1618,
+  "one_liner": "A free app (Android-only for now) that scrapes adult content from other websites and puts it all in one search-and-read interface, like a universal remote for sites you'd otherwise visit one at a time.",
+  "buyer": "Nobody a legitimate business should target as a 'buyer' here: it aggregates copyrighted third-party adult content without hosting or licensing rights, which is a legal liability, not a product to monetize directly.",
+  "business_use_cases": [
+    "None that hold up: any attempt to sell subscriptions on top of scraped, non-owned adult content invites copyright claims and app-store bans.",
+    "The only legitimate adjacent use case is the generic engineering pattern: an app that aggregates many fragmented sources into one search/read/offline UI, which is reusable for licensed or user-owned content instead.",
+    "A dev could study its scraping/aggregation architecture as a technical reference for a legal content-aggregation product (e.g. manga you actually license, or a personal read-it-later tool)."
+  ],
+  "money_ideas": [
+    { "idea": "Not recommended to monetize this repo directly — legal exposure outweighs any revenue model", "revenue_model": "n/a" }
+  ],
+  "steal_this": "Don't clone the content model. Steal the UX pattern — unified search, rankings, reading, offline downloads across fragmented sources — and apply it to a legally licensed content vertical (webtoons, public-domain fiction, podcasts).",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

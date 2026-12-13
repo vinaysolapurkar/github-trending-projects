@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "MervinPraison",
+  "name": "PraisonAI",
+  "full_name": "MervinPraison/PraisonAI",
+  "url": "https://github.com/MervinPraison/PraisonAI",
+  "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+  "language": "Python",
+  "stars_total": 10154,
+  "stars_today": 27,
+  "one_liner": "A toolkit for building AI agents that run entirely on your own computers, so your data never leaves the building, aimed at banks, hospitals and other places with strict privacy rules.",
+  "buyer": "A compliance officer at a regional bank or hospital group who wants AI automation but is legally barred from sending patient or financial data to a cloud AI provider.",
+  "business_use_cases": [
+    "A healthcare IT vendor builds a HIPAA-friendly clinical-notes assistant on top of it and sells it to clinics that can't use cloud AI tools.",
+    "A regional bank's internal tools team builds a fraud-review assistant that never sends customer data outside the building, satisfying regulators.",
+    "A systems integrator specializing in regulated industries offers 'offline AI agent' implementation projects using this framework as the base."
+  ],
+  "money_ideas": [
+    { "idea": "Implementation and support contracts for regulated-industry clients deploying offline agents", "revenue_model": "one-off" },
+    { "idea": "Managed on-prem deployment and monitoring subscription for compliance-heavy customers", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package a narrow, pre-built offline agent (e.g. a HIPAA-safe appointment-note summarizer) on top of this framework and pitch it directly to small clinics that currently can't use ChatGPT-style tools at all.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

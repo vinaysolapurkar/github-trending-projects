@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "abhinavxd",
+  "name": "libredesk",
+  "full_name": "abhinavxd/libredesk",
+  "url": "https://github.com/abhinavxd/libredesk",
+  "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+  "language": "Go",
+  "stars_total": 3826,
+  "stars_today": 169,
+  "one_liner": "A free, self-hosted helpdesk for handling customer emails, live chat and WhatsApp in one shared inbox, instead of paying for Zendesk or Intercom every month.",
+  "buyer": "A small e-commerce or SaaS business owner currently paying $50-200/month for Zendesk or Intercom who wants the same features without the recurring bill.",
+  "business_use_cases": [
+    "An agency sets it up and manages it for small-business clients who want Zendesk-level support tooling without the Zendesk price tag, charging a flat setup-and-maintenance fee.",
+    "A hosting provider offers a one-click 'libredesk included' plan to small businesses as a value-add to win customers away from paid helpdesk competitors.",
+    "A freelance Go/DevOps consultant offers paid migration services helping teams move off Zendesk/Intercom onto a self-hosted libredesk instance."
+  ],
+  "money_ideas": [
+    { "idea": "Managed hosting (set it up, keep it updated, handle backups) for small businesses who don't want to self-host", "revenue_model": "subscription" },
+    { "idea": "One-off migration and setup service for teams switching from paid helpdesk tools", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Offer a flat $99 'switch from Zendesk to libredesk this weekend' migration package, targeting small Shopify/SaaS founders who complain about support-tool pricing on social media.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "antoniaci",
+  "name": "blackbird",
+  "full_name": "antoniaci/blackbird",
+  "url": "https://github.com/antoniaci/blackbird",
+  "description": "An OSINT tool to search for accounts by username and email in social networks.",
+  "language": "Python",
+  "stars_total": 10561,
+  "stars_today": 61,
+  "one_liner": "A command-line tool that searches 600+ websites at once for accounts tied to a given username or email, and hands back a tidy report.",
+  "buyer": "A fraud-investigations analyst at a fintech company who needs to quickly check whether an email or username tied to a suspicious account shows up elsewhere as part of a scam pattern.",
+  "business_use_cases": [
+    "A background-check or pre-employment screening firm uses it (within legal and consent limits) as a fast first pass before a human reviewer compiles a report.",
+    "A brand-protection consultant uses it to find impersonation accounts using a client's name across platforms, then sells takedown-request services.",
+    "A fintech's fraud team runs it internally to speed up manual investigation of accounts linked to chargebacks or stolen identities."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a managed, consent-based 'digital footprint check' report service for businesses doing due diligence on partners or hires", "revenue_model": "one-off" },
+    { "idea": "Brand-impersonation monitoring subscription for companies worried about fake accounts", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Wrap it in a simple consent-gated web form for brand-protection monitoring (search for your own company name across platforms, get weekly impersonation alerts) and sell it to small businesses as a cheap add-on to existing brand services.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}

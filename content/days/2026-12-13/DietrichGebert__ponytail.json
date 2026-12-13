@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-13",
+  "owner": "DietrichGebert",
+  "name": "ponytail",
+  "full_name": "DietrichGebert/ponytail",
+  "url": "https://github.com/DietrichGebert/ponytail",
+  "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+  "language": "JavaScript",
+  "stars_total": 211206,
+  "stars_today": 1323,
+  "one_liner": "A plug-in for AI coding assistants that trains them to write the smallest, simplest fix possible instead of generating bloated, over-engineered code.",
+  "buyer": "A CTO at a small software shop who is tired of AI-generated pull requests ballooning in size and wants cleaner, cheaper-to-review code from the team's coding agents.",
+  "business_use_cases": [
+    "A dev agency installs it across all client projects so AI-written pull requests stay small, cutting the senior engineer time spent reviewing bloated AI code.",
+    "A coding bootcamp teaches it as a 'how to prompt AI agents responsibly' module, selling the course to junior developers.",
+    "A tech newsletter writes a sponsored deep-dive comparing AI coding styles, driving ad revenue off the trending launch."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a 'lean AI coding' consulting package to teams drowning in AI pull request bloat, using this tool as the fix", "revenue_model": "one-off" },
+    { "idea": "Build and sell a dashboard that scores a team's AI-generated commits for bloat, with this plugin as the free hook", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package a one-page 'before/after' case study (diff size, review time saved) using this plugin on a real messy repo, and sell it as a lead magnet for AI-coding consulting.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-13T12:04:42.000Z"
+}
