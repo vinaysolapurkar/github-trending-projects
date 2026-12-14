@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "owner": "horizon-rust",
+  "name": "horizon",
+  "full_name": "horizon-rust/horizon",
+  "url": "https://github.com/horizon-rust/horizon",
+  "description": "Minecraft 26.3 rewritten in Rust.",
+  "language": "Rust",
+  "stars_total": 12271,
+  "stars_today": 87,
+  "one_liner": "A from-scratch rebuild of the Minecraft game client that runs faster, letting you play your own purchased copy of the game with better performance.",
+  "buyer": "Nobody a legitimate business should target directly — it depends entirely on Mojang/Microsoft's trademarked, commercial game, which makes it a shaky and legally risky thing to build a company around.",
+  "business_use_cases": [
+    "Selling anything that touches the client or mods themselves invites takedown and trademark risk, so there's no clean direct use case here.",
+    "A hosting company could sell 'optimized dedicated server hosting' for communities that want to run Horizon-compatible servers — hosting is a normal, legal business even when the game itself isn't yours.",
+    "A streamer or YouTuber could build ad- or sponsorship-funded content around 'Minecraft but faster' benchmarking, monetizing audience attention rather than the software."
+  ],
+  "money_ideas": [
+    { "idea": "Dedicated server hosting for communities running Horizon-compatible servers, similar to existing Minecraft server hosts", "revenue_model": "subscription" }
+  ],
+  "steal_this": "If you want a hosting business, sell 'fast Minecraft server hosting' — hosting is legally normal. Don't sell the client or mods themselves.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

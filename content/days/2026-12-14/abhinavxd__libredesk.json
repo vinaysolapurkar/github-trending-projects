@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-14",
+  "owner": "abhinavxd",
+  "name": "libredesk",
+  "full_name": "abhinavxd/libredesk",
+  "url": "https://github.com/abhinavxd/libredesk",
+  "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+  "language": "Go",
+  "stars_total": 4601,
+  "stars_today": 773,
+  "one_liner": "A free helpdesk you install on your own server to handle customer emails, live chat and WhatsApp support, instead of paying a monthly fee to Zendesk or Intercom.",
+  "buyer": "An operations manager at a 10-50 person company who's outgrown free chat widgets but doesn't want a $500+/month Zendesk bill and is comfortable self-hosting.",
+  "business_use_cases": [
+    "An agency installs and manages LibreDesk instances for several small-business clients as a managed-hosting service, billing monthly for hosting plus support.",
+    "A growing SaaS company facing rising Zendesk seat costs migrates its support desk here to cut software spend to near zero and reinvests the savings elsewhere.",
+    "A dev shop builds and sells custom integrations, themes or WhatsApp automations on top of it for clients who've already adopted it."
+  ],
+  "money_ideas": [
+    { "idea": "A fully managed 'LibreDesk, hosted' service for businesses that want the savings without running their own server", "revenue_model": "subscription" },
+    { "idea": "A paid setup-and-migration service that imports a client's existing Zendesk or Intercom data", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Spin up a one-click LibreDesk hosting service aimed at small Shopify or WooCommerce stores, charge $15-30/month, and undercut Zendesk hard.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

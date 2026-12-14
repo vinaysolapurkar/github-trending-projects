@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "owner": "openai",
+  "name": "skills",
+  "full_name": "openai/skills",
+  "url": "https://github.com/openai/skills",
+  "description": "Skills Catalog for Codex",
+  "language": "Python",
+  "stars_total": 29635,
+  "stars_today": 99,
+  "one_liner": "A now-discontinued catalog of ready-made add-on packages that used to teach OpenAI's Codex coding assistant how to do specific recurring tasks.",
+  "buyer": "Nobody — the repository's own README says it is deprecated and points users to a successor project, so there is no live product here to build anything around.",
+  "business_use_cases": [
+    "None directly: a deprecated reference repo is not a foundation to build a business on.",
+    "A developer could study the old skill-package format as a reference while building skills for a different AI coding agent they actually control.",
+    "A course or blog writer could use it as a historical example when explaining how 'AI agent skills' evolved, but that's content, not a product tied to this repo."
+  ],
+  "money_ideas": [
+    { "idea": "None viable — it is a deprecated catalog with an explicit successor elsewhere", "revenue_model": "n/a" }
+  ],
+  "steal_this": "Skip this repo for business purposes. If the skills-marketplace idea appeals to you, look at the successor 'openai/plugins' repository instead.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-14",
+  "owner": "KeygraphHQ",
+  "name": "shannon",
+  "full_name": "KeygraphHQ/shannon",
+  "url": "https://github.com/KeygraphHQ/shannon",
+  "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+  "language": "TypeScript",
+  "stars_total": 53771,
+  "stars_today": 672,
+  "one_liner": "An AI agent that reads your web app's code, finds real security holes, and proves them with a working exploit — giving you continuous testing between the one pentest you can usually afford each year.",
+  "buyer": "A security-conscious CTO at a fast-shipping startup who can't afford frequent professional pentests and wants automated coverage between the annual audit.",
+  "business_use_cases": [
+    "A boutique security consultancy uses the open-source agent to deliver faster, cheaper pentest engagements to small clients, pricing below traditional pentest firms.",
+    "A SaaS company wires it into CI so every release gets an automated exploit-proof security gate before deploy, cutting production vulnerability incidents.",
+    "An MSSP resells 'continuous AI pentesting' as a monthly add-on to clients already paying for basic security monitoring."
+  ],
+  "money_ideas": [
+    { "idea": "A managed, white-labeled continuous-pentest service for SMB clients who can't run it themselves", "revenue_model": "subscription" },
+    { "idea": "One-off 'AI pentest report' audits sold to startups ahead of a funding round or compliance check", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Offer a cheap, fast 'pre-seed security report' service: run Shannon against a startup's repo and staging app, deliver a PDF of proven exploits, price it under $500.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

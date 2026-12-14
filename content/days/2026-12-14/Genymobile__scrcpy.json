@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-14",
+  "owner": "Genymobile",
+  "name": "scrcpy",
+  "full_name": "Genymobile/scrcpy",
+  "url": "https://github.com/Genymobile/scrcpy",
+  "description": "Display and control your Android device",
+  "language": "C",
+  "stars_total": 157473,
+  "stars_today": 165,
+  "one_liner": "A free tool that lets you see and control your Android phone's screen from your computer, with no cable fuss and no app install needed on the phone.",
+  "buyer": "A mobile QA engineer at an agency who needs to demo, record or test Android apps across many physical devices without wrestling with each phone's display.",
+  "business_use_cases": [
+    "A QA or testing agency bundles scrcpy-based device access into a paid 'cross-device Android testing' service for app studios.",
+    "A phone-repair or resale shop uses it to run diagnostics or demo screens for customers without handling the physical device as much.",
+    "A course creator uses it to record clean Android screen-capture footage for paid app-building tutorials."
+  ],
+  "money_ideas": [
+    { "idea": "A managed Android device-farm testing service for app teams, built partly on scrcpy for screen access", "revenue_model": "subscription" },
+    { "idea": "A one-off screen-recording or demo-footage service for app developers who need clean device video for app-store listings or ads", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Rent out a small rack of real Android phones with scrcpy wired up as a 'real device testing' subscription for indie app developers who can't afford BrowserStack.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

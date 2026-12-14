@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "owner": "openai",
+  "name": "openai-cookbook",
+  "full_name": "openai/openai-cookbook",
+  "url": "https://github.com/openai/openai-cookbook",
+  "description": "Examples and guides for using the OpenAI API",
+  "language": "Jupyter Notebook",
+  "stars_total": 77936,
+  "stars_today": 70,
+  "one_liner": "A free library of copy-pasteable example code showing developers how to use OpenAI's AI tools for common tasks.",
+  "buyer": "Nobody pays for this directly — it's OpenAI's own free documentation and marketing material, not a product.",
+  "business_use_cases": [
+    "Not directly monetizable itself; it exists to help developers adopt OpenAI's paid API, not to be resold.",
+    "A course creator could build a paid 'practical OpenAI API' bootcamp that walks beginners through these exact examples with hand-holding.",
+    "A freelance developer could offer 'I'll build your AI feature' services, using these recipes as internal starting templates to move faster and quote lower prices."
+  ],
+  "money_ideas": [
+    { "idea": "A paid cohort course or ebook teaching non-engineers to build with these recipes", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Pick one recipe (e.g. retrieval-augmented search or structured data extraction) and turn it into a single polished, paid guide aimed at non-technical founders.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

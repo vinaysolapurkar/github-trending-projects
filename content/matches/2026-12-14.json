@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-14",
+  "matches": [
+    { "problem_id": "p001", "repo": "heygen-com/hyperframes", "why": "It's purpose-built to turn a description or your own footage into an editable video, cutting the hours a solo creator spends editing for social media.", "confidence": "high" },
+    { "problem_id": "p002", "repo": null, "why": "Nothing today or in recent days generates or improves product photography; we'll notify when something like that trends." },
+    { "problem_id": "p003", "repo": null, "why": "context-mode reduces what a coding agent keeps in its context window but doesn't add persistent project memory, and hermes-agent's cross-session memory is built for a general chat assistant, not an IDE coding agent — neither is a clean fit." },
+    { "problem_id": "p004", "repo": null, "why": "Nothing today addresses AI-generated code quality or over-engineering specifically; we'll notify when something like that trends." },
+    { "problem_id": "p005", "repo": null, "why": "Nothing today organizes PDFs or research articles; the search tools trending today index coding-agent output or chat history, not documents." },
+    { "problem_id": "p006", "repo": "heygen-com/hyperframes", "why": "It can generate a video straight from a text description, so a news explainer can get visuals without any original footage.", "confidence": "high" },
+    { "problem_id": "p007", "repo": null, "why": "Nothing today or recently is bioinformatics-related." },
+    { "problem_id": "p008", "repo": "NousResearch/hermes-agent", "why": "It's self-hosted and model-agnostic, so a firm could run it entirely on infrastructure they control — though it's a general assistant with no built-in legal-compliance or redaction controls, so treat this as a starting point, not a turnkey answer.", "confidence": "medium" },
+    { "problem_id": "p009", "repo": "heygen-com/hyperframes", "why": "It generates narrated video from written input, which fits turning blog posts into narrated video directly.", "confidence": "high" },
+    { "problem_id": "p010", "repo": null, "why": "Nothing today or recently is a private, self-hosted note-taking app." },
+    { "problem_id": "p011", "repo": null, "why": "Nothing today helps with codebase comprehension or visualization of an inherited project." },
+    { "problem_id": "p012", "repo": "openai/openai-cookbook", "why": "It's a free library of worked examples for building with AI APIs — a concrete starting point, though it's OpenAI-specific and skews technical rather than beginner-friendly.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "Nothing today or recently touches restaurant inventory management." }
+  ]
+}

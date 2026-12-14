@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-14",
+  "owner": "AlexsJones",
+  "name": "llmfit",
+  "full_name": "AlexsJones/llmfit",
+  "url": "https://github.com/AlexsJones/llmfit",
+  "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+  "language": "Rust",
+  "stars_total": 40535,
+  "stars_today": 553,
+  "one_liner": "A command-line tool that scans your computer's specs and tells you exactly which AI language models — and at what quality level — it can actually run well.",
+  "buyer": "An IT or DevOps lead at a mid-size company evaluating which internal servers or GPUs can run which in-house AI models, to avoid buying hardware they don't need.",
+  "business_use_cases": [
+    "A consultancy offers a paid 'AI hardware readiness audit' for client server rooms using this tool as the core engine, billed per assessment.",
+    "A refurbished-hardware or workstation reseller uses it to generate 'this machine runs these models' spec sheets that help sell machines to AI hobbyists.",
+    "A GPU rental marketplace integrates it to auto-recommend the right instance size for a customer's chosen model, cutting support tickets and overspend."
+  ],
+  "money_ideas": [
+    { "idea": "Paid AI-hardware-sizing consulting or audit service for companies planning on-prem LLM deployments", "revenue_model": "one-off" },
+    { "idea": "A white-labeled sizing API embedded into GPU marketplaces or hardware resellers' checkout flow", "revenue_model": "usage" }
+  ],
+  "steal_this": "Package the hardware-detection logic into a simple web quiz ('paste your specs, get your model list') and monetize it with GPU-upgrade affiliate links or a paid detailed PDF report.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

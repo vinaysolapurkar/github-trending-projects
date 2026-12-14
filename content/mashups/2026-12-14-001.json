@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-14-001",
+  "date": "2026-12-14",
+  "repo_a": "NousResearch/hermes-agent",
+  "repo_b": "abhinavxd/libredesk",
+  "title": "Deskmind: the helpdesk that remembers your customers forever",
+  "pitch": "Wire Hermes Agent's self-improving memory loop behind LibreDesk's existing AI assistant and agent-copilot features, so every reply draft, tag suggestion and macro is grounded in that specific customer's full history, not just the current ticket. Package it as a hosted, white-labeled support product for agencies managing many small-business clients: each client's instance quietly gets better the longer it's used, which makes the product stickier than a generic Zendesk-plus-chatbot bolt-on. The agency can then charge for 'support software that actually knows your customers' instead of commodity ticketing seats.",
+  "why_now": "Both repos trended on the same day for the same underlying frustration — buyers are tired of renting their ticketing stack and renting their AI's memory from closed vendors. A self-hosted combo of the two directly answers that, while both are fresh in builders' minds."
+}

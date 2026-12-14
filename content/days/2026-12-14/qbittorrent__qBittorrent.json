@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "owner": "qbittorrent",
+  "name": "qBittorrent",
+  "full_name": "qbittorrent/qBittorrent",
+  "url": "https://github.com/qbittorrent/qBittorrent",
+  "description": "qBittorrent BitTorrent client",
+  "language": "C++",
+  "stars_total": 42478,
+  "stars_today": 40,
+  "one_liner": "A free, open-source app for downloading files over BitTorrent — the kind of tool millions of people already use for free and never expect to pay for.",
+  "buyer": "Nobody — this is mature, donation-funded infrastructure software with no realistic paying customer; it is not a business opportunity.",
+  "business_use_cases": [
+    "Direct monetization of a 15+ year old free BitTorrent client isn't viable; the ecosystem is saturated and users expect it to stay free.",
+    "A seedbox hosting provider could bundle its web UI into a paid remote-download service, but that's an already saturated, low-margin market.",
+    "A developer could study its mature, cross-platform native-app architecture purely as a technical reference, not for direct resale."
+  ],
+  "money_ideas": [
+    { "idea": "Seedbox hosting bundling its web interface, in an already saturated low-margin market", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Skip this one for business purposes — the market around it is already commoditized.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "owner": "Alishahryar1",
+  "name": "free-claude-code",
+  "full_name": "Alishahryar1/free-claude-code",
+  "url": "https://github.com/Alishahryar1/free-claude-code",
+  "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+  "language": "Python",
+  "stars_total": 79618,
+  "stars_today": 500,
+  "one_liner": "A free tool that lets you use paid AI coding assistants like Claude Code or Codex by routing them through free alternative AI providers instead of paying the usual subscription.",
+  "buyer": "Not a real business buyer — this is a personal cost-avoidance tool for individual hobbyist developers, not something a company should build a product around.",
+  "business_use_cases": [
+    "There's no solid direct use case: it's built to save one person money, not to be resold or embedded into something you'd charge a business for.",
+    "A developer-education creator could make tutorial content teaching people to set it up, monetized through ads or sponsorships rather than reselling the tool itself.",
+    "A developer could study it as a reference for building the legitimate, provider-sanctioned version of what it does — a proper multi-provider LLM gateway."
+  ],
+  "money_ideas": [
+    { "idea": "Ad-supported tutorial or course content around 'save money coding with AI', built using this tool as the subject", "revenue_model": "ads" }
+  ],
+  "steal_this": "Don't monetize this directly — free tiers and routing tricks change or get shut off. The durable business idea is the one already built properly: a paid, provider-compliant multi-model gateway like OpenRouter or LiteLLM.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}

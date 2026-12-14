@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-14",
+  "owner": "mksglu",
+  "name": "context-mode",
+  "full_name": "mksglu/context-mode",
+  "url": "https://github.com/mksglu/context-mode",
+  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "language": "JavaScript",
+  "stars_total": 39866,
+  "stars_today": 1524,
+  "one_liner": "A free plugin that stops your AI coding assistant from drowning in command output — it stores the full output on your own machine and only shows the assistant the part it actually needs.",
+  "buyer": "Honestly, nobody buys the plugin itself — it's free and designed to funnel users toward the maker's separate paid 'Context Mode Gateway' hosted product for teams.",
+  "business_use_cases": [
+    "This is dev infrastructure given away for free, not a product on its own; a platform engineering team might adopt it to cut AI-tooling token costs org-wide, but that's a cost saving, not a revenue opportunity for an outside builder.",
+    "The only real business here is the existing maker's paid upsell (shared memory and search across a team's AI sessions), which isn't open source and isn't something you can build or sell yourself.",
+    "A consultant could study the sandbox-plus-search architecture as a reference, but that's a technical learning exercise, not a business use case."
+  ],
+  "money_ideas": [
+    { "idea": "None viable from this repo directly — the business model belongs to the existing vendor's hosted Gateway product, not to this open-source plugin", "revenue_model": "n/a" }
+  ],
+  "steal_this": "Don't try to monetize the plugin itself. If the funnel pattern appeals to you, copy the shape — give away a genuinely useful free local tool, sell the hosted multi-agent memory layer on top — for your own niche.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-14T12:05:16.327Z"
+}
