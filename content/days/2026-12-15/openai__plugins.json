@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "owner": "openai",
+  "name": "plugins",
+  "full_name": "openai/plugins",
+  "url": "https://github.com/openai/plugins",
+  "description": "OpenAI Plugins",
+  "language": "JavaScript",
+  "stars_total": 8878,
+  "stars_today": 62,
+  "one_liner": "A library of example add-ons that shows developers how to build plugins for OpenAI's Codex coding assistant.",
+  "buyer": "Not really a buyer-facing product — this is a reference repo for developers already building Codex plugins, closer to documentation than to something sellable on its own.",
+  "business_use_cases": [
+    "A dev-tools agency uses these examples as a starting template to build and sell custom Codex plugins for enterprise clients (e.g. a Jira or Linear integration).",
+    "A SaaS company copies the plugin manifest pattern to ship an official Codex integration for its own product, the same way the Figma and Notion examples in this repo do.",
+    "An independent developer builds and sells a niche plugin (e.g. for a CRM) in the Codex plugin marketplace, bootstrapped from these examples."
+  ],
+  "money_ideas": [
+    { "idea": "Build and list a niche paid plugin in the Codex marketplace using these examples as a starting template", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Fork the simplest example here, swap in an API you already use at work, and ship a working Codex plugin for it this weekend.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

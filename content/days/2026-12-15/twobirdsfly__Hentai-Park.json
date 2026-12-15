@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "owner": "twobirdsfly",
+  "name": "Hentai-Park",
+  "full_name": "twobirdsfly/Hentai-Park",
+  "url": "https://github.com/twobirdsfly/Hentai-Park",
+  "description": "Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+  "language": "TypeScript",
+  "stars_total": 16536,
+  "stars_today": 2655,
+  "one_liner": "A mobile app that pulls together free, user-generated adult media scattered across many separate websites into one search box, library and bookmarking app.",
+  "buyer": "No clean business buyer here — this is a free hobby-built consumer app for individual end users, not something a company would license or build on top of.",
+  "business_use_cases": [
+    "An independent developer accepts donations from the app's own user base to fund continued maintenance.",
+    "A plugin author could sell a premium curation add-on to power users, though the README notes third-party plugins carry their own security risk.",
+    "None of these amount to a durable business: aggregating third-party adult content invites copyright, platform-policy and app-store takedown risk that a legitimate company would have to carry."
+  ],
+  "money_ideas": [
+    { "idea": "Voluntary donations or sponsorship from the existing user community to keep the project funded", "revenue_model": "subscription" }
+  ],
+  "steal_this": "There isn't a sound weekend business idea here. The legal, app-store and ad-network exposure of aggregating third-party adult content outweighs any realistic upside for a legitimate operator.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

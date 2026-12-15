@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "owner": "danieldaeschle",
+  "name": "rusty-teams",
+  "full_name": "danieldaeschle/rusty-teams",
+  "url": "https://github.com/danieldaeschle/rusty-teams",
+  "description": "A fast, native Microsoft Teams chat client.",
+  "language": "Rust",
+  "stars_total": 1434,
+  "stars_today": 616,
+  "one_liner": "A lightweight, faster alternative app for people who have to use Microsoft Teams all day but hate how slow and heavy the official app feels.",
+  "buyer": "An IT department at a mid-size company that wants to give employees on older or weaker laptops a faster chat client without leaving the Microsoft ecosystem.",
+  "business_use_cases": [
+    "An IT consultancy offers a 'de-bloat your work laptop' service package that includes installing lightweight alternatives like this for Teams-heavy offices.",
+    "A managed service provider bundles it into a standard image for clients on low-spec hardware, cutting support tickets about slow chat.",
+    "A dev-focused company uses its built-in local MCP integration to let coding agents triage and draft Teams replies, selling an 'AI Teams assistant setup' service."
+  ],
+  "money_ideas": [
+    { "idea": "A paid managed-deployment and support package for companies rolling it out at scale", "revenue_model": "one-off" },
+    { "idea": "Community donations and sponsorship to fund ongoing development", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer a flat-fee 'speed up your work laptop' service for small offices that includes installing and configuring this and similar lightweight tools.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

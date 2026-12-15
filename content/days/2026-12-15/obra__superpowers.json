@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "owner": "obra",
+  "name": "superpowers",
+  "full_name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars_total": 338136,
+  "stars_today": 589,
+  "one_liner": "A rulebook and toolkit that makes AI coding assistants actually follow good engineering habits — spec first, then a plan, then disciplined test-driven coding — instead of just guessing at code.",
+  "buyer": "An engineering manager at a small startup who wants new hires and AI coding agents alike to follow a consistent, disciplined process without writing all the guardrails themselves.",
+  "business_use_cases": [
+    "A dev agency standardizes every client project on this methodology so junior engineers and AI agents both produce consistent, reviewable work.",
+    "A solo SaaS founder uses it to stop an AI coding agent from over-engineering features while building their product nights and weekends.",
+    "A coding bootcamp adapts a 'Superpowers for students' track to teach disciplined engineering habits alongside AI tools."
+  ],
+  "money_ideas": [
+    { "idea": "Paid managed support and custom skill packs for enterprise teams, as the project's own README already advertises", "revenue_model": "subscription" },
+    { "idea": "Paid workshops training teams to adopt the methodology", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Package a 'Superpowers starter kit' with example specs and plans for one specific niche (e.g. Shopify app development) and sell it as a paid template bundle.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

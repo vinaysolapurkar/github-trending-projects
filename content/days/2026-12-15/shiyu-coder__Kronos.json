@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "owner": "shiyu-coder",
+  "name": "Kronos",
+  "full_name": "shiyu-coder/Kronos",
+  "url": "https://github.com/shiyu-coder/Kronos",
+  "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+  "language": "Python",
+  "stars_total": 49307,
+  "stars_today": 321,
+  "one_liner": "An AI model trained specifically on stock and crypto price charts to guess what might happen next, the same way a language model guesses the next word in a sentence.",
+  "buyer": "A small quant trading desk or crypto trading-bot developer who wants an off-the-shelf forecasting model instead of training one from scratch.",
+  "business_use_cases": [
+    "A small prop trading firm fine-tunes Kronos on its own instruments and wraps it in a signal-generation service for its traders.",
+    "A crypto trading bot product adds 'AI price forecast' as a premium feature, using Kronos output as one input among several signals.",
+    "A fintech newsletter sells a paid tier with daily AI-generated forecast charts for popular tickers, built on top of Kronos."
+  ],
+  "money_ideas": [
+    { "idea": "A subscription fintech dashboard or newsletter with AI-generated forecast charts as the hook", "revenue_model": "subscription" },
+    { "idea": "API usage fees charged to other trading apps that want forecast signals", "revenue_model": "usage" }
+  ],
+  "steal_this": "Build a simple dashboard that runs Kronos daily on 10 popular crypto pairs and sells access to the forecast charts — with a clear disclaimer that it's a model guess, not financial advice.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

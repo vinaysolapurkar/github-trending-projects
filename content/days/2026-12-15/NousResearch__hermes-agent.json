@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "owner": "NousResearch",
+  "name": "hermes-agent",
+  "full_name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "language": "Python",
+  "stars_total": 272601,
+  "stars_today": 671,
+  "one_liner": "A personal AI assistant that lives inside apps you already use like Telegram, Slack or WhatsApp, remembers context across every chat, and can be scheduled to do recurring jobs on its own.",
+  "buyer": "A solo consultant, freelancer, or small agency owner who wants a 24/7 assistant that can research, draft, and run recurring reports without hiring a virtual assistant.",
+  "business_use_cases": [
+    "A real estate agent sets it up on WhatsApp to draft listing descriptions and follow up with leads automatically each morning.",
+    "A bookkeeping freelancer schedules it to pull and summarize weekly expense data for each client, delivered straight to Telegram.",
+    "An agency owner runs a dedicated instance per client on a cheap VPS and rebrands it as a 'client ops assistant' add-on to their retainer."
+  ],
+  "money_ideas": [
+    { "idea": "A white-labeled 'AI ops assistant' subscription for solo professionals, hosted and maintained for them", "revenue_model": "subscription" },
+    { "idea": "Per-automation usage fees for businesses that just want specific scheduled reports delivered on demand", "revenue_model": "usage" }
+  ],
+  "steal_this": "Host one branded instance for local service businesses (plumbers, salons, tutors) that answers customer WhatsApp messages and books appointments, and sell it as a $50/month add-on.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "owner": "heygen-com",
+  "name": "hyperframes",
+  "full_name": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "language": "TypeScript",
+  "stars_total": 105769,
+  "stars_today": 3188,
+  "one_liner": "A free tool that turns a text description or your own video clips into an editable video project — ask for a bigger title or a faster cut in plain English, and only that part changes.",
+  "buyer": "A one-person marketing team at a small agency who needs to push out several branded social video variations a week without hiring or booking an editor.",
+  "business_use_cases": [
+    "A social-media agency generates dozens of ad variations (same template, swapped product shots and captions) for clients overnight instead of billing editor hours.",
+    "A SaaS company auto-generates onboarding and explainer videos straight from its docs, and regenerates them automatically whenever the product changes.",
+    "A course creator sets up a repeatable pipeline that turns a written script into a finished, captioned video, cutting post-production time from days to minutes."
+  ],
+  "money_ideas": [
+    { "idea": "A templated 'video ads as a service' subscription for local businesses, one template per industry", "revenue_model": "subscription" },
+    { "idea": "A done-for-you one-off video package for small businesses who don't want to learn the tool themselves", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Build a narrow templated generator for one vertical (e.g. real-estate listing videos) on top of this, and sell the finished videos, not the software.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

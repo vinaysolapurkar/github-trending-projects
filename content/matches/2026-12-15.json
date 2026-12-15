@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-15",
+  "matches": [
+    { "problem_id": "p001", "repo": "heygen-com/hyperframes", "why": "It turns a text description or raw footage into an editable video project you can tweak with plain-English edits, exactly the repetitive social-video editing work this problem describes.", "confidence": "high" },
+    { "problem_id": "p002", "repo": null, "why": "Nothing trending recently is a product-photography tool; today's and recent crops skew toward coding agents, chat assistants and video/finance tools." },
+    { "problem_id": "p003", "repo": "hindsightai/hindsight", "why": "It's built specifically to let an AI assistant learn and remember facts about a project across weeks, which is the exact gap this problem describes.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "DietrichGebert/ponytail", "why": "It trains a coding assistant to produce the smallest working fix instead of bloated code, which is precisely this complaint.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No repo in today's or recent trending lists addresses organizing or searching personal research PDFs." },
+    { "problem_id": "p006", "repo": "heygen-com/hyperframes", "why": "Its text-to-video pipeline can generate explainer visuals from a written description when no real footage of an event exists.", "confidence": "medium" },
+    { "problem_id": "p007", "repo": null, "why": "Nothing recently trending is aimed at bioinformatics workflows specifically; Kronos (today) is a financial, not biological, foundation model." },
+    { "problem_id": "p008", "repo": "CopilotKit/OpenBot", "why": "It's explicitly a self-hosted AI chat workspace a company runs on its own servers, so client data never reaches a third-party cloud.", "confidence": "high" },
+    { "problem_id": "p009", "repo": "heygen-com/hyperframes", "why": "It renders HTML-described scenes to MP4 and is built for agent-driven, scriptable video generation, a good fit for turning blog text into a narrated video.", "confidence": "high" },
+    { "problem_id": "p010", "repo": null, "why": "No recently trending repo is a self-hosted personal note-taking app; the closest matches are AI assistants and dev tools, not notes." },
+    { "problem_id": "p011", "repo": null, "why": "Today's crop includes security-focused and methodology tools, but nothing that specifically maps or visualizes how an unfamiliar codebase fits together." },
+    { "problem_id": "p012", "repo": "openai/plugins", "why": "It's a ready-made library of working plugin examples, a concrete, copyable starting point for someone who wants to ship a small AI product but doesn't know where to begin.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "No repo trending recently targets small-business inventory management." }
+  ]
+}

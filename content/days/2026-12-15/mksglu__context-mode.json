@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "owner": "mksglu",
+  "name": "context-mode",
+  "full_name": "mksglu/context-mode",
+  "url": "https://github.com/mksglu/context-mode",
+  "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+  "language": "JavaScript",
+  "stars_total": 40808,
+  "stars_today": 970,
+  "one_liner": "A plugin that stops your AI coding assistant from drowning in giant command outputs and file dumps, so it stays fast and focused on large projects.",
+  "buyer": "A professional software developer, already paying for an AI coding assistant, who keeps hitting context-window limits on a large codebase.",
+  "business_use_cases": [
+    "A dev-tooling consultancy offers 'AI agent setup' services to client engineering teams, installing and configuring Context Mode as part of the package.",
+    "An engineering team standardizes on it internally so long AI debugging sessions run longer before needing to compact or restart.",
+    "The project's own maker already sells 'Context Mode Gateway', a hosted subscription for cross-session memory and search."
+  ],
+  "money_ideas": [
+    { "idea": "A hosted subscription (the vendor's own existing Gateway product) for teams that want shared memory and search across agent sessions", "revenue_model": "subscription" }
+  ],
+  "steal_this": "There isn't much room to improve on this — it's a free, well-executed tool with its own built-in upsell path. A copycat would need a genuinely different angle to compete.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

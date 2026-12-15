@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-15-001",
+  "date": "2026-12-15",
+  "repo_a": "NousResearch/hermes-agent",
+  "repo_b": "mksglu/context-mode",
+  "title": "The Confidential Firm's AI Coworker",
+  "pitch": "Hermes Agent gives you a scheduled, multi-platform AI assistant that lives in Telegram, Slack or WhatsApp and remembers context across sessions. Context Mode keeps every byte of tool output and search index on the machine it runs on, with zero telemetry anywhere. Stack them: run Hermes Agent self-hosted on a firm's own VPS, pointed at a local or private-endpoint model, with Context Mode handling its working memory so nothing leaves the building — not even to the AI vendor. Sell this as a packaged 'confidential AI coworker' to law firms, accountants and clinics who want the convenience of a chat assistant but are explicitly barred from using ChatGPT or Claude's hosted apps for client data.",
+  "why_now": "Both repos are trending today because they solve the two complaints slowing AI adoption in regulated industries: assistants that don't remember anything, and tools that silently leak usage data to a vendor's servers. Bundling a 'remembers everything, leaks nothing' assistant is a sellable story right now, not a hypothetical one."
+}

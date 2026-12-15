@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 347701,
+  "stars_today": 904,
+  "one_liner": "A set of ready-made playbooks that teach an AI coding assistant to behave like a careful senior engineer — asking clarifying questions and writing less bloated code.",
+  "buyer": "A freelance developer or small dev shop that uses AI coding tools daily and wants more predictable, less verbose output from them.",
+  "business_use_cases": [
+    "A solo contractor installs the skill pack as part of their own workflow to speed up delivery without building custom tooling.",
+    "The creator's own newsletter and course business (already ~60,000 subscribers) uses this repo as the free top-of-funnel product.",
+    "A consultancy adapts these skills as an internal standard for all client projects that use AI coding agents."
+  ],
+  "money_ideas": [
+    { "idea": "A paid newsletter or course teaching engineers to use AI coding agents effectively — the creator's existing business model", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package a narrower, battle-tested version of these skills for one specific stack (e.g. Next.js plus Postgres) and sell it as a paid 'skills pack' bundle.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

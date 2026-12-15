@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "owner": "BitterSecurity",
+  "name": "Decepticon",
+  "full_name": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "language": "Python",
+  "stars_total": 14655,
+  "stars_today": 1689,
+  "one_liner": "A robot hacker-in-a-box: point it at a system you're authorized to test, and it runs the scans, tries the exploits, and writes up what it found, like a junior pentester that never sleeps.",
+  "buyer": "An independent penetration tester or small security consultancy that bills by the engagement and wants to run more authorized assessments per month without hiring more testers.",
+  "business_use_cases": [
+    "A boutique pentest shop runs it overnight against a client's test environment to produce a first-draft findings report before the human tester reviews and signs off in the morning.",
+    "An in-house security team uses it for continuous authorized testing of their own staging environment before every release, catching regressions a manual review would miss.",
+    "A cybersecurity bootcamp licenses the self-hosted workspace so students practice real red-team workflows against intentionally vulnerable lab targets."
+  ],
+  "money_ideas": [
+    { "idea": "A managed 'pentest-as-a-service' subscription where clients get monthly automated-plus-human-reviewed assessments of their own systems", "revenue_model": "subscription" },
+    { "idea": "One-off paid report packages for small businesses who can't afford a traditional pentest firm's day rate", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Wrap the Docker image in a simple scheduler and PDF report generator, and sell monthly 'is my website hackable' scans to small businesses that would never hire a full pentest firm — with explicit written authorization from each client before every scan.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}

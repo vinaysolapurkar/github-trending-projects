@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-15",
+  "owner": "horizon-rust",
+  "name": "horizon",
+  "full_name": "horizon-rust/horizon",
+  "url": "https://github.com/horizon-rust/horizon",
+  "description": "Minecraft 26.3 rewritten in Rust.",
+  "language": "Rust",
+  "stars_total": 13461,
+  "stars_today": 1215,
+  "one_liner": "A free, faster game client that lets you play the Minecraft you already own on a smoother, better-looking engine, with no purchase needed beyond the game itself.",
+  "buyer": "A Minecraft server-hosting business that wants to offer 'play our servers with better FPS' as a selling point for paying server tenants.",
+  "business_use_cases": [
+    "A Minecraft server-hosting company bundles a branded Horizon build with pre-installed mods as a premium 'performance client' perk for paying server tenants.",
+    "A YouTuber monetizes benchmark and showcase videos comparing Horizon to vanilla Java performance, driving ad revenue and sponsorships.",
+    "A mod marketplace sells curated shader packs and mods built specifically for Horizon's mod API."
+  ],
+  "money_ideas": [
+    { "idea": "A paid, curated mod and shader marketplace built specifically for Horizon's mod API", "revenue_model": "one-off" },
+    { "idea": "Sponsorship and ad revenue from comparison and benchmark content built around the client", "revenue_model": "ads" }
+  ],
+  "steal_this": "Build and sell a themed modpack (e.g. a cozy-survival shader and mod bundle) for Horizon aimed at content creators who want a distinctive look on stream.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-15T12:05:53.000Z"
+}
