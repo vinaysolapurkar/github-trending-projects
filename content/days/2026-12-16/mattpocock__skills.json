@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 348983,
+  "stars_today": 1313,
+  "one_liner": "A set of ready-made habits you install into your AI coding assistant so it asks better questions before coding, writes less bloated code, and stops guessing at your team's unwritten rules.",
+  "buyer": "An engineering lead at a startup frustrated that their team's AI coding assistant produces verbose, over-engineered code and wants a fast, cheap fix without hiring a consultant.",
+  "business_use_cases": [
+    "An engineering manager installs it team-wide to standardize how every engineer's AI assistant gathers requirements before writing code, cutting rework.",
+    "A platform team adds a project-specific 'shared language' skill so every new hire's AI assistant immediately understands internal jargon instead of guessing.",
+    "A coding bootcamp licenses a customized skill pack to teach students a disciplined AI-assisted workflow instead of letting them vibe-code."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid onboarding workshop that customizes the skill pack for a specific engineering team's codebase and conventions",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Newsletter/course upsell funnel monetized through the existing audience",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer a half-day paid 'skill pack customization' session to a startup CTO: install it, tune it to their stack, and charge a flat fee.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

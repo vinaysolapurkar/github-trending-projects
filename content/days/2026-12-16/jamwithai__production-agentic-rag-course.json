@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "owner": "jamwithai",
+  "name": "production-agentic-rag-course",
+  "full_name": "jamwithai/production-agentic-rag-course",
+  "url": "https://github.com/jamwithai/production-agentic-rag-course",
+  "description": "",
+  "language": "Python",
+  "stars_total": 10689,
+  "stars_today": 170,
+  "one_liner": "A hands-on, step-by-step course (not just slides) that teaches you to build a real production-grade AI search system from scratch, using a working research-paper search tool as the example project.",
+  "buyer": "A corporate AI-training provider or bootcamp that wants proven, ready-made curriculum content to resell as a paid cohort course to companies upskilling engineers.",
+  "business_use_cases": [
+    "A training company repackages the course as a paid six-week cohort for engineering teams who need to ship a RAG feature and don't know where to start.",
+    "A freelance AI consultant uses it as the teaching spine for a paid one-on-one mentorship package on building production AI search."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid cohort course or corporate workshop license built on the free curriculum",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Turn the course into a paid two-day intensive workshop for one company's engineering team this quarter.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

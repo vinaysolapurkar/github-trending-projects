@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "owner": "shanraisshan",
+  "name": "claude-code-best-practice",
+  "full_name": "shanraisshan/claude-code-best-practice",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+  "language": "HTML",
+  "stars_total": 70682,
+  "stars_today": 160,
+  "one_liner": "A big, constantly-updated cheat sheet of tips and tricks for getting the most out of Claude Code, covering things like memory, subagents, and automation.",
+  "buyer": "A corporate trainer or engineering-enablement consultant who repackages free, scattered best-practice knowledge into a paid workshop for teams adopting AI coding tools.",
+  "business_use_cases": [
+    "A consulting firm uses it as raw material for a one-day 'AI-assisted engineering' workshop sold to companies rolling out Claude Code.",
+    "An engineering manager links junior developers to specific sections instead of writing onboarding docs from scratch."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid cohort-based workshop or video course built on top of the curated practices",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Turn the best three sections into a short paid email course for engineering teams just starting with Claude Code.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

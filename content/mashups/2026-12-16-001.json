@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-16-001",
+  "date": "2026-12-16",
+  "repo_a": "aquasecurity/trivy",
+  "repo_b": "BitterSecurity/Decepticon",
+  "title": "From CVE List to Proof-of-Exploit",
+  "pitch": "Trivy floods security teams with a long list of theoretically-dangerous CVEs and misconfigurations, most of which are never actually exploitable in practice. Wire its scan output into Decepticon's autonomous red-team agent, pointed only at a sandboxed, authorized clone of the same environment, and let the agent actually try the top findings. The result is a short, ranked list of 'proven exploitable, fix this first' instead of an undifferentiated 500-item backlog. Sell this as a subscription add-on to mid-size SaaS security teams who are drowning in Trivy noise but can't afford a full-time red team.",
+  "why_now": "Container scanning has become a commodity -- Trivy is already the default in most CI pipelines -- so the unmet need has shifted from 'find problems' to 'tell me which ones actually matter,' and today's autonomous red-team agents are now capable enough to safely attempt that triage against a sandboxed copy of production."
+}

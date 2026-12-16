@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-16",
+  "owner": "vllm-project",
+  "name": "vllm-ascend",
+  "full_name": "vllm-project/vllm-ascend",
+  "url": "https://github.com/vllm-project/vllm-ascend",
+  "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+  "language": "Python",
+  "stars_total": 3296,
+  "stars_today": 6,
+  "one_liner": "A plugin that lets a popular AI-serving engine run on Huawei's own AI chips instead of only Nvidia's, for companies that can't or won't buy Nvidia hardware.",
+  "buyer": "A cloud or AI-infrastructure provider -- especially one operating in China or other markets with limited Nvidia GPU access -- needing to serve large language models on Huawei Ascend hardware.",
+  "business_use_cases": [
+    "A regional cloud provider offers 'LLM inference hosting on Ascend' as a cheaper or sanctions-compliant alternative to Nvidia-based hosting.",
+    "An AI infra team at an enterprise locked into Huawei hardware uses it to run the same open models their global peers run on Nvidia, avoiding a custom serving stack."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Managed hosting / inference-as-a-service built specifically on Ascend hardware for markets without easy Nvidia access",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "Paid integration and support contracts helping enterprises migrate their vLLM deployments to Ascend",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is deep infrastructure plumbing, not a weekend product -- the fastest honest move is offering a paid setup/support package to the handful of companies already stuck integrating it themselves.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

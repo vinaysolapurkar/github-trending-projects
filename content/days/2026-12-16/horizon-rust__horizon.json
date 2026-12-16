@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "owner": "horizon-rust",
+  "name": "horizon",
+  "full_name": "horizon-rust/horizon",
+  "url": "https://github.com/horizon-rust/horizon",
+  "description": "Minecraft 26.3 rewritten in Rust.",
+  "language": "Rust",
+  "stars_total": 14475,
+  "stars_today": 1040,
+  "one_liner": "A from-scratch rewrite of Minecraft in Rust that runs noticeably faster and smoother than the original, while still letting you play on your existing worlds and servers.",
+  "buyer": "A Minecraft server host or internet-cafe / gaming-lounge operator in a region with older hardware who wants more players running smoothly per machine.",
+  "business_use_cases": [
+    "A Minecraft server hosting company recommends it to players on low-end PCs to cut lag complaints and support tickets, mirroring how Lunar Client grew a business around a faster client.",
+    "An internet cafe or LAN gaming center standardizes on it so more machines can run Minecraft smoothly without hardware upgrades.",
+    "A mod marketplace sells cosmetic skins, shaders, or performance mod bundles built specifically for this client's mod API."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Cosmetic marketplace (skins, shaders, capes) sold inside the client, the proven Lunar Client playbook",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Premium mod bundle subscription for extra performance/visual packs",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Build one polished shader or cosmetic pack for the new mod API and sell it for a few dollars before bigger players crowd the marketplace.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

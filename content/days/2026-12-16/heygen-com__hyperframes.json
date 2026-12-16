@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "owner": "heygen-com",
+  "name": "hyperframes",
+  "full_name": "heygen-com/hyperframes",
+  "url": "https://github.com/heygen-com/hyperframes",
+  "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+  "language": "TypeScript",
+  "stars_total": 107802,
+  "stars_today": 2126,
+  "one_liner": "Describe the video you want, or hand it your footage, and this AI tool builds a real editable video project -- then if you ask for 'a bigger title' it changes just that, instead of you redoing the whole edit.",
+  "buyer": "A social media manager or small marketing agency producing many short video ads every week who can't afford a full-time editor for every tweak.",
+  "business_use_cases": [
+    "An agency mass-produces personalized video ads for dozens of local business clients by scripting the differences (city name, offer, logo) and letting the tool render each variant.",
+    "A course creator turns written lesson scripts into narrated, captioned explainer videos automatically, instead of hiring a video editor per lesson.",
+    "A freelance video editor offers same-day 'one-line-note' revisions to clients because changing one caption no longer means re-exporting the whole video."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Subscription SaaS that wraps the open-source renderer with templates and a simple dashboard for marketing teams",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Usage-based API that charges per rendered video for other apps that need programmatic video generation",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Build a simple web form where a user pastes a script and brand colors and gets back a rendered ad video using the CLI -- charge $5-20 per render.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

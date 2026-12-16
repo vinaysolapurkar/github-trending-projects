@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "owner": "aquasecurity",
+  "name": "trivy",
+  "full_name": "aquasecurity/trivy",
+  "url": "https://github.com/aquasecurity/trivy",
+  "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+  "language": "Go",
+  "stars_total": 40303,
+  "stars_today": 48,
+  "one_liner": "A scanner that checks your containers, cloud configs, and code for security vulnerabilities, leaked passwords, and compliance problems -- the plumbing most companies' security checks already run on without knowing it.",
+  "buyer": "A DevSecOps or platform engineer at a mid-size SaaS company who needs to pass a compliance audit (SOC2, PCI) and is drowning in an unranked list of vulnerabilities.",
+  "business_use_cases": [
+    "A platform team wires it into CI/CD so every deploy is auto-scanned, then produces internal 'compliance evidence' reports for their own security and audit team.",
+    "A security consultancy runs it across a client's entire container fleet as the first deliverable in a paid security audit engagement.",
+    "A compliance-as-a-service startup builds a dashboard on top of its scan output that auto-generates the evidence auditors ask for, instead of security engineers compiling it by hand."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Subscription SaaS dashboard that turns raw scan output into prioritized, audit-ready reports",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "One-off paid security audit engagements for companies who need a compliance deadline met fast",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build a thin dashboard that runs it nightly against a client's Docker images and emails a plain-English weekly risk summary -- sell it as a $200/month add-on to small SaaS teams with no security hire.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

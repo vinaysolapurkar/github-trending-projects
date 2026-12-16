@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "owner": "danieldaeschle",
+  "name": "rusty-teams",
+  "full_name": "danieldaeschle/rusty-teams",
+  "url": "https://github.com/danieldaeschle/rusty-teams",
+  "description": "A fast, native Microsoft Teams chat client.",
+  "language": "Rust",
+  "stars_total": 2234,
+  "stars_today": 830,
+  "one_liner": "A lightweight, fast replacement for the official Microsoft Teams app that uses way less memory and starts up instantly, while still working with your normal work account.",
+  "buyer": "An IT administrator at a mid-size company with hundreds of laptops who's tired of complaints about Teams eating RAM and battery, especially on older machines.",
+  "business_use_cases": [
+    "An IT department rolls it out fleet-wide on aging laptops to cut support tickets about slow machines caused by Teams' heavy Electron app.",
+    "A call center or branch-office operator standardizes on it for lower-spec kiosk PCs where every GB of RAM matters.",
+    "A managed-IT consultancy offers a 'Teams performance audit and rollout' service to SMB clients stuck on sluggish machines."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid enterprise support/SLA contract for companies who want a vetted deployment and are nervous about running an unofficial client",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "One-off paid fleet rollout and configuration service for IT departments",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Package it with a silent installer and group-policy config, then sell it as a 'Teams speed-up' rollout to one local company with old hardware this month.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

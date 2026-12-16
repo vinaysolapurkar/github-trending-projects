@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "owner": "BitterSecurity",
+  "name": "Decepticon",
+  "full_name": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "language": "Python",
+  "stars_total": 17174,
+  "stars_today": 2615,
+  "one_liner": "An AI agent that runs real hacking tools -- scanning, exploiting, reporting -- against systems you're authorized to test, like a tireless junior penetration tester.",
+  "buyer": "An independent penetration tester or small security consultancy that bills per engagement and wants to run more authorized assessments per month without hiring more testers.",
+  "business_use_cases": [
+    "A boutique pentest shop runs it overnight against a client's staging environment to produce a first-draft findings report before a human tester reviews it in the morning.",
+    "An in-house security team runs it against their own pre-release staging environment before every deploy, catching regressions a manual review would miss.",
+    "A cybersecurity bootcamp licenses the self-hosted workspace so students practice real red-team workflows against intentionally vulnerable lab targets."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Managed 'continuous authorized pentest' subscription combining the agent with human review",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "One-off paid report packages for small businesses that can't afford a traditional pentest firm's day rate",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Wrap the Docker image in a scheduler and a simple PDF report generator, then sell monthly 'is my website hackable' scans to small businesses, with signed authorization from each client before every scan.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

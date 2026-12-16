@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-16",
+  "owner": "Zaneris",
+  "name": "passenger",
+  "full_name": "Zaneris/passenger",
+  "url": "https://github.com/Zaneris/passenger",
+  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+  "language": "C#",
+  "stars_total": 1665,
+  "stars_today": 521,
+  "one_liner": "A free, full-featured alternative to expensive paid IDEs for C# and .NET -- with a built-in debugger that can rewind time, live profiling, and a way for AI coding agents to drive the whole thing themselves.",
+  "buyer": "A small or mid-size .NET development shop paying per-seat licensing for Visual Studio Enterprise or Rider who wants to cut tooling costs without losing capability.",
+  "business_use_cases": [
+    "A dev shop switches its whole team off paid IDE licenses, redirecting that budget elsewhere, since this IDE covers debugging, profiling and database tooling for free.",
+    "A consultancy sells a 'cut your dev tooling spend' audit to mid-size .NET shops, with migration to this IDE as the deliverable.",
+    "An AI-agent tooling vendor integrates with its MCP server so their coding agent can build, test, and debug .NET apps end-to-end without a human driving the IDE."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid enterprise support contract for companies that want guaranteed response times on an open-source tool they now depend on",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "One-off migration/consulting service moving a team off paid IDE licenses onto this",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Offer a free 'license audit' to a local .NET shop showing how much they'd save switching, then charge a flat migration fee.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

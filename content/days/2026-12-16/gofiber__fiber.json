@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-16",
+  "owner": "gofiber",
+  "name": "fiber",
+  "full_name": "gofiber/fiber",
+  "url": "https://github.com/gofiber/fiber",
+  "description": "\u26a1\ufe0f Express inspired web framework written in Go",
+  "language": "Go",
+  "stars_total": 40467,
+  "stars_today": 27,
+  "one_liner": "A toolkit for programmers to build fast web servers and APIs in the Go programming language, modeled after the popular Express.js style that many developers already know.",
+  "buyer": "A software development agency that builds backend APIs for clients and wants to deliver them faster without a direct dollar cost, since the framework itself is free.",
+  "business_use_cases": [
+    "An agency standardizes its Go backend work on it to ship client APIs faster, passing the speed on as a competitive pricing edge, not a product sold on its own.",
+    "A freelance backend developer offers 'fast, lightweight API' builds as a selling point against bulkier frameworks."
+  ],
+  "money_ideas": [
+    {
+      "idea": "No direct monetization of the framework itself -- the money is in billing faster project delivery to clients",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "There isn't really a weekend product to steal here -- it's a building block, not a business. The honest move is using it to deliver a client project faster, not selling it.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-16T12:10:00.000Z"
+}

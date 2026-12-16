@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-16",
+  "matches": [
+    { "problem_id": "p001", "repo": "heygen-com/hyperframes", "why": "An AI video editor that renders a real, editable video project from a script or footage and lets you change one caption without redoing the whole edit -- exactly the fast social-video workflow this creator needs.", "confidence": "high" },
+    { "problem_id": "p002", "repo": null, "why": "Nothing in today's or recent scrapes does AI product photography or staging; we'll flag it when something trends." },
+    { "problem_id": "p003", "repo": "hindsightai/hindsight", "why": "A memory system that lets an AI agent actually learn and retain judgment across sessions instead of starting fresh each time, though it's a general agent-memory tool, not coding-specific.", "confidence": "medium" },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "Built explicitly to stop AI coding agents from writing bloated, over-engineered code by giving them a shared, concise engineering language before they start.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No PDF/research-organization tool has trended recently; we'll flag it when something fits." },
+    { "problem_id": "p006", "repo": "heygen-com/hyperframes", "why": "Can render an AI-generated explainer video from a written script even with zero real footage, though it's a general video editor, not a news-specific research tool.", "confidence": "medium" },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics or lab-automation tool has trended recently; we'll flag it when something fits." },
+    { "problem_id": "p008", "repo": "PurpleDoubleD/locally-uncensored", "why": "An all-in-one local AI studio (chat, image, video, coding agent) that runs entirely on-device with no cloud, which satisfies the 'nothing leaves the building' requirement, though it's a consumer app, not an enterprise compliance product.", "confidence": "medium" },
+    { "problem_id": "p009", "repo": "debpalash/VoiceStudio", "why": "A fully-local, free tool built specifically for turning written text into narrated audio and video, with voice cloning and dubbing built in.", "confidence": "high" },
+    { "problem_id": "p010", "repo": "toeverything/AFFiNE", "why": "A self-hosted, privacy-first all-in-one workspace built as an explicit alternative to cloud note and planning apps like Notion.", "confidence": "high" },
+    { "problem_id": "p011", "repo": "cathrynlavery/diagram-design", "why": "Generates clean architecture and flow diagrams from a codebase, which helps a new hire see how the pieces fit together, though it's a diagramming skill rather than a full code-comprehension tool.", "confidence": "medium" },
+    { "problem_id": "p012", "repo": "XiaomingX/ai-money-maker-handbook", "why": "A crowd-sourced list of AI side-hustle ideas -- it's inspiration for what to build, not technical guidance on how to actually build an AI product.", "confidence": "low" },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant or small-business inventory tool has trended recently; we'll flag it when something fits." }
+  ]
+}
