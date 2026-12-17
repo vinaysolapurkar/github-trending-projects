@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "aquasecurity",
+  "name": "trivy",
+  "full_name": "aquasecurity/trivy",
+  "url": "https://github.com/aquasecurity/trivy",
+  "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+  "language": "Go",
+  "stars_total": 40669,
+  "stars_today": 366,
+  "one_liner": "A free scanner that checks your software, containers, and cloud setup for security holes, misconfigurations, and leaked passwords before hackers or auditors find them.",
+  "buyer": "A compliance or security lead at a mid-size company that needs to pass a SOC 2 or ISO 27001 audit but has no dedicated security engineering team.",
+  "business_use_cases": [
+    "A DevSecOps consultancy wraps Trivy in a managed service: continuous scanning, a readable dashboard, and a monthly report a non-technical exec can hand to an auditor.",
+    "A compliance-as-a-service startup bundles Trivy's scan output into automated SOC 2 evidence collection, cutting audit prep time for small SaaS companies.",
+    "An MSP offers 'security scan + fix' retainers for small businesses, using Trivy to find issues and billing hours to remediate them."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a managed Trivy-scanning-plus-reporting subscription aimed at SOC 2 audit prep for small SaaS teams", "revenue_model": "subscription" },
+    { "idea": "Offer one-off security scan and remediation engagements for companies with no in-house security staff", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Trivy itself is free and already widely adopted in CI pipelines, so the money isn't in the scanner -- it's in turning its raw output into a plain-English report. Build a small script this weekend that runs Trivy and emails a non-technical summary to a small business owner.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

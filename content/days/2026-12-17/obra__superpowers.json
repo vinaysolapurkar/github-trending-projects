@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "obra",
+  "name": "superpowers",
+  "full_name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars_total": 339454,
+  "stars_today": 576,
+  "one_liner": "A free set of habits you install into an AI coding assistant so it stops and asks what you actually want before writing code, and follows a disciplined process across many different AI coding tools.",
+  "buyer": "An engineering lead running a team that's adopted AI coding assistants across several different tools (Claude Code, Cursor, Codex, etc.) and wants one consistent process instead of each developer winging it differently.",
+  "business_use_cases": [
+    "A dev agency adopts it as a house-wide methodology so every client project, regardless of which AI tool a developer prefers, follows the same spec-first discipline.",
+    "A consultancy sells a 'standardize your team's AI coding workflow' engagement, using this framework as the baseline to customize.",
+    "A content creator builds a paid community/course around the framework's 'commercial services' angle mentioned in its own README, teaching teams to extend it."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a paid workshop or retainer helping engineering teams adopt and customize the methodology", "revenue_model": "one-off" },
+    { "idea": "Run a paid community or course for teams that want ongoing help extending the skill set as their stack changes", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Pick the single skill most teams struggle with (turning a vague request into a real spec) and ship it as a standalone, easy-to-install mini-package this weekend to get people trying your version of the idea.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

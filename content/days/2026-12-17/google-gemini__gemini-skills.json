@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "google-gemini",
+  "name": "gemini-skills",
+  "full_name": "google-gemini/gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "description": "Skills for the Gemini API, SDK and model/agent interactions",
+  "language": "Python",
+  "stars_total": 5639,
+  "stars_today": 242,
+  "one_liner": "A free, official cheat-sheet that teaches an AI coding assistant the current, correct way to use Google's Gemini API, so it stops writing outdated or wrong code against it.",
+  "buyer": "An engineering lead at a company building a product on top of the Gemini API who is tired of their AI assistant hallucinating deprecated SDK calls.",
+  "business_use_cases": [
+    "A dev agency specializing in Gemini integrations uses this as its internal standard so every client project gets correct, up-to-date API code on the first try.",
+    "A course creator builds a paid 'build an app with Gemini' bootcamp that bundles this skill with hands-on projects.",
+    "A consultancy offers paid audits of existing Gemini integrations, using this repo as the checklist for what 'correct' looks like."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid integration audits for companies already using the Gemini API, flagging outdated patterns", "revenue_model": "one-off" },
+    { "idea": "Bundle this skill with a paid 'Gemini app in a weekend' cohort-based course", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package this skill plus a minimal starter app into a one-click template repo and sell setup help to indie developers who want a working Gemini integration without reading the docs.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

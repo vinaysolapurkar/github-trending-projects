@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "BitterSecurity",
+  "name": "Decepticon",
+  "full_name": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "language": "Python",
+  "stars_total": 18583,
+  "stars_today": 1432,
+  "one_liner": "An AI agent that automatically probes a computer system for security weaknesses the way a human penetration tester would, meant for authorized security testing of systems you own or are contracted to test.",
+  "buyer": "A boutique penetration-testing or red-team firm that wants to let its limited pool of human testers cover far more client engagements per month.",
+  "business_use_cases": [
+    "A pentest firm uses it for the automated first pass of an authorized engagement, then has human testers verify and deepen only the findings worth their time.",
+    "An internal AppSec team runs it continuously against its own staging environment as an authorized, always-on red-team check before each release.",
+    "A bug bounty researcher uses it to triage in-scope authorized targets faster, focusing manual effort on the leads it flags as promising."
+  ],
+  "money_ideas": [
+    { "idea": "Offer an 'AI-assisted penetration test' service tier that's faster and cheaper than a fully manual engagement", "revenue_model": "one-off" },
+    { "idea": "Sell a continuous authorized red-teaming subscription for companies that want ongoing coverage between formal audits", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Point it only at your own authorized lab environment this weekend and build a clean, client-ready report template around its output -- that packaging, not the tool itself, is what a pentest firm would actually pay for.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

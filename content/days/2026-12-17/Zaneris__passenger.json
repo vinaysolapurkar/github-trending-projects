@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "Zaneris",
+  "name": "passenger",
+  "full_name": "Zaneris/passenger",
+  "url": "https://github.com/Zaneris/passenger",
+  "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+  "language": "C#",
+  "stars_total": 2043,
+  "stars_today": 388,
+  "one_liner": "A free alternative to Visual Studio for writing, debugging, and speed-tuning C# programs, that also lets an AI coding assistant drive its debugger directly.",
+  "buyer": "A small .NET shop or indie game studio that can't justify Visual Studio Enterprise or JetBrains Rider licenses for every developer but still wants real debugging and profiling tools.",
+  "business_use_cases": [
+    "A small .NET consultancy standardizes on it to cut per-seat IDE licensing costs across a growing team.",
+    "An AI-agent tooling company builds on its MCP server so coding agents can set breakpoints and inspect live state themselves while fixing bugs in .NET codebases.",
+    "A training company sells a '.NET debugging deep dive' course using its free, open debugger instead of a paid IDE, lowering the barrier for students."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a paid support and onboarding package for teams migrating off Visual Studio Enterprise licenses", "revenue_model": "subscription" },
+    { "idea": "Build and sell a packaged 'AI agent debugs your .NET app' workflow on top of its MCP server", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Wire its MCP server into a coding agent this weekend and demo 'describe the bug, watch the agent set breakpoints and find it itself' as a short video -- a compelling pitch to .NET teams evaluating AI-assisted debugging.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

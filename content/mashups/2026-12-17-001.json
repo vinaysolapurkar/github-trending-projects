@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-17-001",
+  "date": "2026-12-17",
+  "repo_a": "Zaneris/passenger",
+  "repo_b": "BitterSecurity/Decepticon",
+  "title": "Exploit-to-Patch Pipeline",
+  "pitch": "Decepticon's autonomous red-team agent is good at finding that a .NET service is exploitable, but today a human still has to manually dig through the codebase to find the exact line responsible. Wire its findings into Passenger's MCP server so a coding agent can drive Passenger's real debugger against the vulnerable service, reproduce the exploit live, step back through the call stack, and point at the precise line and a suggested fix. The result is a single authorized-testing pipeline that goes from 'this service has a hole' to 'here is the line, here is the patch' without a human touching a debugger in between. Sell this as a workflow package to internal AppSec teams at .NET shops who already run authorized continuous red-teaming but are stuck losing hours in the hand-off between 'found it' and 'fixed it.'",
+  "why_now": "Autonomous red-team agents like Decepticon are now good enough to be run safely against authorized internal environments, and Passenger is one of the first .NET IDEs to expose its debugger over MCP specifically so coding agents can drive it -- the missing piece connecting 'found a vulnerability' to 'understood and fixed it' just became buildable this week."
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "gofiber",
+  "name": "fiber",
+  "full_name": "gofiber/fiber",
+  "url": "https://github.com/gofiber/fiber",
+  "description": "\u26a1\ufe0f Express inspired web framework written in Go",
+  "language": "Go",
+  "stars_total": 40841,
+  "stars_today": 388,
+  "one_liner": "A free toolkit that software developers use to build fast websites and APIs in the Go programming language -- think of it as the Go version of the popular Express.js toolkit.",
+  "buyer": "A backend engineering team migrating a slow, high-traffic service from another language to Go, who wants a framework that feels familiar and gets them productive fast.",
+  "business_use_cases": [
+    "A dev agency specializing in high-performance backend rewrites standardizes on Fiber to pitch 'same features, lower server bill' migrations to clients on expensive infrastructure.",
+    "A hosting or PaaS company offers a one-click 'deploy your Fiber app' template to attract Go developers to its platform.",
+    "A training company sells a cohort-based 'Go backend in 4 weeks' course built entirely around Fiber for developers coming from Node.js."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid migration consulting for companies moving a Node/Express service to Fiber for performance and cost savings", "revenue_model": "one-off" },
+    { "idea": "Sell a cohort-based course teaching Node.js developers to build production APIs in Go with Fiber", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is mature, widely-used infrastructure, not a new opportunity -- the honest weekend project is a short 'migrate your first Express route to Fiber' tutorial to build an audience among Node developers curious about Go.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

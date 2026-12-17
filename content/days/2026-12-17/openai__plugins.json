@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "openai",
+  "name": "plugins",
+  "full_name": "openai/plugins",
+  "url": "https://github.com/openai/plugins",
+  "description": "OpenAI Plugins",
+  "language": "JavaScript",
+  "stars_total": 10711,
+  "stars_today": 1238,
+  "one_liner": "A free, ready-made set of 'plugins' that teach OpenAI's Codex coding assistant how to do specific jobs -- deploy a website, edit a Figma file, write to Notion -- so the assistant doesn't bumble through it from scratch.",
+  "buyer": "A SaaS or dev-platform company (hosting, payments, design tools) that wants its product to show up natively inside Codex so developers reach for it by default instead of a competitor's API.",
+  "business_use_cases": [
+    "A hosting platform ships an official Codex plugin so any developer can say 'deploy this' and it just works, turning the agent itself into a free sales channel.",
+    "A boutique dev-tools agency builds and maintains custom Codex plugins for mid-size SaaS companies who want 'AI-agent ready' status but lack in-house time to build one.",
+    "A platform bundles a curated, pre-tested plugin pack (deploy, database, payments, CMS) as a paid 'AI-agent onboarding kit' for teams standardizing on Codex."
+  ],
+  "money_ideas": [
+    { "idea": "Charge SaaS vendors a flat fee to design, build, and ship their official Codex plugin", "revenue_model": "one-off" },
+    { "idea": "Run a plugin-maintenance subscription that keeps a vendor's plugin working as Codex's plugin spec changes", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Pick one popular SaaS tool that has no Codex plugin yet, clone this repo's structure to build one this weekend, and pitch it to that company as a done-for-you integration.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

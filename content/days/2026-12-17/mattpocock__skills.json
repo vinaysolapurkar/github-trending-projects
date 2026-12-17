@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 350271,
+  "stars_today": 1341,
+  "one_liner": "A free set of 'work habits' you load into your AI coding assistant so it follows real engineering discipline instead of just vibe-coding its way to something that barely works.",
+  "buyer": "An engineering lead or CTO at a startup who has seen their AI-assisted codebase turn into unmaintainable spaghetti and wants a cheap, immediate fix.",
+  "business_use_cases": [
+    "A dev-tools consultancy offers a half-day workshop installing and customizing these skills across a client's engineering team, billed as 'AI code quality onboarding.'",
+    "An agency building client software standardizes every project on this skill set so junior engineers using AI assistants still ship production-grade code.",
+    "A YouTube/newsletter creator builds a paid companion course teaching engineers how to write and extend their own skills on top of this free base."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a paid newsletter/course that goes deeper than the free repo on writing custom engineering skills", "revenue_model": "subscription" },
+    { "idea": "Offer paid 1:1 or team onboarding sessions to install and tune the skills for a specific codebase", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Take the three or four skills most relevant to your own stack, strip them down, and publish a 'starter pack' tailored to one popular framework (e.g. Next.js) to build an audience this weekend.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

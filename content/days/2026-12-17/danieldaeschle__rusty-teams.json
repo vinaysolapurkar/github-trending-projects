@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "danieldaeschle",
+  "name": "rusty-teams",
+  "full_name": "danieldaeschle/rusty-teams",
+  "url": "https://github.com/danieldaeschle/rusty-teams",
+  "description": "A fast, native Microsoft Teams chat client.",
+  "language": "Rust",
+  "stars_total": 2886,
+  "stars_today": 669,
+  "one_liner": "A lightweight, fast desktop app that lets you use Microsoft Teams chat without the slow, memory-hungry official web-based app.",
+  "buyer": "An IT manager at a company full of older or budget laptops where the official Teams app visibly slows machines down, looking for a drop-in replacement that keeps everyone productive.",
+  "business_use_cases": [
+    "A managed-IT provider deploys this to clients' fleets of older laptops as a 'speed up your Teams' service, charging for the rollout and support.",
+    "A remote-work consultancy bundles it into a 'lean home-office setup' package for budget hardware, alongside other lightweight app swaps.",
+    "A refurbished-laptop reseller pre-installs it as a selling point ('runs Teams chat smoothly') to compete with new-machine buyers."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a paid fleet-deployment and support contract for IT departments rolling this out company-wide", "revenue_model": "subscription" },
+    { "idea": "Sell a one-time 'optimize your work laptop' setup service for remote workers, with this as one of several swaps", "revenue_model": "one-off" }
+  ],
+  "steal_this": "It's unofficial and uses Teams' internal web APIs, which Microsoft can change or block at any time -- a legitimate but fragile bet. The fastest honest move is a short guide/video showing IT admins how to pilot it safely on a few machines before any wider rollout.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

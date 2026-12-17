@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "shanraisshan",
+  "name": "claude-code-best-practice",
+  "full_name": "shanraisshan/claude-code-best-practice",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+  "language": "HTML",
+  "stars_total": 71928,
+  "stars_today": 1270,
+  "one_liner": "A free, curated cheat-sheet of tips, agents, commands, and skills for getting good results out of Claude Code instead of fighting it.",
+  "buyer": "A dev team lead who just rolled out Claude Code company-wide and wants their engineers to actually use it well instead of each person reinventing the basics.",
+  "business_use_cases": [
+    "A freelance trainer packages this list into a paid half-day 'Claude Code bootcamp' for engineering teams adopting AI pair programming.",
+    "A technical blogger builds a paid 'weekly best-practice digest' newsletter that curates and explains new entries as the repo updates.",
+    "A dev-tools reseller uses the repo as a lead magnet, then upsells a paid support retainer for teams who want help implementing the orchestration workflows."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a short, polished video course walking through the repo's best practices step by step", "revenue_model": "one-off" },
+    { "idea": "Run sponsored placements for dev tools inside a curated 'best of' newsletter built on top of this list", "revenue_model": "ads" }
+  ],
+  "steal_this": "Turn the repo's best-practice list into a single polished PDF checklist with your own commentary and sell it for a few dollars to the audience already following this kind of content.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-17",
+  "owner": "commaai",
+  "name": "openpilot",
+  "full_name": "commaai/openpilot",
+  "url": "https://github.com/commaai/openpilot",
+  "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+  "language": "Python",
+  "stars_total": 64932,
+  "stars_today": 359,
+  "one_liner": "Free software that upgrades the adaptive cruise control and lane-keeping already in your car so it drives more smoothly and attentively on highways, on top of a small aftermarket device.",
+  "buyer": "A fleet or rideshare operator who wants to reduce driver fatigue and insurance claims across dozens of vehicles without buying brand-new cars with built-in advanced driver assistance.",
+  "business_use_cases": [
+    "A fleet-safety company retrofits delivery or rideshare vehicles with the comma hardware plus openpilot and sells it as a driver-fatigue-reduction and insurance-discount package.",
+    "An independent installer shop specializes in openpilot installations and tuning for supported car models in a region, charging for hardware plus setup.",
+    "A used-car dealer advertises 'openpilot-ready' compatible models as a selling point for safety-conscious buyers who can't afford a new car with built-in ADAS."
+  ],
+  "money_ideas": [
+    { "idea": "Run a local installation and tuning service for the comma hardware plus openpilot on supported vehicles", "revenue_model": "one-off" },
+    { "idea": "Offer a fleet subscription that monitors and maintains openpilot installs across a company's vehicles", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is already a real, commercialized hardware business (comma.ai sells the device directly) -- the honest weekend move is a local installer side-hustle for one popular supported car model in your area, not a software product.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-17T12:10:00.000Z"
+}
