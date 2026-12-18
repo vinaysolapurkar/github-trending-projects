@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "obra",
+  "name": "superpowers",
+  "full_name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars_total": 340127,
+  "stars_today": 715,
+  "one_liner": "A complete 'how to work with an AI coding agent properly' methodology that makes the AI slow down, ask what you actually want, and follow a disciplined plan instead of just writing code fast and sloppy.",
+  "buyer": "An engineering manager at a startup frustrated that their team's AI-assisted code is fast to write but expensive to maintain, who wants a standard process enforced automatically.",
+  "business_use_cases": [
+    "An engineering-process consultancy installs Superpowers as the default methodology when onboarding a client team onto AI coding agents, billing for the setup and training.",
+    "A dev-tools vendor offers paid enterprise support and managed spending for teams building on Superpowers (the project already advertises commercial services).",
+    "A platform engineering team standardizes Superpowers across all internal repos to keep AI-generated code consistent across many teams."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid enterprise support, customization, and spend-management for teams adopting the Superpowers methodology at scale", "revenue_model": "subscription" },
+    { "idea": "Sell one-off 'AI engineering process' setup and training engagements for teams new to disciplined AI-assisted development", "revenue_model": "one-off" }
+  ],
+  "steal_this": "The framework is free, but there's already a real commercial model for it (the project itself sells enterprise support) -- the accessible weekend version is a fixed-price 'install Superpowers on your repo plus train your team for a day' package.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}

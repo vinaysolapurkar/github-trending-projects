@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "google-gemini",
+  "name": "gemini-skills",
+  "full_name": "google-gemini/gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "description": "Skills for the Gemini API, SDK and model/agent interactions",
+  "language": "Python",
+  "stars_total": 6332,
+  "stars_today": 711,
+  "one_liner": "A set of cheat-sheets that teach AI coding assistants how to correctly use Google's Gemini AI tools, so the AI stops generating outdated or wrong API calls.",
+  "buyer": "A startup CTO building a Gemini-powered feature who wants their AI coding assistant to generate correct, up-to-date Gemini API code on the first try.",
+  "business_use_cases": [
+    "An AI consultancy installs these skills as a standard part of every Gemini-integration project it delivers, cutting debugging time for clients.",
+    "A SaaS company building in-house AI features uses the skills to speed up its own engineers' Gemini integration work.",
+    "A coding-agent platform bundles these skills as a 'Gemini mode' add-on to attract developers building on Google's AI stack."
+  ],
+  "money_ideas": [
+    { "idea": "Offer fixed-price 'Gemini feature integration' sprints for startups, using these skills to ship faster and more reliably", "revenue_model": "one-off" },
+    { "idea": "Sell an ongoing subscription that tracks and installs the latest official skill updates for client teams", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Not a standalone product -- it's a free accelerant for Gemini integration work. The weekend project is a short paid 'Gemini integration audit': review a client's AI feature code, install these skills, and fix the stale API calls.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}

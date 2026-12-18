@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "php",
+  "name": "php-src",
+  "full_name": "php/php-src",
+  "url": "https://github.com/php/php-src",
+  "description": "The PHP Interpreter",
+  "language": "C",
+  "stars_total": 41934,
+  "stars_today": 17,
+  "one_liner": "The actual engine that runs PHP, the programming language powering a huge share of the world's websites, including WordPress.",
+  "buyer": "There isn't a real direct buyer here -- PHP itself is free core infrastructure; the money is made downstream by hosting companies and WordPress agencies building on top of it, not by this repo itself.",
+  "business_use_cases": [
+    "A managed WordPress or PHP hosting company's entire business depends on keeping up with new php-src releases and performance improvements.",
+    "A legacy-code modernization consultancy tracks php-src changes so it can safely upgrade old client codebases to the latest PHP version.",
+    "A security firm monitors php-src commits and CVEs to offer 'PHP vulnerability patching' retainers to agencies running older sites."
+  ],
+  "money_ideas": [
+    { "idea": "Offer PHP version-upgrade and compatibility-audit services for agencies stuck on old PHP versions", "revenue_model": "one-off" },
+    { "idea": "Run a paid PHP performance-tuning retainer for hosting companies and agencies", "revenue_model": "subscription" }
+  ],
+  "steal_this": "There's nothing to build directly from the interpreter itself this weekend -- it's core infrastructure, not a product. Honestly, skip this one unless you're already in the PHP hosting or consulting business.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}

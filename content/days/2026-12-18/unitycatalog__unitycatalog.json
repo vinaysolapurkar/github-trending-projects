@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "unitycatalog",
+  "name": "unitycatalog",
+  "full_name": "unitycatalog/unitycatalog",
+  "url": "https://github.com/unitycatalog/unitycatalog",
+  "description": "Open, Multi-modal Catalog for Data & AI",
+  "language": "Java",
+  "stars_total": 3795,
+  "stars_today": 137,
+  "one_liner": "An open-source control panel that lets a company track, secure, and govern all its data tables, files, and AI models in one place, so different teams and AI tools don't step on each other or leak sensitive data.",
+  "buyer": "A data platform lead at a mid-size company running multiple AI and data tools (Spark, dbt, LangChain, etc.) who needs one governance layer instead of five incompatible ones.",
+  "business_use_cases": [
+    "A data consultancy offers Unity Catalog implementation projects for companies that need unified governance across their data lake and growing AI/agent stack.",
+    "A managed-service provider runs hosted, supported Unity Catalog instances for companies that want the governance benefits without operating the infrastructure themselves.",
+    "A compliance-focused data company builds audit and access-control reporting on top of Unity Catalog's permission model to sell to regulated industries like finance and healthcare."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a managed, hosted Unity Catalog service with support, backups, and onboarding for companies that don't want to self-operate it", "revenue_model": "subscription" },
+    { "idea": "Run fixed-price data-governance implementation projects for companies adopting it for the first time", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is genuinely enterprise-shaped software. The buildable weekend piece isn't the catalog itself (too big) -- it's a slide deck and a 1-hour 'governance audit' you sell to a mid-size company's data team, using Unity Catalog as the recommended fix.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}

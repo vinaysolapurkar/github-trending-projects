@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 351455,
+  "stars_today": 1242,
+  "one_liner": "A free pack of ready-made 'playbooks' that teaches AI coding assistants to build software the way an experienced engineer would, instead of guessing.",
+  "buyer": "A solo SaaS founder or small dev-team lead who already pays for Claude Code or Codex and is tired of fixing buggy, over-engineered AI-generated pull requests.",
+  "business_use_cases": [
+    "A coding bootcamp or cohort course bundles these skills into its curriculum so students' AI-assisted projects follow real engineering discipline from day one.",
+    "A fractional CTO installs the skill pack on every client repo as part of an 'AI-ready codebase' onboarding service.",
+    "An agency that ships client MVPs with AI coding tools uses the skills to cut the rework hours spent fixing over-engineered AI output."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid 'AI engineering setup' consulting that installs and customizes this skill pack for a client's specific stack and conventions", "revenue_model": "one-off" },
+    { "idea": "Run a premium newsletter or course teaching teams how to extend these skills for their own codebase", "revenue_model": "subscription" }
+  ],
+  "steal_this": "The skills themselves are free and already built -- the paid version is a 20-minute 'AI coding agent audit' you sell to a small dev shop: install this pack, show them the before/after diff on a real ticket, and charge for the setup.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}

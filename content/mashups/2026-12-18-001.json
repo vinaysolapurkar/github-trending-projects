@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-18-001",
+  "date": "2026-12-18",
+  "repo_a": "fastrepl/anarlog",
+  "repo_b": "aquasecurity/trivy",
+  "title": "The Confidential Practice Stack",
+  "pitch": "Anarlog solves the client-confidentiality half of a small professional-services firm's problem: meeting notes and transcripts that never leave the device. Trivy solves the other half: finding leaked secrets, open misconfigurations, and vulnerable dependencies across the firm's laptops and internal tools before a breach or an audit finds them first. Bundle the two into a single quarterly 'Confidentiality Audit + Private Notes Setup' retainer sold to law firms, therapy practices, and boutique consultancies: install and configure anarlog as the default meeting-notes tool with local transcription, then run a Trivy sweep across the firm's repos, servers, and employee machines, and hand over a plain-English report plus a signed attestation the firm can show clients or regulators. It's a sellable, recurring service built entirely from two free tools glued together with a checklist and a report template.",
+  "why_now": "Both repos are trending today for the same underlying reason: professionals handling sensitive client conversations are newly anxious about AI tools leaking data to the cloud, and both anarlog's local-first notes and Trivy's secret/misconfiguration scanning are mature enough right now to package into a single 'prove your confidentiality' offer that a small firm can actually buy without hiring security staff."
+}

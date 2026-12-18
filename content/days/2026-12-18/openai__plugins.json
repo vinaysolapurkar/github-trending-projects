@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "openai",
+  "name": "plugins",
+  "full_name": "openai/plugins",
+  "url": "https://github.com/openai/plugins",
+  "description": "OpenAI Plugins",
+  "language": "JavaScript",
+  "stars_total": 11789,
+  "stars_today": 1117,
+  "one_liner": "A library of ready-made add-ons that teach AI coding assistants how to build iOS apps, Figma designs, Notion docs and more -- mostly sample code for developers to copy, not a product for end users.",
+  "buyer": "An internal platform engineer at a company rolling out Codex or similar AI coding agents who needs working examples to build custom plugins from.",
+  "business_use_cases": [
+    "An AI-tooling consultancy uses these examples as a starting template when building a custom Codex plugin for a client's internal workflow.",
+    "A platform team at a mid-size company forks the Notion or Figma plugin example to wire their own design or docs system into their coding agents.",
+    "A dev-tools educator builds a paid course or workshop teaching engineers how to author Codex plugins, using this repo as the reference material."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid custom-plugin-development services for companies wanting a bespoke Codex integration, using these examples as scaffolding", "revenue_model": "one-off" },
+    { "idea": "Run a premium plugin-marketplace curation and support subscription for teams standardizing on Codex", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is reference code, not a product. The realistic weekend project is a short paid workshop -- '3 hours, ship your first Codex plugin' -- using this repo as the lesson material.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}

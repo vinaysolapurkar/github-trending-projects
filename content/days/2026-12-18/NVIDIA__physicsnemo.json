@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "NVIDIA",
+  "name": "physicsnemo",
+  "full_name": "NVIDIA/physicsnemo",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "language": "Python",
+  "stars_total": 3650,
+  "stars_today": 37,
+  "one_liner": "A toolkit for building AI models that predict physical phenomena -- like airflow over a car or regional weather -- much faster than traditional physics simulations.",
+  "buyer": "An engineering firm or product company in automotive, aerospace, or industrial design that currently pays for slow, expensive traditional CFD or simulation software and wants faster AI-based alternatives for early-stage design iteration.",
+  "business_use_cases": [
+    "An engineering simulation consultancy offers 'AI-accelerated aerodynamics' services to automotive or drone companies, using PhysicsNeMo models trained on the client's existing simulation data.",
+    "A boutique CFD software vendor builds a faster, AI-powered add-on on top of PhysicsNeMo and sells it as a plugin to engineering teams using traditional tools.",
+    "A weather-data company trains PhysicsNeMo-based regional forecasting models and sells more accurate, faster local forecasts to agriculture or energy clients."
+  ],
+  "money_ideas": [
+    { "idea": "Offer contract engineering services that train and deploy custom physics-AI surrogate models for a client's specific design problem", "revenue_model": "one-off" },
+    { "idea": "Build a hosted 'fast simulation' API on top of PhysicsNeMo and charge per simulation run", "revenue_model": "usage" }
+  ],
+  "steal_this": "This needs real domain expertise and data to monetize directly -- it's not a weekend product on its own. The realistic move is pitching an existing engineering or CFD-heavy client on a short paid pilot: train a PhysicsNeMo surrogate on their simulation data and show them a 10x speedup.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}

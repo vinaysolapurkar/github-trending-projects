@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "shanraisshan",
+  "name": "claude-code-best-practice",
+  "full_name": "shanraisshan/claude-code-best-practice",
+  "url": "https://github.com/shanraisshan/claude-code-best-practice",
+  "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+  "language": "HTML",
+  "stars_total": 73072,
+  "stars_today": 1179,
+  "one_liner": "A big reference guide and example collection for getting the most out of Claude Code -- agents, commands, skills, hooks -- aimed squarely at developers, not businesses.",
+  "buyer": "There isn't a real external buyer for the repo itself -- it's a free knowledge base for developers already using Claude Code, with no one outside that niche likely to pay for it as-is.",
+  "business_use_cases": [
+    "A Claude Code power-user turns the curated best-practices into a paid cohort course teaching teams how to set up subagents, hooks, and skills properly.",
+    "A dev-tools newsletter writer uses the repo as source material for paid 'AI coding agent setup' content aimed at engineering teams adopting Claude Code.",
+    "An AI-adoption consultancy references it when auditing a client's Claude Code setup and recommending structural fixes."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a short paid course or workshop on professional Claude Code setup built from this repo's best practices", "revenue_model": "one-off" },
+    { "idea": "Offer ongoing paid community support for teams implementing these patterns", "revenue_model": "subscription" }
+  ],
+  "steal_this": "It's a free reference doc, not a product. Be honest: the only real money here is teaching it -- record a 30-minute paid walkthrough of the three best patterns in this repo and sell it to teams onboarding Claude Code.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-18",
+  "owner": "fastrepl",
+  "name": "anarlog",
+  "full_name": "fastrepl/anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "language": "Rust",
+  "stars_total": 10242,
+  "stars_today": 16,
+  "one_liner": "A meeting-notes app that listens to your calls and writes AI summaries and transcripts, but keeps everything stored privately on your own computer instead of in the cloud, and never sends a bot into the meeting.",
+  "buyer": "A lawyer, therapist, or consultant who takes client calls and can't risk sensitive conversation data sitting on someone else's cloud server.",
+  "business_use_cases": [
+    "A law firm or therapy practice adopts it as the default meeting-notes tool for client calls specifically because it never uploads audio to a third party.",
+    "An IT consultant selling 'privacy-first office setups' to small professional-services firms bundles anarlog in as the meeting-notes component.",
+    "A freelance consultant uses it to keep thorough private notes on client calls without paying for or trusting a cloud-based competitor like Granola or Otter."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'privacy-first meeting stack' setup service for law firms, therapists, and consultants, charging for installation, training, and configuration", "revenue_model": "one-off" },
+    { "idea": "Resell and support Anarlog's existing Pro cloud-sync tier for clients who want occasional sync but with white-glove setup", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package a same-weekend 'private meeting notes for your practice' offer to local lawyers or therapists: install anarlog, set up local Whisper transcription, and hand them a one-page privacy explainer they can show clients.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-18T12:10:00.000Z"
+}
