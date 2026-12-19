@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-19-001",
+  "date": "2026-12-19",
+  "repo_a": "fastrepl/anarlog",
+  "repo_b": "immich-app/immich",
+  "title": "The De-Googled Home Office",
+  "pitch": "Bundle anarlog's local-first AI meeting notetaker with immich's self-hosted photo library into a single 'privacy-first small-office server' appliance: one box that transcribes client meetings and backs up every work photo and screenshot, with nothing ever leaving the owner's own hardware. Sell it to solo professionals and small firms (lawyers, therapists, consultants, freelance photographers) who already distrust cloud subscriptions but don't want to run two separate self-hosting projects themselves -- you handle the install, BYOK setup, and backups, and charge a flat setup fee plus an optional support retainer.",
+  "why_now": "Both projects are trending today for the same underlying reason: a wave of professionals want AI and cloud-grade convenience without sending their data to a third party, and both are mature enough (anarlog has a desktop app and BYOK, immich has 120k+ stars and real production use) to package together into one appliance rather than pitching either alone."
+}

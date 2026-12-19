@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-19",
+  "owner": "NVIDIA",
+  "name": "physicsnemo",
+  "full_name": "NVIDIA/physicsnemo",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "language": "Python",
+  "stars_total": 3949,
+  "stars_today": 305,
+  "one_liner": "A toolkit from NVIDIA for building AI models that simulate real-world physics -- like airflow or heat -- in place of slow, traditional engineering simulations.",
+  "buyer": "An engineering simulation consultancy (e.g. doing CFD work for manufacturers) that wants to offer faster, cheaper simulation turnaround to clients.",
+  "business_use_cases": [
+    "A CFD consultancy builds AI-surrogate simulation services for manufacturers -- e.g. predicting airflow over a car body -- cutting turnaround from days to minutes.",
+    "An HVAC design firm offers rapid AI-based thermal simulation reports as a premium add-on service to building engineers."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell 'AI-accelerated simulation' reports to manufacturers who currently rely on slow traditional CFD or FEA, priced per project",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a hosted API that runs PhysicsNeMo-trained surrogate models for one industry niche, billed per simulation run",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Train one narrow surrogate model -- say, drone propeller airflow -- with PhysicsNeMo and sell fast simulation-as-a-service to makers and hobbyist drone builders.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

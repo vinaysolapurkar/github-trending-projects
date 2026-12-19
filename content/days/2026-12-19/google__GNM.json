@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "owner": "google",
+  "name": "GNM",
+  "full_name": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "language": "Python",
+  "stars_total": 2330,
+  "stars_today": 329,
+  "one_liner": "Free, open building blocks for realistic 3D human heads and faces that other software can use to animate avatars, test camera systems, or generate synthetic people.",
+  "buyer": "A game studio or ad-tech company producing synthetic 'stock photo' people who needs photorealistic 3D faces without hiring a 3D artist team or running expensive photo shoots.",
+  "business_use_cases": [
+    "A game studio uses GNM to quickly prototype varied NPC faces without a dedicated 3D character artist team.",
+    "An ad agency generates synthetic 'stock photo' people with varied expressions for mockups and A/B tests, avoiding model releases and licensing fees.",
+    "A VR/AR eyewear or makeup brand builds a virtual try-on tool using GNM heads as the base face model."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a usage-billed avatar-generation API built on GNM to game studios and VR apps",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "Offer a synthetic face dataset-as-a-service for ML teams training face-recognition or AR filter models",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Build a tiny web demo where anyone can pick age, face shape and expression sliders and download a rendered 3D head as a ready-to-use avatar; charge a one-off fee per high-resolution export.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

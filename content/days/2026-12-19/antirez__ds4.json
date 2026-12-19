@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "owner": "antirez",
+  "name": "ds4",
+  "full_name": "antirez/ds4",
+  "url": "https://github.com/antirez/ds4",
+  "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+  "language": "C",
+  "stars_total": 24755,
+  "stars_today": 75,
+  "one_liner": "Software that lets you run powerful AI chatbots directly on your own gaming PC or Mac, instead of paying a cloud AI company every month.",
+  "buyer": "A privacy-conscious small business owner -- e.g. a therapist or consultant -- who wants an AI assistant but refuses to send sensitive data to a cloud AI provider.",
+  "business_use_cases": [
+    "A local computer shop sells pre-configured 'private AI workstation' PCs with ds4 installed, targeted at privacy-conscious professionals.",
+    "An IT consultant offers a one-time setup service installing ds4 and a chosen model for small firms wanting an offline AI assistant.",
+    "A hobbyist builds and sells a simple chat UI wrapper around ds4 for people who want 'ChatGPT, but offline and free forever.'"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell pre-built 'private AI' mini-PCs with ds4 and a model pre-installed, as a one-off hardware-plus-software bundle",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a paid setup-and-support subscription for non-technical buyers running local AI on their own hardware",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Build and sell a $150 'plug-and-play private AI box' -- a mini PC pre-loaded with ds4 and a capable model -- on Etsy or Gumroad for people who want offline AI with no subscription.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

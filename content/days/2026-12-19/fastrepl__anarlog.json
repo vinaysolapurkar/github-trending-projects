@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "owner": "fastrepl",
+  "name": "anarlog",
+  "full_name": "fastrepl/anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "language": "Rust",
+  "stars_total": 10818,
+  "stars_today": 598,
+  "one_liner": "A private note-taking app for meetings that transcribes and summarizes with AI while keeping everything on your own computer, instead of sending audio to a cloud vendor.",
+  "buyer": "A law firm or healthcare practice that wants AI meeting notes but is contractually or legally barred from sending client conversations to a third-party cloud service.",
+  "business_use_cases": [
+    "A law firm deploys anarlog instead of Granola or Otter so client meeting notes never leave firm-owned devices, satisfying confidentiality obligations.",
+    "A therapist or healthcare consultant auto-summarizes sessions locally, avoiding the HIPAA exposure that comes with cloud transcription services.",
+    "An IT consultancy resells 'private AI notetaker' setup-and-support packages to regulated SMBs (law, healthcare, finance) built on anarlog."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a done-for-you deployment and support package for regulated firms (install, BYOK setup, staff training), billed per seat",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Build a managed-fleet version for firms wanting central IT control while processing stays fully local, charged per organization",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer 'private AI notetaker setup' as a $500 one-time service for small law or medical practices: install anarlog, configure BYOK, and train staff in an afternoon.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

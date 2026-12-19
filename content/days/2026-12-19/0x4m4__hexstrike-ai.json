@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "owner": "0x4m4",
+  "name": "hexstrike-ai",
+  "full_name": "0x4m4/hexstrike-ai",
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+  "language": "Python",
+  "stars_total": 15400,
+  "stars_today": 654,
+  "one_liner": "An AI assistant that lets chatbots like Claude or GPT run over 150 real security-testing tools automatically, to find vulnerabilities in systems you're authorized to test.",
+  "buyer": "A freelance bug-bounty hunter or boutique security consultancy that wants to scale up how many authorized penetration tests they can run per week.",
+  "business_use_cases": [
+    "A freelance bug-bounty hunter automates recon and vulnerability scanning across multiple authorized bounty programs, increasing weekly throughput.",
+    "A boutique security consultancy delivers faster, AI-assisted penetration-test reports to SMB clients who can't afford a big-four security audit.",
+    "A SaaS company's internal security team runs continuous automated security testing against its own staging environment before releases."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a fixed-scope automated penetration-test package to SMBs, priced per engagement, with written client authorization required",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Run a subscription 'continuous security scanning' service for small SaaS companies' own infrastructure",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Package a fixed-scope '$499 automated pentest report' for small businesses that can't afford a traditional security firm, using HexStrike as the scanning engine -- only ever against systems the client has given written authorization to test.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

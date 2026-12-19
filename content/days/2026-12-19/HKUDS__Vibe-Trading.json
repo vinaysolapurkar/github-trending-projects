@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "owner": "HKUDS",
+  "name": "Vibe-Trading",
+  "full_name": "HKUDS/Vibe-Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "language": "Python",
+  "stars_total": 40331,
+  "stars_today": 62,
+  "one_liner": "An AI agent toolkit that gives a chatbot the ability to research markets and place trades for you, like having a junior trading analyst on call.",
+  "buyer": "A retail day-trader who wants to automate research and signal generation without hiring a quant team, but should think hard before letting it touch real money.",
+  "business_use_cases": [
+    "A retail-trading educator builds a paid course and community teaching people to set up and customize Vibe-Trading agents for their own portfolios.",
+    "A fintech startup offers a hosted, managed version with a friendly dashboard for retail traders who don't want to run code themselves.",
+    "A small prop-trading shop uses it internally to prototype and backtest strategies faster before committing real capital."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a hosted SaaS wrapper with a dashboard and risk controls around Vibe-Trading for retail traders, billed monthly",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Sell a paid course on configuring and safely running personal trading agents, using this repo as the base",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Wrap it in a simple paper-trading dashboard so non-coders can try an AI trading agent risk-free, then upsell a paid 'live trading' tier once they trust it.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-19",
+  "matches": [
+    { "problem_id": "p001", "repo": "zhouxiaoka/autoclip", "why": "It automatically cuts long video into captioned short clips ready to post, which is exactly the weekly editing grind this persona describes.", "confidence": "high" },
+    { "problem_id": "p002", "repo": "Comfy-Org/ComfyUI", "why": "It generates and edits product-style images locally with AI models, replacing paid photographer or stock-photo spend for a small seller.", "confidence": "high" },
+    { "problem_id": "p003", "repo": "mksglu/context-mode", "why": "It's built specifically to stop AI coding assistants from losing project context between sessions, the exact complaint here.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "It's a library of skills explicitly aimed at 'real engineering, not vibe coding,' which is the opposite of bloated, over-engineered AI output.", "confidence": "high" },
+    { "problem_id": "p005", "repo": "VectifyAI/PageIndex", "why": "It reads long documents by structure and can point to exactly where an answer came from, which helps organize and query a pile of PDFs and articles.", "confidence": "medium" },
+    { "problem_id": "p006", "repo": "Leonxlnx/cinetic", "why": "It lets a coding agent script and render a motion-design video from a text brief, which covers visual explainers when no footage exists.", "confidence": "medium" },
+    { "problem_id": "p007", "repo": "K-Dense-AI/scientific-agent-skills", "why": "It turns a general AI assistant into a lab research assistant for standard bioinformatics-style analyses, directly matching a biotech founder without a bioinformatics team.", "confidence": "high" },
+    { "problem_id": "p008", "repo": "antirez/ds4", "why": "It runs capable AI models entirely on local hardware, so a law firm's chat data never reaches a third-party cloud service.", "confidence": "high" },
+    { "problem_id": "p009", "repo": "microsoft/VibeVoice", "why": "It reads text aloud in a natural AI voice, which is the missing piece for turning written blog posts into narrated videos.", "confidence": "high" },
+    { "problem_id": "p010", "repo": "toeverything/AFFiNE", "why": "It's a self-hosted, privacy-first notes-and-docs app built as an alternative to Notion, which is precisely a self-owned replacement for cloud note apps.", "confidence": "high" },
+    { "problem_id": "p011", "repo": "cathrynlavery/diagram-design", "why": "Generating a clean architecture diagram of an inherited codebase is a reasonable first step to understanding how it fits together, though it documents rather than explains the code itself.", "confidence": "medium" },
+    { "problem_id": "p012", "repo": "google-gemini/gemini-skills", "why": "Official, current skills for the Gemini API give a concrete, correct starting point for someone who wants to build an AI product but doesn't know where to begin.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "Nothing in today's scrape or recent days is a restaurant inventory tool; we'll notify when something like that trends." }
+  ]
+}

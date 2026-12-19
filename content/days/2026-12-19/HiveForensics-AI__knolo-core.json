@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "owner": "HiveForensics-AI",
+  "name": "knolo-core",
+  "full_name": "HiveForensics-AI/knolo-core",
+  "url": "https://github.com/HiveForensics-AI/knolo-core",
+  "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+  "language": "JavaScript",
+  "stars_total": 288,
+  "stars_today": 12,
+  "one_liner": "A way for different AI agents to package up what they've learned into a verifiable file and hand it to another agent, so the next one doesn't have to re-research from scratch.",
+  "buyer": "A compliance-heavy enterprise (finance, legal, healthcare) building multi-agent AI pipelines that needs an audit trail proving exactly what data an agent relied on for a decision.",
+  "business_use_cases": [
+    "A compliance team at a bank uses Knolo to produce auditable 'knowledge receipts' showing what sources an AI agent used before a decision was made.",
+    "An AI agency building multi-agent systems for clients uses Knolo so a research agent can hand verified knowledge to a writer agent without re-fetching sources each time."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a hosted, managed Knolo registry with verification dashboards, sold per seat to enterprise AI teams",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Build a simple dashboard that visualizes Knolo receipts for a company's internal agent pipeline and sell it as an 'AI audit trail' add-on to compliance teams.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

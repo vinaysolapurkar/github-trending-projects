@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 352571,
+  "stars_today": 1170,
+  "one_liner": "A free, battle-tested library of instructions that make AI coding assistants act like an experienced senior engineer instead of guessing at your codebase's conventions.",
+  "buyer": "There's no direct paying buyer for the repo itself -- it's a free personal collection of developer-only tooling, which keeps the business value low despite the huge star count.",
+  "business_use_cases": [
+    "A coding educator builds a paid cohort course on 'writing production-grade agent skills', using this repo's structure as the syllabus.",
+    "A dev-tools company offers a managed, curated 'skills-as-a-service' subscription that layers support and updates on top of this kind of open content."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a paid mini-course teaching teams how to write and maintain their own agent skills, modeled on this repo",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Launch a $29 'Agent Skills in a Weekend' mini-course using this repo as the syllabus and worked examples -- the content is free, the curation and teaching is what people pay for.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

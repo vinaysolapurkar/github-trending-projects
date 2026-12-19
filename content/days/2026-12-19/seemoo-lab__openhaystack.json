@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-19",
+  "owner": "seemoo-lab",
+  "name": "openhaystack",
+  "full_name": "seemoo-lab/openhaystack",
+  "url": "https://github.com/seemoo-lab/openhaystack",
+  "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+  "language": "Swift",
+  "stars_total": 14729,
+  "stars_today": 245,
+  "one_liner": "Open-source code that turns any Bluetooth chip into a free, DIY version of an Apple AirTag, letting you track your own belongings over Apple's Find My network.",
+  "buyer": "A hardware maker who wants to build and sell cheap tracking tags without paying for licensed AirTag hardware or Apple's accessory margin.",
+  "business_use_cases": [
+    "A maker builds and sells low-cost DIY 'Find My' tracking tags (keychains, bike trackers) using cheap microcontrollers instead of licensed AirTags.",
+    "A gear brand (backpacks, luggage) embeds OpenHaystack-based tracking into its products as a differentiator without Apple's MFi licensing fees.",
+    "A security researcher runs paid workshops on Bluetooth tracking risks and countermeasures, using OpenHaystack as the teaching tool."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Design and sell a cheap DIY tracker kit (PCB, battery, case) running OpenHaystack firmware, as a one-off hardware product",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "License a branded version of the firmware to gear makers who want built-in tracking without Apple licensing fees",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Design a $15 keychain-tracker PCB running OpenHaystack firmware and sell it on Etsy or Tindie as a 'no-subscription AirTag alternative.'",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "owner": "google-gemini",
+  "name": "gemini-skills",
+  "full_name": "google-gemini/gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "description": "Skills for the Gemini API, SDK and model/agent interactions",
+  "language": "Python",
+  "stars_total": 6796,
+  "stars_today": 464,
+  "one_liner": "Official, free instruction packs from Google that teach AI coding assistants the latest, correct way to use Google's Gemini AI models.",
+  "buyer": "There's no direct paying buyer -- this is free, official developer documentation, which keeps direct monetization low even though it's genuinely useful.",
+  "business_use_cases": [
+    "A dev agency building Gemini-powered apps uses these skills to cut integration time and avoid outdated API mistakes on client projects.",
+    "A course creator builds a paid 'Building with Gemini' bootcamp using these official skills as the curriculum backbone."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer paid Gemini-integration consulting to startups, using these skills to deliver faster and more reliably than competitors",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build a small paid Gemini-integration starter kit -- boilerplate plus these skills pre-wired -- and sell it to indie developers on Gumroad.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-19T12:07:38.991Z"
+}
