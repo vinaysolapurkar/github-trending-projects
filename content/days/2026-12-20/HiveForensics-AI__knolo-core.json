@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "HiveForensics-AI",
+  "name": "knolo-core",
+  "full_name": "HiveForensics-AI/knolo-core",
+  "url": "https://github.com/HiveForensics-AI/knolo-core",
+  "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used.",
+  "language": "JavaScript",
+  "stars_total": 599,
+  "stars_today": 326,
+  "one_liner": "A way for one AI agent to hand another AI agent a verified package of facts, so the second agent can prove exactly which facts it relied on -- like a tamper-proof reference binder passed between coworkers.",
+  "buyer": "An engineering lead at a company running several internal AI agents who needs an audit trail proving which source data an agent actually used before trusting its output.",
+  "business_use_cases": [
+    "A fintech or insurance company building multi-agent pipelines uses it to prove, for compliance audits, exactly which policy documents an agent consulted before generating an answer.",
+    "A legal-tech startup packages case law and firm precedent into Knowledge Images so different internal AI tools can share a single verified source of truth instead of re-scraping it each time.",
+    "A consulting firm sells 'knowledge packs' of curated industry data as Knowledge Images that client-side agents can mount and verify without trusting the consultant's raw unverified files."
+  ],
+  "money_ideas": [
+    { "idea": "Sell pre-packaged, verified Knowledge Images for regulated industries (compliance docs, medical guidelines) as a subscription data product", "revenue_model": "subscription" },
+    { "idea": "Offer a paid hosted registry where companies store and share Knowledge Images across teams, billed by storage and bandwidth", "revenue_model": "usage" }
+  ],
+  "steal_this": "Package your own company's internal wiki or policy docs into a Knowledge Image this weekend and demo to your team how any agent can mount it and prove what it actually read.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

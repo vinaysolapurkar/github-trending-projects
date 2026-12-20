@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "fastrepl",
+  "name": "anarlog",
+  "full_name": "fastrepl/anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "language": "Rust",
+  "stars_total": 11344,
+  "stars_today": 532,
+  "one_liner": "An AI note-taker for meetings that works entirely on your own computer, with no recording bot joining the call and no transcript ever sent to someone else's server.",
+  "buyer": "A lawyer, therapist, or consultant who wants AI-assisted meeting notes but is bound by confidentiality rules that forbid sending client conversations to a third-party cloud service.",
+  "business_use_cases": [
+    "A boutique law firm installs it firm-wide to replace manual note-taking in client calls, without the compliance risk of a cloud notetaker bot joining privileged conversations.",
+    "A therapy or healthcare practice uses it to draft session notes locally, satisfying HIPAA-style confidentiality requirements that cloud AI notetakers can't meet.",
+    "An independent consultant standardizes on it for client discovery calls so sensitive strategy discussions never leave their own laptop."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'confidential practice setup' service: install, configure BYOK, and train a firm's staff on it as a one-time onboarding package", "revenue_model": "one-off" },
+    { "idea": "Sell an ongoing support and template retainer (custom note templates, prompt tuning per practice area) to firms that adopted it", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer a $500 'go confidential' package to a local law or therapy practice: install anarlog on every laptop, set up BYOK, and hand them a one-page usage guide.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

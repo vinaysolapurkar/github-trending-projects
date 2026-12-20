@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "immich-app",
+  "name": "immich",
+  "full_name": "immich-app/immich",
+  "url": "https://github.com/immich-app/immich",
+  "description": "High performance self-hosted photo and video management solution.",
+  "language": "TypeScript",
+  "stars_total": 122609,
+  "stars_today": 684,
+  "one_liner": "A free, self-hosted alternative to Google Photos that backs up and organizes all your phone's photos and videos on your own server instead of a big tech company's cloud.",
+  "buyer": "A privacy-conscious household or small business that wants Google-Photos-like features -- auto backup, face recognition, search -- without monthly cloud storage fees or privacy tradeoffs.",
+  "business_use_cases": [
+    "A home-server or NAS reseller offers a 'pre-configured Immich on your NAS' setup service for non-technical customers.",
+    "A small photography studio self-hosts Immich to deliver client photo galleries without ongoing per-GB cloud storage costs.",
+    "An IT consultant for families offers a one-time 'digitize and de-Google your photos' migration-plus-setup package."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a flat-fee 'escape Google Photos' migration and self-hosted Immich setup service for families and small businesses", "revenue_model": "one-off" },
+    { "idea": "Sell a managed, hosted Immich instance -- you run it, they just use it -- as a privacy-friendly Google Photos alternative, billed monthly", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer a $199 weekend service: migrate a family's entire Google Photos library onto a NAS running Immich, demo it on their phones, done.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

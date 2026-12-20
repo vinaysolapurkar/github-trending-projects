@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "sickn33",
+  "name": "agentic-awesome-skills",
+  "full_name": "sickn33/agentic-awesome-skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "language": "Python",
+  "stars_total": 52423,
+  "stars_today": 613,
+  "one_liner": "A giant free catalog of pre-written instruction packs ('skills') that make AI coding assistants better at specific jobs, plus a tool to browse and install them.",
+  "buyer": "Honestly, nobody pays directly for this -- it's a free community directory. The closest buyer is a dev-tools company that wants its name and skills surfaced to the thousands of developers browsing this catalog.",
+  "business_use_cases": [
+    "A dev-tools vendor submits a 'skill' for their product so it gets installed by developers browsing the catalog, as a free top-of-funnel marketing channel.",
+    "A coding bootcamp or agency curates a private, vetted subset of these skills as a 'starter kit' they sell as part of an onboarding package for new hires.",
+    "A consultant offers a paid workshop teaching teams how to pick, customize, and maintain agent skills instead of accumulating an unmanaged pile of them."
+  ],
+  "money_ideas": [
+    { "idea": "Charge dev-tools companies a small fee for a 'featured' or 'verified' placement in the skill catalog", "revenue_model": "usage" },
+    { "idea": "Sell a curated, support-backed 'enterprise skill pack' bundle to engineering teams instead of the raw free repo", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Pick the 20 most-starred skills in the catalog, write a one-page 'which skill actually helps' cheat sheet, and sell it as a $9 guide to developers overwhelmed by 3,800 options.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

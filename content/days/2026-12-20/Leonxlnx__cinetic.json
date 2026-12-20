@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "Leonxlnx",
+  "name": "cinetic",
+  "full_name": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "language": "TypeScript",
+  "stars_total": 5989,
+  "stars_today": 1368,
+  "one_liner": "A tool that lets your AI coding assistant write and render a slick, movie-style launch video for your product, instead of you hiring a motion-design studio.",
+  "buyer": "A solo SaaS founder or indie app maker who needs a polished launch-day video for X/Product Hunt but can't afford a $2,000-5,000 motion-graphics freelancer.",
+  "business_use_cases": [
+    "An indie founder generates a 60-second animated launch trailer for their Product Hunt page the night before shipping, for free instead of hiring an agency.",
+    "A dev-tools startup produces a recurring series of short 'what's new this release' videos for its changelog without a video team.",
+    "A freelance motion designer uses it as a fast first-draft generator, then polishes the output for paying clients to cut their own delivery time in half."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'done-for-you' launch video service: client describes their product, you run cinetic plus manual polish, deliver in 48 hours", "revenue_model": "one-off" },
+    { "idea": "Sell a hosted version with premium templates, fonts, and brand-kit presets for teams who want this without running the code themselves", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer a $99 'AI launch trailer' gig on Fiverr/Upwork: client sends their landing page copy and logo, you run cinetic and hand back a polished 30-second video same-day.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

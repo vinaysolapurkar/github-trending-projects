@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "antirez",
+  "name": "ds4",
+  "full_name": "antirez/ds4",
+  "url": "https://github.com/antirez/ds4",
+  "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+  "language": "C",
+  "stars_total": 24949,
+  "stars_today": 202,
+  "one_liner": "Software that lets a capable AI chatbot run directly on your own Mac or PC's graphics chip, with no internet connection and no monthly subscription to an AI company.",
+  "buyer": "A privacy-conscious developer or small business owner who wants a capable local AI assistant without sending data to OpenAI, Google, or Anthropic's servers, and without paying per-message fees.",
+  "business_use_cases": [
+    "An IT consultant sells a 'local AI workstation' setup service: configure a customer's Mac or PC to run a strong model entirely offline for sensitive internal use.",
+    "A small business with no cloud budget runs it on existing office hardware to get AI-assisted drafting and coding help without ongoing API bills.",
+    "A hardware reseller bundles a pre-configured mini PC with this software installed as a 'private AI box' product for home labs and small offices."
+  ],
+  "money_ideas": [
+    { "idea": "Sell pre-configured 'private AI box' hardware (a mini PC with the engine and a good model pre-installed) as a one-time purchase", "revenue_model": "one-off" },
+    { "idea": "Offer a paid setup-and-tuning service for businesses who want this running on their own hardware but don't want to compile and configure it themselves", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Buy a mid-range PC with a decent GPU, set up ds4 with a solid open model, and sell it on Facebook Marketplace or Etsy as a 'private AI computer, no subscription, no cloud.'",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

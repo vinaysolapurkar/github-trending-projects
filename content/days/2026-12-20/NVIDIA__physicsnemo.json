@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "NVIDIA",
+  "name": "physicsnemo",
+  "full_name": "NVIDIA/physicsnemo",
+  "url": "https://github.com/NVIDIA/physicsnemo",
+  "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+  "language": "Python",
+  "stars_total": 4264,
+  "stars_today": 326,
+  "one_liner": "A toolkit for training AI models that simulate real-world physics -- like airflow over a car or heat through a building -- thousands of times faster than traditional engineering simulation software.",
+  "buyer": "An engineering manager at an automotive, aerospace, or HVAC company who pays for slow, expensive simulation software (like ANSYS) and wants AI-accelerated simulations to cut design-iteration time.",
+  "business_use_cases": [
+    "An automotive supplier uses it to run thousands of quick aerodynamics variations on a car body overnight instead of a handful of expensive traditional simulations.",
+    "An HVAC or building-design firm simulates airflow and heat distribution in building layouts to optimize vent placement before construction, cutting consulting engineer hours.",
+    "A boutique engineering consultancy offers 'AI-accelerated simulation' as a premium, faster service tier compared to firms still using only traditional CFD tools."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a specialized consulting service that builds custom PhysicsNeMo surrogate models for a specific industry (automotive, HVAC, wind turbines)", "revenue_model": "one-off" },
+    { "idea": "Run a hosted simulation-as-a-service platform where engineering teams upload a design and pay per simulation run", "revenue_model": "usage" }
+  ],
+  "steal_this": "Pick one narrow use case (say, heatsink airflow for electronics) and build a small hosted demo that takes a CAD file and returns a simulated airflow result in minutes.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

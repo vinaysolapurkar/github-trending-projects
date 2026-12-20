@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "google",
+  "name": "GNM",
+  "full_name": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "language": "Python",
+  "stars_total": 3546,
+  "stars_today": 1241,
+  "one_liner": "A free, extremely detailed digital model of a human head and body that software can use to generate or recognize realistic human shapes and faces.",
+  "buyer": "A VFX supervisor or tech artist at a game studio or ad agency who needs realistic digital doubles without paying for expensive commercial body-scanning software.",
+  "business_use_cases": [
+    "A game studio uses it to auto-generate diverse, anatomically plausible player-character bodies and faces instead of hand-sculpting each one.",
+    "A virtual try-on startup for eyewear or hats fits products to a wide range of real head shapes pulled from the model instead of three stock mannequin heads.",
+    "A medical device company prototypes helmet or headset ergonomics across a realistic population of head shapes before cutting any physical molds."
+  ],
+  "money_ideas": [
+    { "idea": "Build a paid plugin for Unity/Unreal/Blender that lets studios generate and customize GNM-based characters with a simple slider UI instead of raw code", "revenue_model": "one-off" },
+    { "idea": "Offer a hosted API that takes a brand's product (glasses, helmets, hats) and returns fit-test renders across a representative population of GNM head shapes", "revenue_model": "usage" }
+  ],
+  "steal_this": "Build a weekend Blender add-on that loads GNM Head, exposes 10 sliders (age, head width, jaw shape), and exports a ready-to-rig character mesh.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

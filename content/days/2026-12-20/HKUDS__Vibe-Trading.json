@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "HKUDS",
+  "name": "Vibe-Trading",
+  "full_name": "HKUDS/Vibe-Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "description": "Vibe-Trading: Your Personal Trading Agent. One Command to Empower Your Agent with Comprehensive Trading Capabilities.",
+  "language": "Python",
+  "stars_total": 40963,
+  "stars_today": 660,
+  "one_liner": "A toolkit that gives your AI assistant everything it needs to research stocks or crypto and place trades on your behalf, with one setup command -- not financial advice, and real money is at real risk.",
+  "buyer": "A technically-minded retail trader who already manages their own portfolio and wants to automate research and order execution instead of doing it manually in a dozen browser tabs.",
+  "business_use_cases": [
+    "An individual trader wires it to their brokerage API to auto-execute a strategy they already understand, removing manual click-through during market hours.",
+    "A fintech educator builds a paid course teaching retail traders how to safely configure and backtest an agent like this before risking real capital.",
+    "A small quant-curious team uses it as a fast scaffold to prototype and backtest a trading idea before deciding whether to build custom infrastructure."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a paid setup-and-safety-review service: configure a client's agent with proper risk limits and backtesting before they connect it to real money", "revenue_model": "one-off" },
+    { "idea": "Build and sell a course on safely backtesting and risk-managing AI trading agents, aimed at retail traders tempted to skip that step", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Set it up against a paper-trading (fake money) brokerage account this weekend, and publish an honest write-up of what it got right and wrong -- the honesty itself is the product people will pay attention to.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

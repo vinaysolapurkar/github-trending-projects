@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-20-001",
+  "date": "2026-12-20",
+  "repo_a": "0x4m4/hexstrike-ai",
+  "repo_b": "HiveForensics-AI/knolo-core",
+  "title": "The Verifiable Pentest",
+  "pitch": "HexStrike AI lets a pentest firm run 150+ security tools autonomously during an authorized engagement, but the deliverable clients actually get is still just a narrative PDF report they have to take on faith. Wire HexStrike's raw scan output and tool logs into knolo-core and pack them into a pinned, verifiable Knowledge Image alongside the report. Now a client's own compliance or security team can mount that image locally and independently verify exactly which tools ran, against what, and what evidence backs each finding -- without trusting the consulting firm's word for it. Sell this as a premium 'verifiable pentest' tier to fintech, healthcare, and other compliance-heavy clients who need auditable proof, not just a glossy report, to satisfy their own regulators or insurers.",
+  "why_now": "Both repos are trending today for the same underlying reason: AI-run security automation is now fast and capable enough to produce findings at scale, but that same speed makes compliance buyers newly nervous about trusting unverifiable AI-generated reports -- knolo-core's provable, pinned evidence format is exactly the missing trust layer that makes AI-automated pentesting sellable to regulated industries today."
+}

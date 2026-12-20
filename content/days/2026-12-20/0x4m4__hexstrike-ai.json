@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "0x4m4",
+  "name": "hexstrike-ai",
+  "full_name": "0x4m4/hexstrike-ai",
+  "url": "https://github.com/0x4m4/hexstrike-ai",
+  "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research.",
+  "language": "Python",
+  "stars_total": 16023,
+  "stars_today": 632,
+  "one_liner": "A toolkit that lets an AI assistant drive 150+ real security-testing tools on its own, so a human can ask it to check a system for weaknesses instead of running each tool by hand -- strictly for testing systems you own or are authorized to test.",
+  "buyer": "A penetration-testing consultancy or in-house security team that bills clients for vulnerability assessments and wants to cut the hours spent manually running and chaining dozens of security tools.",
+  "business_use_cases": [
+    "A boutique pentest firm uses it to run first-pass automated recon and scanning on an authorized client engagement, freeing human testers to focus on the subtle findings automation misses.",
+    "A bug bounty hunter automates the repetitive recon-and-scan phase across many authorized bug bounty programs, spending their own time only on promising leads it surfaces.",
+    "An internal AppSec team runs it on a regular schedule against their own company's authorized staging environment to catch regressions before every release."
+  ],
+  "money_ideas": [
+    { "idea": "Offer automated-first-pass pentest reports as a cheaper, faster tier of service for clients who can't afford a full manual engagement", "revenue_model": "one-off" },
+    { "idea": "Sell a managed, hosted version with guardrails and client reporting built in, billed per scan or per seat to security consultancies", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package it with a client intake form and a clean PDF report template, then offer a $499 'automated security first-look' for small businesses, always scoped to systems the client explicitly authorizes you to test.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

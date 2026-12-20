@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "seemoo-lab",
+  "name": "openhaystack",
+  "full_name": "seemoo-lab/openhaystack",
+  "url": "https://github.com/seemoo-lab/openhaystack",
+  "description": "Build your own 'AirTags' today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+  "language": "Swift",
+  "stars_total": 15175,
+  "stars_today": 445,
+  "one_liner": "A DIY kit that turns a cheap Bluetooth chip into your own location tracker, piggybacking on the same giant network Apple's AirTags use to report locations -- for tracking your own belongings, never someone else's.",
+  "buyer": "Honestly, this is mostly a hobbyist and academic-research project, not a real business opening. The closest legitimate buyer is a maker or small hardware startup building a cheaper custom tracker for their own gear.",
+  "business_use_cases": [
+    "A maker or electronics hobbyist builds a cheaper, custom-shaped tracker for their own bike or backpack instead of buying an AirTag.",
+    "A security researcher uses it to study and demonstrate Bluetooth tracking-network weaknesses, informing better anti-stalking protections.",
+    "A niche hardware startup prototypes a tracker for an unusual form factor (e.g., embedded in a boat battery) that Apple doesn't sell an AirTag shape for."
+  ],
+  "money_ideas": [
+    { "idea": "Sell small-batch custom-shaped tracker hardware kits to hobbyists who want a tracker Apple doesn't make in that form factor", "revenue_model": "one-off" },
+    { "idea": "Charge for a paid workshop or write-up teaching people to build their own tracker, as an educational side-income rather than a product business", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Build one custom tracker for an odd object you own (a kayak, a tool case) this weekend, purely for personal use -- not a business, just a fun demonstration of the idea.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

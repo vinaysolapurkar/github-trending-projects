@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 353458,
+  "stars_today": 937,
+  "one_liner": "One well-known developer's personal collection of instruction files that teach an AI coding assistant to write more careful, production-grade code instead of quick hacky code.",
+  "buyer": "Honestly, nobody buys this directly -- it's a free personal repo. The real buyer is the author's own newsletter/course business, which uses this repo's popularity to attract subscribers.",
+  "business_use_cases": [
+    "The author uses the repo's huge GitHub star count as a funnel into his paid newsletter and TypeScript courses, turning a free tool into a lead-gen asset.",
+    "An engineering manager adopts the skills wholesale as a lightweight internal coding standard for how the team's AI assistants should write code, saving them from writing their own.",
+    "A dev-tools influencer builds a similar 'my skills' repo for a different niche (data engineering, mobile dev) to replicate the same audience-building playbook."
+  ],
+  "money_ideas": [
+    { "idea": "Use the repo as top-of-funnel marketing that converts GitHub stargazers into paid newsletter or course subscribers", "revenue_model": "subscription" },
+    { "idea": "Offer a paid 'company skills audit' where you adapt and extend a well-known public skills repo into a custom one for a client's codebase conventions", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Clone the repo's format, write 5 skills specific to your own tech stack, publish it publicly, and use it the same way: as a credibility-building funnel into whatever you actually sell.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

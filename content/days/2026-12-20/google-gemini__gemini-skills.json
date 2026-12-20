@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "google-gemini",
+  "name": "gemini-skills",
+  "full_name": "google-gemini/gemini-skills",
+  "url": "https://github.com/google-gemini/gemini-skills",
+  "description": "Skills for the Gemini API, SDK and model/agent interactions",
+  "language": "Python",
+  "stars_total": 7342,
+  "stars_today": 564,
+  "one_liner": "Google's own official cheat-sheets that teach an AI coding assistant the current, correct way to use Google's Gemini AI tools, so it stops suggesting outdated code.",
+  "buyer": "Honestly, this is a free official reference library, not something anyone pays for directly. The real buyer is a dev-tools or training company that wants to build paid courses or consulting on top of staying current with Gemini.",
+  "business_use_cases": [
+    "A developer-training company builds a paid 'building with Gemini' course that uses these official skills as its curriculum backbone, always staying current.",
+    "A freelance AI integrator uses it to deliver correct, up-to-date Gemini integrations for clients faster, billing for integration work rather than the free skills themselves.",
+    "An agency building AI products standardizes on it internally so every engineer's coding assistant gives consistent, current Gemini API guidance instead of outdated guesses."
+  ],
+  "money_ideas": [
+    { "idea": "Build a paid course or bootcamp on 'building production apps with Gemini,' using the official skills as the up-to-date technical foundation", "revenue_model": "one-off" },
+    { "idea": "Offer Gemini-integration consulting/freelance work, using fast correct setup as your competitive edge over integrators still using stale documentation", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Write a single polished tutorial or video showing how to use these skills to build one concrete app (a chatbot, a summarizer) and sell it as a $29 mini-course.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}

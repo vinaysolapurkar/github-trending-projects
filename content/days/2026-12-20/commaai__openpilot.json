@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "owner": "commaai",
+  "name": "openpilot",
+  "full_name": "commaai/openpilot",
+  "url": "https://github.com/commaai/openpilot",
+  "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+  "language": "Python",
+  "stars_total": 66331,
+  "stars_today": 340,
+  "one_liner": "Free software that, combined with a cheap dashboard-mounted device, gives your existing car lane-keeping and adaptive cruise control like a much newer, more expensive model.",
+  "buyer": "A driver of an older but supported car (Toyota, Honda, Hyundai, etc.) who wants modern driver-assist features without buying a brand-new car that already has them.",
+  "business_use_cases": [
+    "comma.ai itself sells the comma 3X hardware device as the on-ramp to running this free software, which is already a proven, profitable hardware business.",
+    "An independent car electronics installer offers a 'comma three upgrade' installation and calibration service for customers who don't want to do it themselves.",
+    "A used-car dealership advertises 'openpilot compatible' as a selling point on older inventory, differentiating otherwise plain used cars with a modern-feeling safety feature."
+  ],
+  "money_ideas": [
+    { "idea": "Sell the dashboard hardware device as a one-time purchase (comma.ai's actual existing business model)", "revenue_model": "one-off" },
+    { "idea": "Offer a local installation-and-calibration service for customers who buy the hardware online but don't want to self-install it", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Offer a flat-fee 'comma 3X install day' service in your city: customer buys the device, you mount it, wire it, and calibrate it in an afternoon.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-20T12:05:27.000Z"
+}
