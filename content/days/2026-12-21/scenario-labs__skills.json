@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "scenario-labs",
+  "name": "skills",
+  "full_name": "scenario-labs/skills",
+  "url": "https://github.com/scenario-labs/skills",
+  "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+  "language": "Python",
+  "stars_total": 5378,
+  "stars_today": 102,
+  "one_liner": "A set of instructions that let an AI agent generate production-ready images, video, audio, and 3D assets on its own — checking the price before spending and keeping characters and brand style consistent — and even drive professional 3D tools like Blender or Maya.",
+  "buyer": "A game studio art director or ad agency creative director who wants to shrink a multi-person asset pipeline down to one artist directing an AI agent.",
+  "business_use_cases": [
+    "A small game studio generates consistent character art and 3D props across a whole project without hiring a full art team.",
+    "An ad agency produces on-brand product renders and short videos for a campaign in a day instead of a multi-week production cycle.",
+    "A marketing freelancer offers 'full campaign asset packs' (images, video, 3D renders) to small brands at a fraction of agency pricing."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'brand asset pack' service producing consistent on-brand images/video/3D for small businesses",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Build a managed pipeline product for studios that bills per-asset with price guardrails baked in",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Package a $299 'brand kit in a day' offer for small e-commerce brands: logo-consistent product renders, a short ad video, and social assets, all produced via one agent session.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

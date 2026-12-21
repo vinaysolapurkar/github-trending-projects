@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "HiveForensics-AI",
+  "name": "knolo-core",
+  "full_name": "HiveForensics-AI/knolo-core",
+  "url": "https://github.com/HiveForensics-AI/knolo-core",
+  "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+  "language": "JavaScript",
+  "stars_total": 1062,
+  "stars_today": 471,
+  "one_liner": "A system that lets one AI agent package up what it has learned into a verifiable file, hand it to another AI agent to load locally, and prove exactly what information was actually used to answer a question — without needing a cloud database.",
+  "buyer": "A platform team at a company running multiple AI agents that needs to prove, for compliance or audit reasons, exactly what knowledge an agent relied on.",
+  "business_use_cases": [
+    "A regulated company (finance, healthcare) uses it so every AI-generated answer comes with a verifiable receipt of what knowledge was actually used, satisfying audit requirements.",
+    "A multi-agent dev team passes curated project knowledge between agents as portable files instead of re-indexing a shared vector database each time.",
+    "A consultancy building AI products for enterprise clients uses it as the trust layer that lets clients verify AI outputs aren't hallucinated from nowhere."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Consulting integration work for regulated enterprises needing auditable AI knowledge pipelines",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a hosted knowledge-image registry and verification service for teams, billed per seat",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Pitch it to one compliance-heavy company (fintech, healthtech) as the missing audit trail for their internal AI tools, and charge for the integration work.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

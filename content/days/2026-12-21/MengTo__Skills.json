@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "MengTo",
+  "name": "Skills",
+  "full_name": "MengTo/Skills",
+  "url": "https://github.com/MengTo/Skills",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "language": "HTML",
+  "stars_total": 11958,
+  "stars_today": 462,
+  "one_liner": "A free collection of step-by-step recipes that teach AI coding assistants how to recreate specific flashy website effects — animated illustrations, hover reveals, cursor-following 3D objects — that a design teacher used on his own course landing pages.",
+  "buyer": "A freelance web designer or small agency that wants to offer visually distinctive landing pages without hiring a specialist animation developer for every client.",
+  "business_use_cases": [
+    "A freelance designer offers 'premium interactive landing pages' as an upsell, using these recipes to add effects clients can't get from template builders.",
+    "A small agency speeds up delivery of visually ambitious marketing sites by having their AI assistant follow these recipes instead of building effects from scratch.",
+    "A course creator studies the techniques to teach their own students modern 'AI + design' web-building skills."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'wow-factor landing page' package for startups, priced above a template site because of the custom animation",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Create and sell a curated add-on pack of extra effects not in the free set",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build one striking demo landing page using three of these effects, then use it as a portfolio piece to sell $800+ 'premium animated landing page' gigs to startups.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

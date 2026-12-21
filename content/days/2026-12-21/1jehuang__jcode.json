@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "owner": "1jehuang",
+  "name": "jcode",
+  "full_name": "1jehuang/jcode",
+  "url": "https://github.com/1jehuang/jcode",
+  "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+  "language": "Rust",
+  "stars_total": 23286,
+  "stars_today": 180,
+  "one_liner": "A fast engine, written for speed, that lets a developer run many AI coding agents working in parallel on the same project through one shared background process.",
+  "buyer": "A dev shop or AI-tooling consultant running multiple AI coding agents at once who is currently losing time and compute to slow, duplicated agent processes.",
+  "business_use_cases": [
+    "A dev agency runs several AI agents in parallel on different parts of a large client codebase, cutting delivery time.",
+    "An AI-tooling consultant sets it up for clients who already use multi-agent workflows but are hitting performance bottlenecks.",
+    "A solo developer running a 'vibe-coding' side hustle uses it to juggle multiple project agents on one machine without the overhead."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid setup/optimization service for teams scaling up multi-agent coding workflows",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is pure developer infrastructure with no direct end-customer story; the realistic move is charging other dev shops for the setup and tuning, not building a product on top of it.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

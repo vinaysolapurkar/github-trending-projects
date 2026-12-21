@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "google",
+  "name": "GNM",
+  "full_name": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "language": "Python",
+  "stars_total": 5440,
+  "stars_today": 1826,
+  "one_liner": "A free, highly detailed 3D computer model of a human head that other software can use to generate realistic faces and predict a person's head shape from a photo.",
+  "buyer": "An engineering lead at an AR/VR headset maker, game studio, or biometric-hardware company that currently pays for or builds its own 3D head-modeling tech.",
+  "business_use_cases": [
+    "A VR headset company uses it to auto-fit headset padding and lens spacing to a user's head shape from a single selfie, skipping expensive custom scanning rigs.",
+    "A game studio plugs it into their character creator so players can generate a realistic avatar of themselves from a photo instead of manual sculpting.",
+    "A hat, glasses, or helmet e-commerce brand builds a 'virtual try-on' sizing tool to cut return rates."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Build and sell a 'photo-to-head-model' API wrapper for e-commerce try-on and AR integrations",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "Consulting integration work for hardware makers who want it wired into their existing fitting pipeline",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Wrap it in a simple API that takes a selfie and returns head measurements, then pitch it to online eyewear or helmet retailers as a return-reducing sizing tool.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

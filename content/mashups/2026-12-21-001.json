@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-21-001",
+  "date": "2026-12-21",
+  "repo_a": "fastrepl/anarlog",
+  "repo_b": "debpalash/VoiceStudio",
+  "title": "The Borderless Boardroom",
+  "pitch": "Capture a confidential meeting entirely on your own machine with the local-first notepad, then hand the transcript straight to the local voice studio to narrate a clean summary back in any of 646 languages, in a cloned voice if you like. A global consulting firm, law practice, or distributed startup gets same-day, multi-language meeting briefs for every regional office, with the audio never once touching a third-party cloud server from recording to final narration.",
+  "why_now": "Both tools are free, open-source, and run entirely offline, and distributed teams increasingly need confidential meetings turned into shareable, localized briefs fast; this combo replaces a human transcriptionist, a translator, and a voice-over artist with two local AI tools and zero data leaving the building."
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "ZhuLinsen",
+  "name": "daily_stock_analysis",
+  "full_name": "ZhuLinsen/daily_stock_analysis",
+  "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
+  "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+  "language": "Python",
+  "stars_total": 77850,
+  "stars_today": 110,
+  "one_liner": "A free, self-hosted tool that pulls stock market data and news from multiple sources every day, has an AI write up a plain-English decision dashboard, and pushes the summary to you automatically for no ongoing cost.",
+  "buyer": "A finance content creator or small investment club that wants to publish a daily market briefing newsletter without paying a data/news service or writing it by hand every morning.",
+  "business_use_cases": [
+    "A finance newsletter writer uses it to generate a first-draft daily market briefing, then edits and publishes it to paying subscribers.",
+    "A small investment club runs it on a free schedule to get a daily shared dashboard instead of each member tracking news manually.",
+    "A retail investor sets it up as a personal morning briefing before market open, replacing a paid data terminal subscription for casual use."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Launch a paid daily market-briefing newsletter using it as the generation engine, curated and edited by a human",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Offer setup-as-a-service for non-technical investors who want their own private daily dashboard",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Set it up this weekend, spend an hour a day editing its output for tone and accuracy, and launch a $10/month 'AI-assisted market briefing' newsletter — just be upfront with subscribers that it's AI-assisted, not licensed financial advice.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

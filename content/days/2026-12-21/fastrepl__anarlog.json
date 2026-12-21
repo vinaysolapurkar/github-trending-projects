@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "fastrepl",
+  "name": "anarlog",
+  "full_name": "fastrepl/anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "language": "Rust",
+  "stars_total": 12134,
+  "stars_today": 791,
+  "one_liner": "A note-taking app for meetings that runs entirely on your own laptop, with no bot joining the call and no audio leaving your machine, as a private alternative to cloud meeting-notes tools like Granola.",
+  "buyer": "A lawyer, therapist, management consultant, or HR professional who handles confidential conversations and is legally or ethically barred from sending recordings to a third-party cloud service.",
+  "business_use_cases": [
+    "A law firm uses it to capture and summarize client intake calls without ever sending privileged audio to an outside server.",
+    "A therapist or coach takes private session notes locally, satisfying confidentiality rules that cloud note-takers can't meet.",
+    "A management consultancy standardizes on it for client meetings where NDAs prohibit third-party recording tools."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a 'compliant meeting notes' setup-and-training package to law firms and healthcare practices",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer paid support/customization for firms that need it tailored to their templates and workflows",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Build a one-page 'HIPAA/attorney-client-safe meeting notes' pitch deck and sell setup + training sessions to local law and therapy practices for $400 a pop.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

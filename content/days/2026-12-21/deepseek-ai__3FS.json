@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-21",
+  "owner": "deepseek-ai",
+  "name": "3FS",
+  "full_name": "deepseek-ai/3FS",
+  "url": "https://github.com/deepseek-ai/3FS",
+  "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+  "language": "C++",
+  "stars_total": 11346,
+  "stars_today": 86,
+  "one_liner": "A highly specialized storage system, built by an AI lab, that lets hundreds of machines share data at very high speed for training and running huge AI models.",
+  "buyer": "An ML infrastructure engineer at a company running large-scale GPU training clusters who currently struggles with storage bottlenecks.",
+  "business_use_cases": [
+    "A GPU cloud provider offers it as part of a managed high-performance storage tier for AI training customers.",
+    "A large AI lab or enterprise running its own training clusters adopts it to cut training time lost to storage I/O bottlenecks.",
+    "An infrastructure consultancy specializing in AI training clusters offers paid setup and tuning for clients adopting it."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Infrastructure consulting for AI labs/enterprises deploying large training clusters that need this level of storage performance",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Be honest: this needs a rack of servers and RDMA networking to matter at all — there's no weekend project here for an individual, only high-end consulting for the handful of companies running real training clusters.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

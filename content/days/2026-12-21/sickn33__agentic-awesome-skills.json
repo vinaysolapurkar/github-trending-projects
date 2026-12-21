@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "sickn33",
+  "name": "agentic-awesome-skills",
+  "full_name": "sickn33/agentic-awesome-skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "description": "3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "language": "Python",
+  "stars_total": 53180,
+  "stars_today": 752,
+  "one_liner": "A giant, searchable library of nearly 4,000 pre-written 'skill' files that teach AI coding assistants how to do specific jobs, plus a small tool that lets the assistant pick the right ones itself.",
+  "buyer": "An AI tooling consultant or dev-productivity lead at a software shop who wants their whole team's AI coding assistants to behave consistently without everyone writing their own instructions from scratch.",
+  "business_use_cases": [
+    "A dev agency bundles a curated subset of these skills into a 'starter kit' it installs for every new client project, billing it as part of an AI-onboarding package.",
+    "An internal platform team at a mid-size company builds a private fork with company-specific skills layered on top, so every engineer's AI assistant follows the same coding standards.",
+    "A course creator teaching 'AI-assisted development' uses the catalog as curriculum material, charging for a guided tour of which skills to install for which job."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid curation service: hand-pick and tune the best skills for a client's specific stack and sell it as a one-time setup",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Hosted private registry for teams who want their own internal skill catalog with access control",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Pick the 30 most useful skills for one popular stack (e.g. Next.js + Stripe) and sell a $49 'AI coding starter pack' as a weekend product.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

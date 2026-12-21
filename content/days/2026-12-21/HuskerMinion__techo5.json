@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "HuskerMinion",
+  "name": "techo5",
+  "full_name": "HuskerMinion/techo5",
+  "url": "https://github.com/HuskerMinion/techo5",
+  "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+  "language": "Go",
+  "stars_total": 1540,
+  "stars_today": 158,
+  "one_liner": "Replacement software for old Amazon Echo Show 5 smart displays that strips out Android and Alexa and turns the device into a small touchscreen control panel for a Home Assistant smart home, with no Amazon cloud involved.",
+  "buyer": "A smart-home installer or reseller who buys cheap used/discontinued Echo Show 5 units and wants to resell them as privacy-friendly Home Assistant control panels.",
+  "business_use_cases": [
+    "A smart-home integrator buys bulk used Echo Show 5 units, reflashes them with this, and resells them as budget Home Assistant wall panels.",
+    "A privacy-focused reseller markets 'de-Amazoned' smart displays to customers who want home automation without sending data to Amazon.",
+    "A hobbyist repair shop offers a flashing service for customers who already own an Echo Show 5 and want it converted."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Buy used Echo Show 5 units cheap, flash and resell them as 'privacy smart panels'",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a paid flashing/setup service for customers who mail in their own device",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Buy 10 used Echo Show 5 units for cheap on the secondhand market, flash them this weekend, and resell as 'Home Assistant panels, no Amazon spying' at a markup.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

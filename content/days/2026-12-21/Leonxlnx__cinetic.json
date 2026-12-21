@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "Leonxlnx",
+  "name": "cinetic",
+  "full_name": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "language": "TypeScript",
+  "stars_total": 7914,
+  "stars_today": 1919,
+  "one_liner": "A tool that lets an AI coding assistant write, animate, and edit a polished short promotional video for a product or app launch, with music and captions, from a plain-English brief.",
+  "buyer": "A solo SaaS founder or indie app developer who needs a slick launch video for Product Hunt or Twitter but can't afford a motion-design agency.",
+  "business_use_cases": [
+    "A solo founder generates a 60-second launch film for their app's landing page instead of paying a freelance motion designer $1,500-3,000.",
+    "A marketing freelancer offers 'AI-directed launch videos' as a cheap add-on service to startup clients, delivering in hours instead of weeks.",
+    "An indie game developer uses it to produce a trailer-style announcement clip for a Steam page update."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a done-for-you launch-video service where clients submit a brief and get a finished film back",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Package branded templates (intro styles, transitions, fonts) and sell them as premium add-ons",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Set up a $199 'AI launch video in 48 hours' Gumroad offer aimed at indie hackers shipping on Product Hunt this month.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

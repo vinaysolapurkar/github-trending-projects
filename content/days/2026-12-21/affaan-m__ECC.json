@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "affaan-m",
+  "name": "ECC",
+  "full_name": "affaan-m/ECC",
+  "url": "https://github.com/affaan-m/ECC",
+  "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+  "language": "JavaScript",
+  "stars_total": 325997,
+  "stars_today": 630,
+  "one_liner": "A set of upgrades for AI coding assistants that gives them better memory, learned habits, and security checks so they perform more like an experienced engineer over time.",
+  "buyer": "An engineering manager at a small-to-mid-size dev shop who wants every developer's AI coding assistant to get noticeably better and safer the longer the team uses it.",
+  "business_use_cases": [
+    "A dev agency installs it across client projects so AI assistants retain project-specific conventions between sessions instead of re-explaining them daily.",
+    "A platform team at a startup uses the memory and security layers to reduce AI-introduced bugs and vulnerabilities over time.",
+    "An AI-tooling consultant bundles it into an 'AI coding setup' service sold to other dev shops."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid setup and tuning service for dev teams adopting it",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Hosted/managed version with team-wide shared memory, billed per seat",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer a half-day paid 'AI coding assistant tune-up' for small dev teams, installing this plus a curated skill set.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "debpalash",
+  "name": "VoiceStudio",
+  "full_name": "debpalash/VoiceStudio",
+  "url": "https://github.com/debpalash/VoiceStudio",
+  "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+  "language": "Python",
+  "stars_total": 132373,
+  "stars_today": 659,
+  "one_liner": "A free app that clones voices, designs new ones, dubs videos, transcribes audio, and narrates audiobooks in 646 languages, running entirely on your own computer instead of a paid cloud service.",
+  "buyer": "An independent audiobook producer, podcast network, or course creator who currently pays monthly fees to ElevenLabs or similar cloud voice services and wants to cut that recurring cost.",
+  "business_use_cases": [
+    "An audiobook producer narrates and dubs titles into a dozen languages in-house instead of hiring voice actors or paying per-character cloud fees.",
+    "A YouTuber or course creator dubs their English videos into Spanish, Hindi, and Portuguese automatically to reach new audiences without re-recording.",
+    "A podcast network builds a transcription-and-clipping pipeline on top of it, running entirely offline for client confidentiality."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a dubbing/localization service for YouTubers and course creators, billed per minute of finished video",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "Sell a done-for-you audiobook narration service to self-published authors who can't afford voice actors",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Pitch self-published authors a $150-per-book 'AI narrated audiobook in your cloned voice' service, delivered in 48 hours.",
+  "opportunity_rating": 5,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

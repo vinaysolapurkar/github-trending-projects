@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "HKUDS",
+  "name": "Vibe-Trading",
+  "full_name": "HKUDS/Vibe-Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "language": "Python",
+  "stars_total": 41277,
+  "stars_today": 302,
+  "one_liner": "A research framework that gives an AI assistant the tools to research markets, analyze data, and manage a personal trading strategy on your behalf.",
+  "buyer": "A technically-minded retail trader who wants to build and backtest their own automated trading strategy instead of paying for a black-box trading bot subscription.",
+  "business_use_cases": [
+    "A retail trader uses it to build a personal research assistant that screens stocks and drafts a daily watchlist before market open.",
+    "A fintech hobbyist builds a niche automated strategy (e.g. earnings-reaction trades) on top of it and runs it for their own account.",
+    "A finance content creator uses it to generate and publish daily market commentary backed by real analysis, building an audience."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Build a strategy on top of it and sell signals or a subscription newsletter based on its output",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Offer paid setup/configuration help for traders who want it running but aren't technical",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Be honest: this is a powerful toolkit, not a turnkey income stream — trading automation carries real financial and regulatory risk, so the realistic weekend project is a paid newsletter built on its research output, not a bot that trades your own money.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-21T12:10:00Z"
+}

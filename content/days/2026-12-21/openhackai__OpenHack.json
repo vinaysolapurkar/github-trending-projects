@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-21",
+  "owner": "openhackai",
+  "name": "OpenHack",
+  "full_name": "openhackai/OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "description": "The #1 Open Source Pentest Harness",
+  "language": "TypeScript",
+  "stars_total": 3521,
+  "stars_today": 511,
+  "one_liner": "A local, AI-driven security scanner that reads your code and probes your running web app for weaknesses the same way a human penetration tester would, as long as you're authorized to test it.",
+  "buyer": "A boutique security consultancy or a startup's lone engineering lead who needs regular penetration-test-style coverage but can't afford a full external pentest firm.",
+  "business_use_cases": [
+    "A small security consultancy uses it to run the automated first pass of every client engagement, cutting billable hours before the human testers dig into subtle issues.",
+    "A startup's one security-minded engineer runs it against their own staging environment before every release to catch common vulnerabilities early.",
+    "A freelance bug bounty hunter uses it to triage many authorized programs quickly, only spending manual time on the promising leads it surfaces."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a cheaper 'automated pre-audit' report as an entry tier before a full manual pentest engagement",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Run it as a scheduled service against client staging environments and bill monthly for continuous coverage",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer a flat-fee $299 automated security scan + PDF report for indie SaaS founders who've never had any security review done.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-21T12:10:00Z"
+}
