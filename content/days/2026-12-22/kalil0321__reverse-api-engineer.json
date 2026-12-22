@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "kalil0321",
+  "name": "reverse-api-engineer",
+  "full_name": "kalil0321/reverse-api-engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "language": "Python",
+  "stars_total": 6967,
+  "stars_today": 341,
+  "one_liner": "Point it at any website, click around (or let an AI agent click around), and it hands you working code that calls the same hidden endpoints the site itself uses — no more manually hunting through browser dev tools.",
+  "buyer": "A data or automation freelancer who gets paid to pull data from websites (job boards, real-estate listings, e-commerce prices) that don't offer a public API.",
+  "business_use_cases": [
+    "A freelance scraper-for-hire turns any client-requested website into a working API client in minutes instead of hours of manual DevTools work, undercutting competitors on price.",
+    "A price-monitoring tool for small retailers regenerates a competitor's API client automatically whenever that competitor changes their page.",
+    "A recruiting-tech startup builds a job-board aggregator by reverse-engineering the internal APIs of dozens of career sites instead of negotiating partnerships."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'website-to-API' freelance service, charging per site reverse-engineered for clients who need a data feed", "revenue_model": "one-off" },
+    { "idea": "Build a maintained aggregator product (price tracking, job listings) powered by auto-generated API clients, sold as a subscription", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build a $29/month 'competitor price tracker' for one niche (e.g. local furniture stores) using this tool to generate clients for five competitor sites this weekend.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

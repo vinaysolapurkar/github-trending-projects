@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "NVIDIA",
+  "name": "garak",
+  "full_name": "NVIDIA/garak",
+  "url": "https://github.com/NVIDIA/garak",
+  "description": "the LLM vulnerability scanner",
+  "language": "Python",
+  "stars_total": 12245,
+  "stars_today": 1024,
+  "one_liner": "A tool that automatically tries hundreds of tricks to break an AI chatbot or app — getting it to leak data, say harmful things, or get hijacked — so you can find the holes before an attacker or a customer does.",
+  "buyer": "A startup CTO shipping an AI chatbot feature who needs to show enterprise customers or their own legal team that the bot has been red-teamed before launch.",
+  "business_use_cases": [
+    "An AI-security boutique runs it as the scanning engine behind a paid 'LLM red-team audit' report sold to startups before they launch a chatbot.",
+    "A compliance-focused consultancy re-runs it on a schedule for enterprise clients and sells a monthly 'AI safety monitoring' retainer.",
+    "An agency building custom chatbots for clients includes a scan report as a standard, billable deliverable in every project."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a flat-fee 'is your chatbot safe to launch' audit report to small AI startups", "revenue_model": "one-off" },
+    { "idea": "Offer ongoing red-team monitoring that reruns after every prompt or model change, billed monthly", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer a $499 'AI red-team audit' to three local startups shipping chatbots this month, using this as the scanning engine and writing the plain-English report yourself.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

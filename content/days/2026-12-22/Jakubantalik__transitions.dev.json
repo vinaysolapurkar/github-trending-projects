@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "Jakubantalik",
+  "name": "transitions.dev",
+  "full_name": "Jakubantalik/transitions.dev",
+  "url": "https://github.com/Jakubantalik/transitions.dev",
+  "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+  "language": "HTML",
+  "stars_total": 7225,
+  "stars_today": 110,
+  "one_liner": "A library of 43+ ready-made, copy-paste animation effects (buttons that pop, modals that slide, menus that open smoothly) for websites, plus an AI skill that makes a coding agent apply them for you.",
+  "buyer": "A solo developer or small agency building a SaaS landing page or app UI who wants it to feel polished and expensive without hiring a motion designer.",
+  "business_use_cases": [
+    "A freelance developer installs the skill so every client site automatically gets professional micro-interactions, justifying a higher price than a plain static build.",
+    "A SaaS founder uses the free CLI to add polished success and modal animations that make an MVP feel production-ready for a seed-round demo.",
+    "An agency subscribes to the paid tier for premium transitions to differentiate client launch pages from competitors using only free tools."
+  ],
+  "money_ideas": [
+    { "idea": "The project already runs a freemium model — free transitions plus a paid tier unlocked via login", "revenue_model": "subscription" },
+    { "idea": "A freelancer markets 'cinematic micro-interactions included' as a premium line item on every landing-page project", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Add three of these transitions to your own or a client's landing page this weekend and compare whether the 'feels more premium' version converts better — then sell that uplift as a paid add-on.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

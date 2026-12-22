@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "HKUDS",
+  "name": "Vibe-Trading",
+  "full_name": "HKUDS/Vibe-Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "language": "Python",
+  "stars_total": 42100,
+  "stars_today": 829,
+  "one_liner": "An AI agent you run yourself that researches markets, writes trading research, and can track or place trades on your own brokerage account, like a personal junior analyst.",
+  "buyer": "A retail investor or small fund who can't afford a Bloomberg terminal or a team of analysts but wants AI-generated market research on their own portfolio.",
+  "business_use_cases": [
+    "A finance content creator uses it to generate daily market research write-ups (it already powers a public Substack) and sells subscriptions to the output.",
+    "A small registered investment advisor uses its backtesting/shadow-account features to evaluate strategies for clients before committing real capital.",
+    "A fintech educator builds a course or community around running a personal AI trading agent, selling setup templates and strategy playbooks."
+  ],
+  "money_ideas": [
+    { "idea": "Publish a paid newsletter of the agent's daily research output on a handful of stocks, lightly edited", "revenue_model": "subscription" },
+    { "idea": "Sell a done-for-you setup service that configures the agent and a backtested strategy for retail investors", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Launch a $9/month newsletter this weekend that's just the agent's daily research output on 3-5 stocks you already follow, lightly edited, with clear disclaimers that it isn't financial advice.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

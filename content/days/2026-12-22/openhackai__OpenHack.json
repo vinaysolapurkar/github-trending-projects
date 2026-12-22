@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "openhackai",
+  "name": "OpenHack",
+  "full_name": "openhackai/OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "description": "The #1 Open Source Pentest Harness",
+  "language": "TypeScript",
+  "stars_total": 4592,
+  "stars_today": 1088,
+  "one_liner": "A local app that uses AI to both read through your code looking for security bugs and attack your live website (with permission) the way a hacker would, then hands you a proof-of-concept and a dashboard of findings.",
+  "buyer": "A startup founder or small agency that needs a security review before a client launch or compliance audit but can't afford a $20,000+ traditional pentest firm.",
+  "business_use_cases": [
+    "A freelance security consultant uses it to deliver fast, affordable pentest reports to small businesses who would otherwise skip security testing entirely.",
+    "A dev agency runs it on every client project before launch and sells the resulting report as a value-added 'security-checked' badge.",
+    "A bug-bounty hunter uses it to triage targets faster, focusing manual effort only where it already found high-confidence issues."
+  ],
+  "money_ideas": [
+    { "idea": "Sell affordable ($500-2000) pentest reports to small businesses and startups who can't afford traditional security firms", "revenue_model": "one-off" },
+    { "idea": "Offer a recurring 'security health check' subscription that re-scans a client's app after every deploy", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer a $499 security scan to five local SaaS startups this month using this as your scanning engine, and write the executive summary yourself.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

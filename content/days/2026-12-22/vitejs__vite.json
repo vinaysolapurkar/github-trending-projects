@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22",
+  "owner": "vitejs",
+  "name": "vite",
+  "full_name": "vitejs/vite",
+  "url": "https://github.com/vitejs/vite",
+  "description": "Next generation frontend tooling. It's fast!",
+  "language": "TypeScript",
+  "stars_total": 84649,
+  "stars_today": 32,
+  "one_liner": "The behind-the-scenes tool that makes modern websites' code start up instantly and update live as you type, used by millions of web developers every day; it's free, foundational plumbing rather than a product itself.",
+  "buyer": "Nobody buys this directly — it's free open infrastructure nearly every modern JavaScript project depends on; the real buyer is anyone building web-dev tools or education on top of it.",
+  "business_use_cases": [
+    "A course creator builds and sells a 'modern frontend tooling' course that teaches this plus the surrounding ecosystem to junior developers.",
+    "A hosting company offers optimized deployment presets for projects using it to attract developers."
+  ],
+  "money_ideas": [
+    { "idea": "Sell developer education built around the tool and its ecosystem", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Not a product opportunity on its own — it's mature, ubiquitous, free infrastructure; any business must be built around teaching it or hosting for it, both already crowded.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

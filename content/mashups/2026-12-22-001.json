@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-22-001",
+  "date": "2026-12-22",
+  "repo_a": "kalil0321/reverse-api-engineer",
+  "repo_b": "HKUDS/Vibe-Trading",
+  "title": "Alt-Data Alpha Pipeline",
+  "pitch": "Use Reverse API Engineer to turn any public but API-less website — a niche shipping-rates tracker, a regional real-estate portal, a government auction site — into a clean, typed data feed, then wire that feed straight into Vibe-Trading's personal trading agent as a custom alternative-data signal it researches alongside the news. A solo quant or small fund buys months of unofficial scraping work in an afternoon and gets a repeatable, documented pipeline instead of a fragile one-off scraper.",
+  "why_now": "Retail-accessible personal trading agents are exploding in popularity right now, and the single biggest edge a small shop can still get over big funds is an alternative data source nobody else is watching — these two tools together turn 'find an obscure website with useful data' into a same-day alpha source."
+}

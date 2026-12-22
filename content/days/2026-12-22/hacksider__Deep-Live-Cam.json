@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "hacksider",
+  "name": "Deep-Live-Cam",
+  "full_name": "hacksider/Deep-Live-Cam",
+  "url": "https://github.com/hacksider/Deep-Live-Cam",
+  "description": "real time face swap and one-click video deepfake with only a single image",
+  "language": "Python",
+  "stars_total": 100321,
+  "stars_today": 412,
+  "one_liner": "Software that swaps anyone's face onto a live webcam feed or a video in real time from just one photo — the same technology behind viral deepfakes, packaged as a one-click app.",
+  "buyer": "The two legitimate buyers are streamers or meme-makers wanting a novelty effect, and film/VFX productions doing consented de-aging or dubbing work — but it's also the exact tool misused for harassment, scams, and non-consensual content, so caution outweighs most business upside.",
+  "business_use_cases": [
+    "A Twitch or live-streaming entertainer uses it for novelty face-swap segments with clear on-screen labeling that the footage is altered.",
+    "An indie film or ad production uses face-swap tooling for legitimate, consented work like de-aging an actor or replacing a stand-in's face in a VFX shot.",
+    "An event photo-booth business offers a consent-based, clearly-labeled 'swap your face into a movie scene' novelty experience."
+  ],
+  "money_ideas": [
+    { "idea": "Run a consent-based novelty photo-booth experience at events, charging per session", "revenue_model": "one-off" },
+    { "idea": "License the underlying technique (not this exact repo) to a licensed VFX studio for consented production work", "revenue_model": "usage" }
+  ],
+  "steal_this": "Honestly: think twice. The durable, legitimate business opportunity here is thin, and the misuse risk — non-consensual deepfakes, scams, harassment — is high and already causing real-world harm. Anything built on this needs verified consent and visible labeling by design, or shouldn't be built.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

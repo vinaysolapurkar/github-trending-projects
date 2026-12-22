@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "deepseek-ai",
+  "name": "3FS",
+  "full_name": "deepseek-ai/3FS",
+  "url": "https://github.com/deepseek-ai/3FS",
+  "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+  "language": "C++",
+  "stars_total": 11906,
+  "stars_today": 568,
+  "one_liner": "A super-fast shared hard drive, built from thousands of ordinary SSDs across many machines, so AI companies' training and chatbot systems can read and write data fast enough to keep expensive GPUs busy.",
+  "buyer": "An infrastructure engineer at a mid-size AI lab or GPU cloud provider who is burning money on idle GPUs because storage can't feed data to the models fast enough.",
+  "business_use_cases": [
+    "A smaller GPU cloud provider deploys it to offer 'high-throughput storage' as a premium add-on for AI training customers.",
+    "An AI inference company uses it as its KVCache layer to serve far more concurrent chatbot users per GPU, cutting hosting cost per user.",
+    "A specialized hosting/consulting firm sells '3FS cluster setup and tuning' as a paid engagement to AI startups hitting storage bottlenecks."
+  ],
+  "money_ideas": [
+    { "idea": "Sell storage performance-tuning consulting engagements to AI startups and GPU clouds hitting I/O bottlenecks", "revenue_model": "one-off" },
+    { "idea": "Resell a managed, tuned cluster as a premium storage tier on top of an existing GPU cloud business", "revenue_model": "usage" }
+  ],
+  "steal_this": "Not a weekend project for most people — this is deep infrastructure that needs a dedicated ops team; the realistic opportunity is reselling setup expertise as a consulting service to AI labs who need it but don't want to build it themselves.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

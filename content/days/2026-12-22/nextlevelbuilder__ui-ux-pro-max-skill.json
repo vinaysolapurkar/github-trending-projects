@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "nextlevelbuilder",
+  "name": "ui-ux-pro-max-skill",
+  "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "language": "Python",
+  "stars_total": 166716,
+  "stars_today": 415,
+  "one_liner": "A skill that gives AI coding agents built-in design judgment — 194 rules and 80 searchable styles — so the websites and apps they build look professionally designed instead of generic 'AI slop.'",
+  "buyer": "A solo founder or small agency building their own product's UI with AI coding tools, who has no in-house designer and keeps getting ugly, inconsistent results from the AI alone.",
+  "business_use_cases": [
+    "A solo SaaS founder uses it to generate a professional-looking marketing site and app UI without hiring a designer, speeding up launch.",
+    "A small dev agency installs it across all client projects to guarantee a baseline of design quality regardless of which developer works that day.",
+    "An AI-build consultant offers 'AI app building with built-in design taste' as a premium tier, using this skill as the differentiator."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a premium 'AI-built app with professional design' package to non-technical founders, priced above a plain AI-coded MVP", "revenue_model": "one-off" },
+    { "idea": "Sell a paid add-on pack of extra styles and rules targeted at a specific niche like SaaS dashboards", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Rebuild your current landing page with this skill installed and compare the before/after — then offer that visible upgrade as proof to sell design-improvement services to other founders.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

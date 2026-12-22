@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "MengTo",
+  "name": "Skills",
+  "full_name": "MengTo/Skills",
+  "url": "https://github.com/MengTo/Skills",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "language": "HTML",
+  "stars_total": 12862,
+  "stars_today": 918,
+  "one_liner": "A set of recipes that teach AI coding agents specific visual and game tricks (animated 3D scenes, particle effects, pixel-art games) by showing the AI real, working examples from the author's own projects.",
+  "buyer": "A freelance web designer or indie game developer who wants flashy, interactive visual effects without the weeks of graphics-programming expertise normally required.",
+  "business_use_cases": [
+    "A freelance web designer uses the hover-particle and 3D-scene skills to offer premium, visually striking landing pages at a higher price point than template-based competitors.",
+    "A solo indie game developer uses the game-development skills (bosses, procedural dungeons, character rigging) to ship a playable prototype in days instead of months.",
+    "A design agency builds a 'cinematic landing page' package service, using these skills to hit high-end visual quality fast."
+  ],
+  "money_ideas": [
+    { "idea": "Charge a premium for 'cinematic' landing pages built using these skills, versus a standard template-based site", "revenue_model": "one-off" },
+    { "idea": "Sell a course teaching other designers how to replicate these effects", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Rebuild one striking effect (e.g. hover particle dissolve) from the skill pack into a demo page this weekend and use it as a portfolio piece to land premium landing-page clients.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

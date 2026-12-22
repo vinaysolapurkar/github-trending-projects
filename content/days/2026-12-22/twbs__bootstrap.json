@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22",
+  "owner": "twbs",
+  "name": "bootstrap",
+  "full_name": "twbs/bootstrap",
+  "url": "https://github.com/twbs/bootstrap",
+  "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+  "language": "JavaScript",
+  "stars_total": 175249,
+  "stars_today": 16,
+  "one_liner": "The decades-old, extremely popular free toolkit of ready-made buttons, menus, and page layouts that millions of websites use so they don't have to design everything from scratch.",
+  "buyer": "Nobody pays for Bootstrap itself anymore — it's free, ubiquitous infrastructure; the honest 'buyer' is a junior web developer or small business that needs a working website fast and cheap.",
+  "business_use_cases": [
+    "A freelance web developer builds quick, functional small-business websites on top of it and charges for the design and content work, not the framework.",
+    "A theme marketplace seller builds and sells premium templates built on top of the free framework."
+  ],
+  "money_ideas": [
+    { "idea": "Sell premium themes or templates built on top of the free framework", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Not really — this is mature, free infrastructure with essentially no new business opportunity left in the framework itself; any value is in services or templates built on top of it, which is already a crowded market.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

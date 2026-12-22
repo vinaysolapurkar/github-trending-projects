@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "sickn33",
+  "name": "agentic-awesome-skills",
+  "full_name": "sickn33/agentic-awesome-skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "language": "Python",
+  "stars_total": 53980,
+  "stars_today": 826,
+  "one_liner": "A giant searchable catalog of nearly 4,000 ready-made 'skill' files that teach AI coding assistants how to do specific tasks, plus a tool that helps the AI pick the right one automatically.",
+  "buyer": "An engineering manager who wants their team's AI coding tools to follow consistent, proven playbooks (code review, database migrations, etc.) instead of each developer reinventing prompts.",
+  "business_use_cases": [
+    "A dev agency standardizes every client project on a curated subset of these skills, marketing 'battle-tested AI workflows' as a quality differentiator.",
+    "A platform-engineering consultant audits a client's AI-assisted dev process and swaps ad-hoc prompting for curated skills from this catalog, billed as a one-time engagement.",
+    "A niche skill author builds and sells a private, specialized skill pack (e.g. fintech compliance review) distributed through this catalog's install mechanism."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a curated-skill-pack-plus-setup service to dev teams adopting AI coding assistants", "revenue_model": "one-off" },
+    { "idea": "Build and sell a premium or private skill pack for a specific niche, distributed through the catalog's install mechanism", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Package 5-10 of the best skills for one narrow use case (e.g. 'Shopify app development') into a bundle and sell setup help to small dev shops this weekend.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

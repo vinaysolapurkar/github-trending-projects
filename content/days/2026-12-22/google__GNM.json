@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "google",
+  "name": "GNM",
+  "full_name": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "language": "Python",
+  "stars_total": 7672,
+  "stars_today": 2300,
+  "one_liner": "Free, extremely detailed 3D models of human heads (and now bodies) that can be built from code or generated automatically from a single photo or video.",
+  "buyer": "A virtual try-on or avatar startup (eyewear, hats, skincare, AR filters) that needs realistic, controllable 3D heads without hiring a 3D modeling studio or buying expensive face-scanning rigs.",
+  "business_use_cases": [
+    "A glasses or hat e-commerce brand builds a 'see it on your face' web try-on tool, fitting the model to a customer's selfie video.",
+    "A game studio or indie VR developer uses the body model to quickly generate varied, realistic NPC or avatar bodies instead of manually sculpting each one.",
+    "A telehealth or fitness app estimates body-shape changes over time from a short phone video using the monocular fitting suite."
+  ],
+  "money_ideas": [
+    { "idea": "License a 'virtual try-on' widget to small e-commerce brands selling glasses, hats, jewelry, or makeup", "revenue_model": "subscription" },
+    { "idea": "Offer a 3D avatar-generation API for game/VR studios, charged per avatar generated", "revenue_model": "usage" }
+  ],
+  "steal_this": "Build a single-purpose 'try these glasses on your face' widget this weekend using the head-prediction suite on a selfie photo, and pitch it to an independent eyewear shop.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

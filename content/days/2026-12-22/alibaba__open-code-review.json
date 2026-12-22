@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "alibaba",
+  "name": "open-code-review",
+  "full_name": "alibaba/open-code-review",
+  "url": "https://github.com/alibaba/open-code-review",
+  "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+  "language": "Go",
+  "stars_total": 59817,
+  "stars_today": 55,
+  "one_liner": "An AI reviewer that reads your team's code changes and leaves precise, line-by-line comments catching bugs, security holes, and style issues — like a tireless senior engineer reviewing every pull request.",
+  "buyer": "A CTO at a 20-50 person engineering team who wants consistent, thorough code review but can't afford to have senior engineers review every single pull request.",
+  "business_use_cases": [
+    "A dev-tools consultancy offers 'AI code review setup' as a one-time engagement, wiring it into a client's CI pipeline and tuning the ruleset.",
+    "An outsourced dev shop uses it internally to guarantee a minimum review quality bar across many junior contractors, as a selling point to clients.",
+    "A security-focused agency re-badges it as part of an 'AI-assisted secure code audit' package for clients needing compliance evidence of code review."
+  ],
+  "money_ideas": [
+    { "idea": "Sell CI pipeline integration and custom ruleset setup as a one-time service to engineering teams", "revenue_model": "one-off" },
+    { "idea": "Offer a managed 'AI code review' subscription that includes hosting, tuning and monthly reports for teams who don't want to self-host", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer three local dev shops a free one-week trial wiring this into their CI pipeline, then convert to a $300/month managed service.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-22",
+  "owner": "Leonxlnx",
+  "name": "cinetic",
+  "full_name": "Leonxlnx/cinetic",
+  "url": "https://github.com/Leonxlnx/cinetic",
+  "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+  "language": "TypeScript",
+  "stars_total": 9813,
+  "stars_today": 1932,
+  "one_liner": "A skill that teaches an AI coding agent to write the script, animate the artwork, and edit a short cinematic launch video for your product — like hiring a motion-design studio, but your coding assistant directs it.",
+  "buyer": "A solo founder or small startup's marketing lead who needs a polished launch or demo video for a product release or fundraising pitch but can't afford a motion-design agency.",
+  "business_use_cases": [
+    "A startup founder generates a 30-60 second launch video for a new feature announcement instead of hiring a video agency, saving thousands of dollars and days of back-and-forth.",
+    "A marketing freelancer adds 'AI-directed launch films' as a new premium service line, delivering work that used to require a dedicated motion designer.",
+    "A YouTuber or course creator uses it to produce polished explainer intros and outros without learning traditional motion-graphics software."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'launch film' service to startups needing a product-announcement video, priced well below a traditional agency", "revenue_model": "one-off" },
+    { "idea": "Package it as part of a broader 'startup launch kit' subscription for early-stage founders", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Make a 20-second launch film for your own side project this weekend, post the before/after process online, and use it to land your first paying client for this exact service.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-22T12:20:00Z"
+}

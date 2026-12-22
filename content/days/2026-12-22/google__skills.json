@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-22",
+  "owner": "google",
+  "name": "skills",
+  "full_name": "google/skills",
+  "url": "https://github.com/google/skills",
+  "description": "Agent Skills for Google products and technologies",
+  "language": "Python",
+  "stars_total": 26529,
+  "stars_today": 109,
+  "one_liner": "A free, official pack of pre-written instruction files that teach AI coding assistants how to correctly use Google Cloud products, so the AI stops guessing and making mistakes.",
+  "buyer": "This is a free developer resource from Google, not something an outside business can resell — the closest real buyer is a cloud consultancy that wants its own AI tools to use Google Cloud correctly.",
+  "business_use_cases": [
+    "A Google Cloud consulting shop installs these skills into their internal AI coding agents so junior staff produce correct infrastructure code faster.",
+    "A platform-engineering team bundles these skills into their company's standard AI-agent setup to reduce Google Cloud misconfiguration incidents."
+  ],
+  "money_ideas": [
+    { "idea": "No direct resale — the value is faster internal delivery, marketed as 'AI-accelerated Google Cloud consulting,' not a product built on the skills themselves", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Not a product to build on — install it internally to speed up your own Google Cloud work, and if you run a cloud consultancy, use the speed-up as a selling point rather than something to charge for directly.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-22T12:20:00Z"
+}
