@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "google",
+  "name": "skills",
+  "full_name": "google/skills",
+  "url": "https://github.com/google/skills",
+  "description": "Agent Skills for Google products and technologies",
+  "language": "Python",
+  "stars_total": 26963,
+  "stars_today": 430,
+  "one_liner": "An official, free pack of instruction files that teaches AI coding assistants exactly how to use Google Cloud correctly, so the AI stops guessing and writing broken setup code.",
+  "buyer": "A cloud consultancy or freelance DevOps contractor who bills clients to set up Google Cloud infrastructure and wants their AI assistant to get it right the first time.",
+  "business_use_cases": [
+    "A Google Cloud consulting shop installs these skills across client projects so their AI-assisted setup work has fewer billable 'fix the AI's mistake' hours.",
+    "A bootcamp or course creator teaching cloud engineering bundles these skills into their curriculum so students' AI-assisted labs actually work.",
+    "An internal platform team at a mid-size company standardizes on these skills so every engineer's AI assistant provisions cloud resources the same correct way."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a paid 'Google Cloud AI-agent setup' package for small businesses migrating to GCP, using these skills as the foundation",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Build a subscription 'cloud skills maintenance' service that keeps a client's installed skills updated as Google Cloud APIs change",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Install the skills, point your AI assistant at a real client's half-finished GCP setup, and sell the cleanup as a half-day consulting gig.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "HKUDS",
+  "name": "Vibe-Trading",
+  "full_name": "HKUDS/Vibe-Trading",
+  "url": "https://github.com/HKUDS/Vibe-Trading",
+  "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+  "language": "Python",
+  "stars_total": 42826,
+  "stars_today": 744,
+  "one_liner": "An AI toolkit that researches stocks or crypto and can place trades on your behalf, acting like a junior trading analyst you give one command to set up — not financial advice, and real money is at risk.",
+  "buyer": "A retail trader or finance content creator who wants AI-assisted research and semi-automated trade execution without building it themselves.",
+  "business_use_cases": [
+    "A finance YouTuber/newsletter writer uses it to generate daily market research write-ups to publish under their brand.",
+    "A fintech educator builds a paid course teaching retail traders how to configure and safely limit an AI trading agent like this one.",
+    "A small prop-trading hobbyist group pools subscription fees to run and monitor a shared instance, splitting insights rather than letting any one member blindly trade."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Publish a paid newsletter of AI-generated market research produced with the tool, clearly labeled as AI-assisted, not advice",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Sell a 'safe setup' service — configuring risk limits and paper-trading mode for retail users scared to self-host it",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Run it in research-only (no live trading) mode for a week on a watchlist, publish the daily AI write-ups as a free Substack to build an audience before ever touching real money.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

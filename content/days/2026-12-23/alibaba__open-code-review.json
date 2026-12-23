@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "alibaba",
+  "name": "open-code-review",
+  "full_name": "alibaba/open-code-review",
+  "url": "https://github.com/alibaba/open-code-review",
+  "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+  "language": "Go",
+  "stars_total": 60209,
+  "stars_today": 419,
+  "one_liner": "An AI reviewer that reads a team's code changes and leaves precise, line-by-line comments catching bugs, security holes, and style issues — like a tireless senior engineer reviewing every pull request.",
+  "buyer": "An engineering manager at a mid-size software company who is bottlenecked on senior engineers' time for code review and wants to catch security bugs before merge.",
+  "business_use_cases": [
+    "A software agency bundles automated review into every client project as a quality-assurance line item, reducing the hours senior devs spend on manual review.",
+    "A fintech or healthtech company runs it in CI to catch SQL injection and XSS patterns automatically, reducing the findings from paid security audits.",
+    "A dev-tools reseller offers a hosted, managed version of it to companies that don't want to run their own LLM-backed review pipeline."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Host a managed SaaS version with per-seat pricing for companies who don't want to self-host the Go service and LLM wiring",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Sell a one-off 'review ruleset customization' service, tuning its built-in rules to a specific company's codebase and compliance needs",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Point it at your own (or a friend's) open-source repo's recent PRs, compare its findings to what a human reviewer caught, and use the comparison as a case study to pitch it to a small dev team.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

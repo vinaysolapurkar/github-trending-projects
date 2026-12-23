@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "NVIDIA",
+  "name": "garak",
+  "full_name": "NVIDIA/garak",
+  "url": "https://github.com/NVIDIA/garak",
+  "description": "the LLM vulnerability scanner",
+  "language": "Python",
+  "stars_total": 12737,
+  "stars_today": 508,
+  "one_liner": "A tool that automatically attacks an AI chatbot with hundreds of tricks — trying to make it leak data, say harmful things, or get hijacked — so you find the holes before a customer or attacker does.",
+  "buyer": "A startup CTO or AI product team about to ship a customer-facing chatbot who needs to prove to a client or compliance team that it's been tested for safety.",
+  "business_use_cases": [
+    "An AI security consultancy runs garak scans as a paid 'LLM safety audit' before a client launches a customer-facing chatbot, delivering a report of found weaknesses.",
+    "An enterprise AI vendor runs garak in CI on every model/prompt update, catching regressions in jailbreak resistance before they ship.",
+    "A compliance firm requires a garak-style scan report as part of underwriting coverage for companies deploying generative AI products."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a fixed-price 'LLM red-team report' service for startups launching AI chatbots, using garak as the engine",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Run garak scans continuously for clients and sell it as a subscription monitoring dashboard that flags new jailbreaks as they emerge",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Scan one public chatbot you control end to end, write up the findings as a case-study blog post, and use it as a portfolio piece to land your first paid LLM security audit.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

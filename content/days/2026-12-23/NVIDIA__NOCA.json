@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "NVIDIA",
+  "name": "NOCA",
+  "full_name": "NVIDIA/NOCA",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "language": "Python",
+  "stars_total": 10098,
+  "stars_today": 2976,
+  "one_liner": "A tool that lets you run many AI 'worker' agents that can click, type, and browse on separate computers to do tasks, while researchers record and review everything the agents do.",
+  "buyer": "An AI safety/security researcher or an enterprise AI-ops team evaluating whether computer-use agents are safe enough to deploy inside their company.",
+  "business_use_cases": [
+    "A security consultancy uses it to run controlled experiments showing a client exactly how an unsupervised computer-use agent could go wrong before the client deploys one internally.",
+    "An AI vendor building its own 'browser agent' product uses NOCA's approval-and-recording harness as the audit trail it needs to sell into regulated enterprises.",
+    "A university AI lab runs large batches of agents in parallel across VMs to benchmark different base models on real desktop tasks for a research paper."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'computer-use agent safety audit' service for companies about to roll out RPA/agent automation, using NOCA to generate evidence of what the agent actually did",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Resell managed, pre-configured VM fleets for teams who want to run NOCA experiments without building their own sandbox infrastructure",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "This is a research/safety toolkit, not a product; the realistic weekend move is reading the paper and the five-controls blog post, then documenting one specific risky agent behavior as proof for your own AI-safety consulting pitch.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

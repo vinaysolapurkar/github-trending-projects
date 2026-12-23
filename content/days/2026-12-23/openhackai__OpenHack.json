@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "openhackai",
+  "name": "OpenHack",
+  "full_name": "openhackai/OpenHack",
+  "url": "https://github.com/openhackai/OpenHack",
+  "description": "The #1 Open Source Pentest Harness",
+  "language": "TypeScript",
+  "stars_total": 5404,
+  "stars_today": 821,
+  "one_liner": "A local app that uses AI to both read through your code looking for security bugs and attack your live website (with permission) the way a hacker would, then hands you a working proof and a findings dashboard.",
+  "buyer": "A startup CTO or freelance security consultant who can't afford a full annual penetration test but needs continuous security checking between the expensive ones.",
+  "business_use_cases": [
+    "A solo security consultant runs OpenHack against multiple small-business clients' web apps, turning its findings into paid remediation reports.",
+    "A startup runs it in CI before every release so a security review happens on every deploy instead of once a year.",
+    "A bug bounty hunter uses it to pre-triage targets, focusing manual effort only on the confirmed findings it surfaces with proof of concept."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer 'continuous pentest as a service' to small SaaS companies, running OpenHack on a schedule and delivering a monthly findings report",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Sell one-off security assessment reports to startups preparing for a SOC 2 audit or enterprise sales deal",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Run it against a demo app you control this weekend, screenshot a real confirmed finding with its proof of concept, and use that as the opening case study on a one-page 'continuous security for startups' landing page.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

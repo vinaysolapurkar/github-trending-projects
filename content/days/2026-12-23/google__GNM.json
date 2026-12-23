@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "google",
+  "name": "GNM",
+  "full_name": "google/GNM",
+  "url": "https://github.com/google/GNM",
+  "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+  "language": "Python",
+  "stars_total": 8683,
+  "stars_today": 1059,
+  "one_liner": "Free, highly detailed 3D models of human heads and bodies that other software can use to build realistic virtual people, or figure out someone's head shape from a single photo.",
+  "buyer": "A game studio, VFX house, or virtual try-on company (glasses, hats, makeup, haircuts) that currently pays for expensive 3D scanning or a commercial parametric human model.",
+  "business_use_cases": [
+    "An eyewear or hat e-commerce brand builds a 'virtual try-on' feature that fits frames to a customer's actual head shape predicted from one selfie.",
+    "An indie game studio uses GNM Head/Body to generate varied, realistic NPC faces and bodies instead of hand-sculpting or licensing a paid model like MetaHuman.",
+    "A VFX or ad studio uses the monocular fitting suite to quickly turn a client's photo into an animatable 3D head for a personalized video ad."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Build a 'virtual try-on' SaaS widget for small e-commerce brands selling glasses, hats, or jewelry, charging per site install",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Offer a one-off 'turn your photo into a 3D avatar' service for creators making personalized merch or avatars",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build a single-page demo: upload a selfie, get back a 3D head model you can rotate, and pitch it to a local optician or hat shop as a try-before-you-buy tool.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

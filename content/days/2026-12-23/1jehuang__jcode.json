@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "1jehuang",
+  "name": "jcode",
+  "full_name": "1jehuang/jcode",
+  "url": "https://github.com/1jehuang/jcode",
+  "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+  "language": "Rust",
+  "stars_total": 23857,
+  "stars_today": 269,
+  "one_liner": "A faster, lighter alternative to tools like Claude Code for running many AI coding-agent sessions at once, using far less memory per session.",
+  "buyer": "An engineering lead running many parallel AI coding agents — such as an AI dev-automation company — who pays for server memory/CPU and wants more agents per machine.",
+  "business_use_cases": [
+    "An 'AI dev team as a service' startup uses its low memory footprint to run hundreds of parallel agent sessions per server, cutting infrastructure cost per client.",
+    "A CI/testing company offers automated bug triage at scale, running many lightweight agent sessions in parallel to investigate failing tests.",
+    "A dev-tools reseller bundles it with managed hosting and resells self-hosted AI coding agents to teams avoiding a big memory bill."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer managed, hosted infrastructure for teams wanting to run many agents cheaply, billed per session or per server",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "Build a higher-level product (bulk PR review, bulk codebase migration) on top of its cheap parallelism and sell it as a project service",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Dev infra tool for people already running agent fleets; the realistic move is benchmarking it against your current tool's memory use and switching if the savings hold, not a new consumer product.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

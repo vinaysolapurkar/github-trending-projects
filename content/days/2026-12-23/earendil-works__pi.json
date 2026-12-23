@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "earendil-works",
+  "name": "pi",
+  "full_name": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "language": "TypeScript",
+  "stars_total": 128780,
+  "stars_today": 534,
+  "one_liner": "A build-it-yourself AI coding assistant — like Claude Code or Cursor, but designed so any piece of it can be ripped out and replaced — for people who want their own custom AI dev tool.",
+  "buyer": "A dev-tools company or internal platform team that wants a coding agent tailored to their exact workflow instead of being locked into someone else's assistant.",
+  "business_use_cases": [
+    "A dev-tools startup forks it to ship a differentiated, branded coding assistant faster than building an agent harness from scratch.",
+    "An enterprise platform team builds an internal coding agent on top of it, wired into their own internal APIs and security policies.",
+    "A consultancy sells 'custom AI coding agent' builds to companies that want Claude-Code-like tooling but fully under their control."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'build your custom coding agent' consulting package for companies wanting an in-house assistant",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sell premium extensions/packages (specialized skills, integrations) distributed via npm for teams using Pi as their base",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Dev infrastructure for people already building agent products; the realistic move is forking it to add one missing feature and open-sourcing it to build credibility before selling custom builds.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "owner": "vitejs",
+  "name": "vite",
+  "full_name": "vitejs/vite",
+  "url": "https://github.com/vitejs/vite",
+  "description": "Next generation frontend tooling. It's fast!",
+  "language": "TypeScript",
+  "stars_total": 84922,
+  "stars_today": 291,
+  "one_liner": "The behind-the-scenes tool that makes modern websites' code start up instantly and update live as you type — free, foundational plumbing used by millions of developers rather than a product itself.",
+  "buyer": "No real new buyer here — it's free, universal developer infrastructure; nobody pays for Vite itself.",
+  "business_use_cases": [
+    "A web agency relies on it to develop client sites faster, passing the speed on as lower delivery time rather than charging for the tool.",
+    "A SaaS boilerplate seller builds and sells starter kits pre-configured with Vite plus other tooling.",
+    "A hosting platform optimizes its build pipeline around Vite to offer faster deploys as a selling point."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a premium starter-kit/boilerplate built on top of Vite for a specific niche (e.g. SaaS dashboards)",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "There's no new business in Vite itself; the only realistic weekend angle is packaging a niche starter template on top of it and selling that template, not the tool.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

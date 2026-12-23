@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "owner": "sickn33",
+  "name": "agentic-awesome-skills",
+  "full_name": "sickn33/agentic-awesome-skills",
+  "url": "https://github.com/sickn33/agentic-awesome-skills",
+  "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+  "language": "Python",
+  "stars_total": 54513,
+  "stars_today": 539,
+  "one_liner": "A giant, searchable catalog of nearly 4,000 ready-made instruction files that teach AI coding assistants how to do specific jobs, plus a tool that helps the AI pick the right one on its own.",
+  "buyer": "Honestly, mostly other developers browsing a free directory — there isn't a clear paying business buyer here, just a convenience list.",
+  "business_use_cases": [
+    "A developer-tools newsletter curates and republishes 'best of' picks from this catalog, monetizing via sponsorships rather than the list itself.",
+    "An AI consultancy uses it as a free starting point to assemble a custom skill pack for a client, then charges for the customization work, not the list.",
+    "A bootcamp references it as free supplementary material in a paid course on AI-assisted development."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Curate and resell a vetted, maintained 'top 50' subset of this catalog for teams who don't want to sift through thousands of entries",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Skip building a product around the list itself; at most, write a short 'best skills for X' guide and use it as lead-gen content for a paid AI-consulting service.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

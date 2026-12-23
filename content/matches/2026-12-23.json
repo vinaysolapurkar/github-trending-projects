@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-23",
+  "matches": [
+    { "problem_id": "p001", "repo": "heygen-com/hyperframes", "why": "It turns a text description or raw footage into an editable video project where asking for 'a bigger title' or 'a faster cut' changes only that part, which is close to a direct fix for repetitive social-video editing.", "confidence": "high" },
+    { "problem_id": "p002", "repo": null, "why": "Nothing trending recently does product photography; today's and recent tools are video, code, or security focused, not still-image product shoots." },
+    { "problem_id": "p003", "repo": "affaan-m/ECC", "why": "It specifically adds persistent memory and learned habits to AI coding assistants so they stop forgetting a project between sessions, which is exactly this problem.", "confidence": "high" },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "A widely-used pack of habits that makes AI coding assistants ask clarifying questions and write less bloated code, directly addressing over-engineered AI output.", "confidence": "high" },
+    { "problem_id": "p005", "repo": null, "why": "No recent trending repo targets personal PDF/research-article organization; the closest tools are code or meeting-notes focused, not document libraries." },
+    { "problem_id": "p006", "repo": null, "why": "Nothing recent generates explainer visuals from news text without existing footage; today's video tools (Cinetic, hyperframes) are built for product launches, not news explainers." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics-specific tool trended today or in the last few days; today's scrape skews toward coding agents, security, and media generation." },
+    { "problem_id": "p008", "repo": "antirez/ds4", "why": "It runs a capable chatbot entirely on your own Mac or PC with no cloud connection, which solves the 'no data leaves the building' requirement even though it isn't law-firm specific.", "confidence": "medium" },
+    { "problem_id": "p009", "repo": "debpalash/VoiceStudio", "why": "It narrates text and dubs/narrates content in hundreds of languages on your own machine, which covers turning written posts into narrated video voiceovers.", "confidence": "medium" },
+    { "problem_id": "p010", "repo": "fastrepl/anarlog", "why": "It's a local-first, self-owned note app that keeps everything in a local SQLite file with no cloud account required, which is a near-exact fit for wanting a private alternative to cloud note apps.", "confidence": "high" },
+    { "problem_id": "p011", "repo": null, "why": "No codebase-mapping or architecture-diagram tool trended in the last week; the closest matches in our archive are from months ago, which is too stale to call a genuine 'today' match." },
+    { "problem_id": "p012", "repo": "jamwithai/production-agentic-rag-course", "why": "It's a hands-on course that walks a beginner through building a real production-grade AI product end to end, which is a direct answer to not knowing where to start.", "confidence": "high" },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant or retail inventory tool has trended recently; today's and the surrounding days' lists are dominated by AI coding, security, and media-generation tools." }
+  ]
+}

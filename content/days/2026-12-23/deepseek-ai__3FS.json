@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "deepseek-ai",
+  "name": "3FS",
+  "full_name": "deepseek-ai/3FS",
+  "url": "https://github.com/deepseek-ai/3FS",
+  "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+  "language": "C++",
+  "stars_total": 12388,
+  "stars_today": 494,
+  "one_liner": "A super-fast shared storage system that lets hundreds of computers read and write data together quickly enough to keep expensive AI training chips busy instead of waiting around.",
+  "buyer": "An infrastructure engineer at a GPU cloud provider or an AI lab who is losing money because expensive GPUs sit idle waiting on slow storage.",
+  "business_use_cases": [
+    "A GPU cloud provider offers 3FS-backed storage as a premium tier, charging more because customers' training jobs finish faster.",
+    "An AI inference company uses 3FS's KVCache client to serve more concurrent chatbot users per GPU by sharing cached context across machines instead of recomputing it.",
+    "A systems consultancy sells 'AI infrastructure audits' to AI startups, using 3FS to fix storage bottlenecks that are quietly wasting GPU spend."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer managed, pre-tuned 3FS clusters as a hosted add-on for GPU cloud customers, billed by storage throughput",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "Sell a one-time 'storage bottleneck audit + migration' engagement to AI infra teams burning GPU budget on I/O waits",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is deep infrastructure plumbing for people already running GPU clusters; the realistic move is benchmarking it against your current storage layer on one training job and quantifying the GPU-hours saved, not a new consumer product.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

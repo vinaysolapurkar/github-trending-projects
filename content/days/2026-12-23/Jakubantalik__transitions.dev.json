@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "Jakubantalik",
+  "name": "transitions.dev",
+  "full_name": "Jakubantalik/transitions.dev",
+  "url": "https://github.com/Jakubantalik/transitions.dev",
+  "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+  "language": "HTML",
+  "stars_total": 7701,
+  "stars_today": 495,
+  "one_liner": "A library of 43+ ready-made, copy-paste animation effects — buttons that pop, modals that slide, menus that open smoothly — plus an AI skill that applies them for you.",
+  "buyer": "A freelance front-end developer or small agency who wants their client sites to feel polished without hand-tuning CSS transitions from scratch each time.",
+  "business_use_cases": [
+    "A freelancer adds 'micro-interactions' as a line item on every project quote, using these snippets to deliver it in minutes instead of hours.",
+    "A no-code website builder plugin wraps these transitions into a one-click 'add polish' feature for its users.",
+    "An agency standardizes its design system on these transitions so every client site has consistent, accessible motion (including reduced-motion support) by default."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell an expanded 'pro' transitions pack with more complex effects beyond the free 43, as a one-time purchase for freelancers",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Bundle it as a paid Figma-to-code plugin that auto-applies matching transitions to designer handoffs",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Add two or three of these transitions to an existing client or portfolio site this weekend and use the visible before/after polish to justify a higher rate on your next freelance quote.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

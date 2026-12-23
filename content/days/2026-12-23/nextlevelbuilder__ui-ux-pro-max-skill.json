@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "nextlevelbuilder",
+  "name": "ui-ux-pro-max-skill",
+  "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "language": "Python",
+  "stars_total": 167936,
+  "stars_today": 1255,
+  "one_liner": "A skill that gives AI coding agents real design judgment — 194 rules and 80 searchable styles — so the websites and apps they build look professionally designed instead of generic 'AI slop.'",
+  "buyer": "A solo indie developer or 'vibe coder' who can build functional software with AI but has no design training and ships ugly interfaces.",
+  "business_use_cases": [
+    "An indie SaaS founder installs it so their AI-built product looks investor-ready without hiring a designer.",
+    "A no-code agency uses it to upgrade the visual polish of client deliverables built quickly with AI coding tools.",
+    "A bootcamp bundles it into a 'ship your first SaaS' curriculum so students' final projects look credible in demo day pitches."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a paid 'design pass' service for indie founders — run their AI-built app through this skill and hand back a polished version",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Build a subscription design-review bot that re-checks a growing codebase against the 194 rules on every release",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Take your ugliest existing side-project UI, run it through this skill this weekend, and post the before/after as a thread — it's a cheap, visual way to demonstrate the design-pass service above.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

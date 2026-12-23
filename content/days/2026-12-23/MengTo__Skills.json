@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "MengTo",
+  "name": "Skills",
+  "full_name": "MengTo/Skills",
+  "url": "https://github.com/MengTo/Skills",
+  "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+  "language": "HTML",
+  "stars_total": 13413,
+  "stars_today": 571,
+  "one_liner": "A free set of recipes that teach AI coding assistants how to recreate specific flashy website effects — animated illustrations, hover reveals, cursor-following 3D objects — pulled from a design teacher's own course landing pages.",
+  "buyer": "A solo freelance web designer or small agency who wants to offer eye-catching, animated landing pages without hiring a motion designer.",
+  "business_use_cases": [
+    "A freelance designer adds 'cinematic landing page' as a premium package, using these skills to produce effects that previously took a specialist days.",
+    "A course creator bundles the skills into a paid course teaching clients to build their own flashy marketing sites with AI help.",
+    "A startup's solo founder uses the skills to make their product landing page feel expensive without budget for an agency."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a flat-rate 'make my landing page feel premium' service for indie founders, using these skills as the technique library",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sell a paid add-on pack of extra effects beyond the free set, for designers who want more variety",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Pick your weakest personal or client landing page section this weekend, apply two or three of these skills to it, and use the before/after as portfolio proof for premium pricing.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

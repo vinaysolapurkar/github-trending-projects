@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-23-001",
+  "date": "2026-12-23",
+  "repo_a": "Leonxlnx/cinetic",
+  "repo_b": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "title": "Launch Studio in a Box",
+  "pitch": "Chain two AI-coding-agent skills that both trended today into one service: feed the same product brief first to ui-ux-pro-max-skill, which has an agent build a professionally designed landing page or app UI using its 194 design rules and 80 styles, then feed that finished page straight to Cinetic, which scripts, animates, and renders a matching cinematic launch video with music, straight from the code. A solo founder walks away with a polished site and a launch-day video in one sitting, for the price of one agent session instead of hiring a designer and a motion-design studio separately. Sell it as a flat-rate 'Launch Studio in a Box' package to indie SaaS founders and small agencies prepping a Product Hunt or X launch, who usually skip the video because it's the expensive part.",
+  "why_now": "Both repos are trending for the first time today as pure agent skills rather than finished products, so there's no existing tool that chains them; being first to productize the combo, while both are still fresh and under-the-radar, is the whole opportunity."
+}

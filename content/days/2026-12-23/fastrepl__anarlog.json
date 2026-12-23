@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-23",
+  "owner": "fastrepl",
+  "name": "anarlog",
+  "full_name": "fastrepl/anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "language": "Rust",
+  "stars_total": 13543,
+  "stars_today": 648,
+  "one_liner": "A private, AI-powered meeting notepad that transcribes and summarizes your calls entirely on your own computer, with no bot joining the meeting and no audio leaving your machine.",
+  "buyer": "A lawyer, therapist, consultant, or any professional bound by confidentiality who can't risk client conversations going through a cloud meeting-notes vendor.",
+  "business_use_cases": [
+    "A small law firm adopts it firm-wide so client consultations get AI summaries without violating privilege or sending audio to a third party.",
+    "A therapy or healthcare practice uses it to keep session notes AI-assisted but fully HIPAA-safe by never leaving the local machine.",
+    "A boutique consulting firm standardizes on it for client meetings, using the local SQLite notes as a searchable private knowledge base over time."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'privacy-safe meeting notes setup' service for law firms and healthcare practices — install, configure BYOK, train staff",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Build and sell a template pack of note-taking structures (deposition prep, therapy SOAP notes) on top of the open-source app",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Install it this weekend for your own client calls, and if it works, pitch the exact same setup to one local law or therapy practice as a 'private AI notes' service.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

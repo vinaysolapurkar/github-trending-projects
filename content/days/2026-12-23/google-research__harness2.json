@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "owner": "google-research",
+  "name": "harness2",
+  "full_name": "google-research/harness2",
+  "url": "https://github.com/google-research/harness2",
+  "description": "",
+  "language": "Python",
+  "stars_total": 32784,
+  "stars_today": 839,
+  "one_liner": "A research framework that lets an AI agent automatically rewrite its own instructions and tools between tasks to get better at them over time, without retraining the underlying model.",
+  "buyer": "An AI research lab or an agent-infrastructure startup trying to squeeze more performance out of an existing model without an expensive fine-tuning run.",
+  "business_use_cases": [
+    "An agent-tooling startup licenses the recursive harnessing technique to improve its product's task success rate and markets the improved benchmark scores.",
+    "A university AI lab uses it as a base for publishing follow-up research, building academic reputation that attracts grants or consulting work.",
+    "An enterprise AI team self-hosts it to automatically tune their internal coding or support agent's prompts/tools on their own task distribution."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a paid 'agent harness optimization' consulting engagement for companies whose in-house agent underperforms on their specific tasks",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is pure research infrastructure for people who already run agent benchmarks; the realistic weekend project is reproducing one benchmark number from the paper, not a shippable product.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-23T12:10:00Z"
+}

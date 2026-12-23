@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "owner": "hacksider",
+  "name": "Deep-Live-Cam",
+  "full_name": "hacksider/Deep-Live-Cam",
+  "url": "https://github.com/hacksider/Deep-Live-Cam",
+  "description": "real time face swap and one-click video deepfake with only a single image",
+  "language": "Python",
+  "stars_total": 101162,
+  "stars_today": 858,
+  "one_liner": "Software that swaps anyone's face onto a live webcam feed or a video in real time from just one photo — the same technology behind viral deepfakes, packaged as a one-click app.",
+  "buyer": "A streamer or indie VFX hobbyist wanting fun face-filter content — but be clear-eyed that the realistic commercial path here is narrow and the misuse risk is real.",
+  "business_use_cases": [
+    "A streaming entertainer uses it for novelty face-swap segments or character cosplay streams, monetized through existing platform tips/subs.",
+    "An indie filmmaker uses it for a cheap visual-effects gag shot instead of hiring a VFX artist, saving a small production budget.",
+    "An ad agency experiments with it for consented, clearly labeled parody or 'what if' marketing content."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer paid 'fun face-swap clip' commissions for streamers/creators, always with explicit consent and labeling",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Honestly: the legitimate weekend project here is small (a labeled novelty clip for your own content), and the built-in content filters exist because the bigger 'opportunity' is the deepfake misuse case, which is not one to build a business on.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-23T12:10:00Z"
+}
