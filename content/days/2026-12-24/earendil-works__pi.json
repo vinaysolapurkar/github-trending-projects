@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "earendil-works",
+  "name": "pi",
+  "full_name": "earendil-works/pi",
+  "url": "https://github.com/earendil-works/pi",
+  "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+  "language": "TypeScript",
+  "stars_total": 129179,
+  "stars_today": 424,
+  "one_liner": "A build-your-own-coding-assistant kit: the raw engine behind tools like Claude Code or Cursor, which developers can customize instead of using an off-the-shelf one.",
+  "buyer": "A technical founder or dev-tools company that wants to ship their own branded AI coding assistant instead of reselling someone else's.",
+  "business_use_cases": [
+    "A dev-tools startup forks Pi to build a niche coding agent for a specific language or framework community and sells it under their own brand.",
+    "An internal platform team at a software company customizes Pi with company-specific extensions and skills to give every engineer a standardized in-house AI assistant.",
+    "A chat-automation company uses Pi's agent-core and chat integration (pi-chat) to build Slack-based coding bots for client teams."
+  ],
+  "money_ideas": [
+    { "idea": "Build and sell a hosted, managed version of a customized Pi-based coding agent for teams that don't want to self-host", "revenue_model": "subscription" },
+    { "idea": "Sell premium Pi 'packages' (extensions, themes, workflow templates) on top of the free open-source core", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is pure developer infrastructure, not a weekend consumer project; realistically, the fastest thing to ship is a tiny branded CLI wrapper around Pi for one narrow use case (e.g. a docs-writing agent) to test demand before building further.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

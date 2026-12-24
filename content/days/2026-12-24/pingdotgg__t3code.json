@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "pingdotgg",
+  "name": "t3code",
+  "full_name": "pingdotgg/t3code",
+  "url": "https://github.com/pingdotgg/t3code",
+  "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+  "language": "TypeScript",
+  "stars_total": 110349,
+  "stars_today": 1050,
+  "one_liner": "An app that lets a developer start a coding task on their laptop, then approve or adjust it later from their phone, so AI coding work keeps moving even when they're away from their desk.",
+  "buyer": "A freelance or indie developer juggling multiple client projects who needs to approve AI-agent actions throughout the day without being tied to one machine.",
+  "business_use_cases": [
+    "A freelance developer runs client projects as separate threads and approves agent actions from their phone between meetings, increasing billable throughput.",
+    "A small dev team runs agents on a shared remote machine via T3 Connect so junior staff without powerful laptops can still drive serious coding agents.",
+    "An agency offers 'AI pair programming on the go' as a selling point to clients, showing live progress updates from any device."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a managed remote-access setup service for teams wanting T3 Code wired into their infrastructure", "revenue_model": "one-off" },
+    { "idea": "Build a value-added commercial fork with team features (the MIT license explicitly allows forking under new branding)", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Set it up this weekend connecting your phone to your existing Claude Code or Codex subscription, then demo 'approve a PR from my phone' to a client as a reason to trust faster AI-assisted delivery.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

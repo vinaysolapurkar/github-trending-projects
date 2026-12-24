@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "google",
+  "name": "skills",
+  "full_name": "google/skills",
+  "url": "https://github.com/google/skills",
+  "description": "Agent Skills for Google products and technologies",
+  "language": "Python",
+  "stars_total": 27228,
+  "stars_today": 265,
+  "one_liner": "A library of instruction packs that teach an AI assistant how to correctly set up and manage Google Cloud services, so you don't need a trained cloud engineer for every task.",
+  "buyer": "A startup CTO or solo developer who needs to use Google Cloud (auth, deployment, AI infra) correctly but can't afford a dedicated cloud engineer.",
+  "business_use_cases": [
+    "A small dev shop uses the onboarding and auth skills to set up Google Cloud projects correctly for new clients without a cloud specialist on staff.",
+    "A consultant offers 'Google Cloud AI agent setup' as a service, using the deploy-agents and RAG skills to wire up client chatbots quickly.",
+    "An internal platform team installs the troubleshooting skills so junior engineers can self-serve common GCP problems instead of escalating."
+  ],
+  "money_ideas": [
+    { "idea": "Offer fixed-price 'Google Cloud setup in a day' packages for startups, using these skills to move fast and reliably", "revenue_model": "one-off" },
+    { "idea": "Build a retainer-based GCP ops support service for small teams, powered by the troubleshooting skill", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Pick the 'foundation builder' and 'onboarding' skills, run them against a dummy project this weekend, and package the output as a lead-magnet checklist for a 'GCP setup' freelance offer.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

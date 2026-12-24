@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "BerriAI",
+  "name": "litellm",
+  "full_name": "BerriAI/litellm",
+  "url": "https://github.com/BerriAI/litellm",
+  "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+  "language": "Python",
+  "stars_total": 65665,
+  "stars_today": 80,
+  "one_liner": "Plumbing that lets a company's app talk to any AI model provider (OpenAI, Anthropic, Google, etc.) through one simple connection, with built-in cost tracking so nobody gets a surprise bill.",
+  "buyer": "An engineering lead at a company building AI features who needs to control and track spending across multiple AI providers and switch models without rewriting code.",
+  "business_use_cases": [
+    "A startup routes all its AI feature traffic through it to track exact per-customer AI costs and set spending limits before they go over budget.",
+    "An AI consultancy deploys it for clients so the client isn't locked into one AI vendor and can switch providers for price or performance without code changes.",
+    "A platform team adds load balancing across multiple API keys/providers to avoid rate-limit outages during traffic spikes."
+  ],
+  "money_ideas": [
+    { "idea": "Offer managed hosting and setup of the AI Gateway for companies that don't want to run infrastructure themselves", "revenue_model": "subscription" },
+    { "idea": "Sell cost-optimization consulting: audit a client's AI spend and reconfigure routing/guardrails to cut it", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is infrastructure, not a consumer weekend project; the realistic move is deploying it for one existing client's AI feature this weekend and presenting a 'here's how much we just saved you' cost report as a sales hook.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "kalil0321",
+  "name": "reverse-api-engineer",
+  "full_name": "kalil0321/reverse-api-engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "language": "Python",
+  "stars_total": 9286,
+  "stars_today": 851,
+  "one_liner": "A tool that watches you browse a website and automatically writes code that can pull the same data the website shows, without needing the site to officially offer an API.",
+  "buyer": "A data-driven small business owner (e.g. a reseller tracking competitor prices) who needs structured data from a site that has no public API, but can't afford a data engineer.",
+  "business_use_cases": [
+    "An e-commerce seller builds a price-tracking client against competitor sites that have no public API, to automate repricing.",
+    "A real estate agent generates a client that pulls new listings from a local MLS-style site into their own CRM automatically.",
+    "A recruiter builds a client that scrapes a careers page's job board (as shown in the README's Apple jobs example) to feed a personal job-alert tool for clients."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'custom data feed' service: clients name a website, you deliver a working API client plus a small dashboard", "revenue_model": "one-off" },
+    { "idea": "Run it as a hosted scraping-to-API subscription for a specific vertical (e.g. real estate listings, job boards)", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Pick one website a local business cares about (a competitor's price list or a permit/listings site), generate a typed client this weekend, and wrap it in a simple email-alert script as a paid micro-tool.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

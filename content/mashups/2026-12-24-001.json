@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-24-001",
+  "date": "2026-12-24",
+  "repo_a": "kalil0321/reverse-api-engineer",
+  "repo_b": "fastrepl/anarlog",
+  "title": "The Private Client-Intel Notepad",
+  "pitch": "Pair anarlog's local-first, bot-free meeting notes with reverse-api-engineer's ability to turn any website into a typed data feed. Build a desktop app for consultants and agencies: it takes private meeting notes exactly like anarlog, but before each client call it auto-refreshes a one-page 'client dossier' built from typed API clients scraped from the client's own site, their competitors' pricing pages, and their recent news, so the consultant walks in prepped without ever sending a scrap of client data to a third-party cloud service. Sell it to boutique consultancies and account managers who need up-to-date intel but are contractually barred from using cloud meeting bots.",
+  "why_now": "Privacy-first local AI tools are trending hard today (anarlog, sandbox-runtime, Monty all on the list), while reverse-api-engineer shows browser-driven scraping-to-API generation is now trivial to automate — combining the two turns 'private notes' into 'private notes plus living competitive intelligence' with no added cloud exposure."
+}

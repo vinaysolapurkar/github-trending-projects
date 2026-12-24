@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "f",
+  "name": "prompts.chat",
+  "full_name": "f/prompts.chat",
+  "url": "https://github.com/f/prompts.chat",
+  "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
+  "language": "MDX",
+  "stars_total": 180772,
+  "stars_today": 146,
+  "one_liner": "A huge free library of ready-made prompts and AI 'bots' that anyone can copy-paste into ChatGPT, Claude or similar tools to get better results faster.",
+  "buyer": "Honestly, mostly hobbyists and curious beginners; the closest real buyer is a company wanting a private, self-hosted version so employees share prompts without leaking them publicly.",
+  "business_use_cases": [
+    "A company self-hosts the platform internally so employees can share and reuse effective prompts without exposing them on the public internet.",
+    "A course creator uses the 'book of prompting' content as free curriculum material to funnel readers toward a paid prompting course.",
+    "A bot marketplace operator lists their automation bots on the 'Bots' directory for visibility, driving installs of their own paid product."
+  ],
+  "money_ideas": [
+    { "idea": "Sell the companion 'Art of Prompting' book/course to the audience this project already attracts", "revenue_model": "one-off" },
+    { "idea": "Offer paid self-hosting/setup support for enterprises who want a private internal prompt library", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Be honest: this is mostly a content/community project with limited direct monetization for a copycat. The fastest legitimate weekend move is curating a smaller, niche prompt pack (e.g. 'prompts for restaurant owners') and selling it as a $9 download.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

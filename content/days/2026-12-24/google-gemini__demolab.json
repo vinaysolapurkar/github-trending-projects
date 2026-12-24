@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "google-gemini",
+  "name": "demolab",
+  "full_name": "google-gemini/demolab",
+  "url": "https://github.com/google-gemini/demolab",
+  "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+  "language": "JavaScript",
+  "stars_total": 8937,
+  "stars_today": 550,
+  "one_liner": "A free pack of 'recipes' that teach an AI coding assistant how to research topics, design nice-looking websites, and build animated image-based storytelling pages, the same way Google's own demo team does.",
+  "buyer": "A marketing agency or in-house content team that needs polished interactive web pages and research reports fast, without hiring a web designer or research analyst.",
+  "business_use_cases": [
+    "A marketing agency uses the frontend-design skill to spin up polished landing pages for small-business clients in hours instead of days.",
+    "A content studio uses the parallax storytelling skill to build scroll-driven brand story pages for product launches.",
+    "A market research freelancer uses the deep-research skill to produce cited, multi-source reports for clients faster than manual research."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'rapid landing page' service built on the frontend-design skill for small businesses", "revenue_model": "one-off" },
+    { "idea": "Sell a research-report-as-a-service subscription using the deep-research skill for analysts/consultants", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Use the gemini-frontend-design skill this weekend to rebuild one existing client landing page and show the before/after as a sales pitch for a 'website refresh' package.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

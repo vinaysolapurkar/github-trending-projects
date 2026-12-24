@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "anthropics",
+  "name": "skills",
+  "full_name": "anthropics/skills",
+  "url": "https://github.com/anthropics/skills",
+  "description": "Public repository for Agent Skills",
+  "language": "Python",
+  "stars_total": 211518,
+  "stars_today": 417,
+  "one_liner": "A free toolbox of pre-made 'instruction packs' that teach Claude how to do specific jobs well, like writing branded documents or testing websites, without you writing custom prompts each time.",
+  "buyer": "A small business owner or solo operator who uses Claude for work and wants it to reliably follow their company's specific formats and workflows.",
+  "business_use_cases": [
+    "A branding/communications freelancer builds a custom skill matching a client's brand guidelines, so every document Claude produces for that client is on-brand automatically.",
+    "A QA consultant uses the web-app testing skill patterns to offer automated testing setup services to small software teams.",
+    "An ops consultant packages a custom 'skill' for a client's repetitive business workflow (e.g. invoice formatting) and sells it as a one-time automation setup."
+  ],
+  "money_ideas": [
+    { "idea": "Build and sell custom Claude Skills tailored to a specific industry's workflow (e.g. real estate listing descriptions)", "revenue_model": "one-off" },
+    { "idea": "Offer a 'Skills audit and setup' retainer service helping businesses adopt Claude Skills effectively", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Pick one repetitive task you do for a client or your own business, write a custom Skill for it this weekend using the template in this repo, and sell the finished skill as a $50-200 one-off deliverable.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

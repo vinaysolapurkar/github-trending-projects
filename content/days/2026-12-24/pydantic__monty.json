@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "pydantic",
+  "name": "monty",
+  "full_name": "pydantic/monty",
+  "url": "https://github.com/pydantic/monty",
+  "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+  "language": "Rust",
+  "stars_total": 9735,
+  "stars_today": 124,
+  "one_liner": "A fast, locked-down mini computer where code that an AI just wrote can be run safely and instantly, without that code being able to touch your real files, network, or system.",
+  "buyer": "A developer building an AI product that lets users or an AI model run generated code (e.g. a data-analysis chatbot) and needs it to be fast and safe.",
+  "business_use_cases": [
+    "An AI analytics SaaS uses it to let an AI agent run user-requested calculations on the fly, safely, without spinning up a slow Docker container per request.",
+    "A coding-tutor app runs AI-generated grading/code-checking logic against student submissions in a safe, instant sandbox.",
+    "An agent-framework vendor adopts it as the execution layer for their 'Code Mode' feature, as already done by Pydantic AI itself."
+  ],
+  "money_ideas": [
+    { "idea": "Use the hosted Agent Sandboxes (Pydantic Logfire) tier and resell it bundled inside a client's AI product as managed infrastructure", "revenue_model": "usage" },
+    { "idea": "Offer integration consulting to replace a client's slow container-based sandbox with Monty for latency-sensitive AI features", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is deep developer infrastructure, not a weekend consumer project; the realistic move is swapping Monty into one existing AI side-project that currently runs generated code slowly, and using the latency improvement as a case study.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

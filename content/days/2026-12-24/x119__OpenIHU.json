@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "x119",
+  "name": "OpenIHU",
+  "full_name": "x119/OpenIHU",
+  "url": "https://github.com/x119/OpenIHU",
+  "description": "Take control of your Volvo.",
+  "language": "Python",
+  "stars_total": 170,
+  "stars_today": 37,
+  "one_liner": "A community-built toolkit that restores or adds apps (like full-screen CarPlay) to older Volvo cars' touchscreen systems, after Volvo shut down the official ones.",
+  "buyer": "A Volvo owner (with an older SPA/CMA platform car) who is frustrated that official apps like Weather or Local Search stopped working and wants their car's screen to be useful again.",
+  "business_use_cases": [
+    "An independent car electronics shop offers a paid 'unlock full-screen CarPlay' installation service for Volvo owners using these patch scripts.",
+    "A hobbyist developer builds and sells a small replacement app (e.g. a weather or navigation app) for the Sensus platform to fellow Volvo owners.",
+    "A car customization YouTuber/creator builds content and a tip-jar/Patreon around documenting and improving these mods for the Volvo enthusiast community."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid installation services at car meets or via mail-in service for the CarPlay fullscreen patch", "revenue_model": "one-off" },
+    { "idea": "Sell access to a maintained, easier-to-install build of community apps as the official project explicitly disallows selling the open scripts themselves commercially under its name", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Be honest: this is a narrow hobbyist niche (one car brand, specific older models) with real legal caveats (the project says modifying firmware is risky and it is non-commercial). A real weekend project is limited to offering a careful, disclosed install service to local Volvo owner groups, not a scalable product.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

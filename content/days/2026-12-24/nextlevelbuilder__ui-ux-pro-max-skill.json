@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "nextlevelbuilder",
+  "name": "ui-ux-pro-max-skill",
+  "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "language": "Python",
+  "stars_total": 169163,
+  "stars_today": 1267,
+  "one_liner": "A cheat-sheet that an AI coding assistant reads before building a website or app, so the result looks like a professionally designed product instead of a generic template.",
+  "buyer": "A solo founder or freelance developer who can code but has no design taste, and is tired of their AI-built app looking like a bootstrap demo.",
+  "business_use_cases": [
+    "A freelance dev installs it so every client site they ship with an AI assistant gets a 'designed' look without hiring a designer, letting them charge a design markup.",
+    "An agency standardizes on it across all AI-assisted client projects so output style stays consistent no matter which junior developer runs the agent.",
+    "A no-code/AI-app bootcamp recommends it to students so their portfolio projects look presentable to employers."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a paid 'premium design pack' with extra industry-specific design systems beyond the free skill", "revenue_model": "one-off" },
+    { "idea": "Sell a companion CLI/SaaS that applies the skill's design systems automatically to an existing codebase", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Install the skill, point it at three different fake client briefs (spa, SaaS, restaurant) and screenshot the generated design systems as a portfolio piece to sell 'AI-assisted rapid design' freelance gigs this weekend.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

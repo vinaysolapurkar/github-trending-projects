@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "NVIDIA",
+  "name": "NOCA",
+  "full_name": "NVIDIA/NOCA",
+  "url": "https://github.com/NVIDIA/NOCA",
+  "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+  "language": "Python",
+  "stars_total": 11702,
+  "stars_today": 1654,
+  "one_liner": "A research toolkit that lets you run many AI 'robot workers' that click, type, and browse on separate virtual computers, while recording exactly what each one did for later review.",
+  "buyer": "An AI safety researcher or enterprise AI-risk team deciding whether it's safe to let an AI agent loose on real company computers.",
+  "business_use_cases": [
+    "A security consultancy runs controlled experiments showing a client exactly how an unsupervised computer-use agent could misbehave before they roll one out internally.",
+    "An AI vendor building a 'browser agent' product uses NOCA's approval-and-recording trail as evidence to sell into regulated enterprises.",
+    "A university AI lab benchmarks different models on real desktop tasks across many VMs in parallel for a research paper."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'computer-use agent safety audit' service for companies about to deploy agent automation, using NOCA's logs as proof", "revenue_model": "one-off" },
+    { "idea": "Resell managed, pre-configured VM fleets so teams can run NOCA experiments without building their own sandbox infrastructure", "revenue_model": "usage" }
+  ],
+  "steal_this": "This is a research/safety toolkit, not a product for non-developers; the realistic weekend move is documenting one specific risky agent behavior with it as proof for an AI-safety consulting pitch.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

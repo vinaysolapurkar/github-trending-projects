@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "stablyai",
+  "name": "orca",
+  "full_name": "stablyai/orca",
+  "url": "https://github.com/stablyai/orca",
+  "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+  "language": "TypeScript",
+  "stars_total": 209697,
+  "stars_today": 3007,
+  "one_liner": "An app that lets a developer manage several AI coding assistants from their phone or laptop, so they can approve a fix or kick off a task on the go instead of being chained to their desk.",
+  "buyer": "A busy engineering manager or solo developer who wants to keep multiple AI coding tasks moving throughout the day without constantly sitting at a computer.",
+  "business_use_cases": [
+    "A dev team installs the Slack/Linear bot feature so anyone can ask 'fix this bug' from chat and get a tested pull request back without opening an IDE.",
+    "A freelance developer runs several client projects as parallel 'bots', reviewing and approving diffs from their phone between meetings.",
+    "An agency uses the remote-server feature to run agents on a shared beefy machine, so junior staff can trigger builds without owning powerful hardware."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a managed/hosted Orca server tier for teams that don't want to run their own remote machine", "revenue_model": "subscription" },
+    { "idea": "Sell setup/integration consulting to wire Orca bots into a company's existing Slack, Linear and GitHub workflows", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Install Orca this weekend, connect it to one existing coding-agent subscription, and wire up a single Slack bot that turns 'fix bug X' messages into draft PRs, as a demo for a team automation pitch.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

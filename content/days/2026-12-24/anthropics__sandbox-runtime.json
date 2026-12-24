@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "anthropics",
+  "name": "sandbox-runtime",
+  "full_name": "anthropics/sandbox-runtime",
+  "url": "https://github.com/anthropics/sandbox-runtime",
+  "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+  "language": "TypeScript",
+  "stars_total": 8104,
+  "stars_today": 429,
+  "one_liner": "A lightweight lock-box for AI agents and automated scripts, so they can only touch the specific files and websites you explicitly allow, instead of having free run of your computer.",
+  "buyer": "A dev-tools or AI-agent company that needs to assure customers their AI assistant can't accidentally read private files or leak data to random websites.",
+  "business_use_cases": [
+    "An AI coding tool vendor bundles it to run customer-facing agents safely, as a security selling point against competitors.",
+    "A security consultancy offers 'lock down your AI agent' setup packages for companies adopting coding assistants internally.",
+    "A company running local MCP servers for internal tools uses it to restrict what those servers can access, reducing breach risk."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a paid 'AI agent security hardening' consulting package that configures sandbox policies for a client's specific agent setup", "revenue_model": "one-off" },
+    { "idea": "Build a managed policy-monitoring dashboard on top of its violation logging for enterprises", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is developer security infrastructure, not a standalone consumer product; the fastest real move is applying it to one client's existing AI agent setup this weekend and presenting the violation log as proof of a real risk you just closed.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

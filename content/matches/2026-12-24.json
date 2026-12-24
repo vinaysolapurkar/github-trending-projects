@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-24",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing today or recently trending is a social-video editing tool; we'll notify when one trends." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography tool trended today; nothing recent fits either." },
+    { "problem_id": "p003", "repo": null, "why": "Today's agent tools (pi, Orca) are harness/control tools, not persistent project-memory systems, so no genuine fit." },
+    { "problem_id": "p004", "repo": "alibaba/open-code-review", "why": "It's built specifically to catch exactly this: an automated reviewer that flags bloated or risky AI-generated code with line-level comments before it merges." },
+    { "problem_id": "p005", "repo": null, "why": "No document/PDF organization tool trended today." },
+    { "problem_id": "p006", "repo": "google-gemini/demolab", "why": "Its research-visuals and nano-banana-parallax skills turn text and research into illustrated diagrams and generated imagery when no real footage exists, a reasonable fit for visual explainers." },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics or lab-automation tool trended today." },
+    { "problem_id": "p008", "repo": "fastrepl/anarlog", "why": "It takes meeting notes entirely on-device with local SQLite storage and no bot joining the call, which is exactly the no-leak private AI setup a law firm needs." },
+    { "problem_id": "p009", "repo": null, "why": "No blog-to-narrated-video tool trended today." },
+    { "problem_id": "p010", "repo": "fastrepl/anarlog", "why": "It is explicitly a local-first, self-owned, open-source alternative to cloud note apps like Granola." },
+    { "problem_id": "p011", "repo": null, "why": "No codebase-comprehension/mapping tool trended today; open-code-review reviews diffs, it doesn't map an unfamiliar codebase." },
+    { "problem_id": "p012", "repo": null, "why": "Today's tools are either deep infra (pi, litellm, Monty) or design/review skills, none a true 'start here' guide for a first AI product." },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant or inventory-management tool trended today." }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "alibaba",
+  "name": "open-code-review",
+  "full_name": "alibaba/open-code-review",
+  "url": "https://github.com/alibaba/open-code-review",
+  "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+  "language": "Go",
+  "stars_total": 60630,
+  "stars_today": 440,
+  "one_liner": "An automated 'second pair of eyes' that reads every code change a team makes and leaves precise comments pointing out bugs and security holes, before a human reviewer even looks at it.",
+  "buyer": "An engineering manager at a mid-size software company who wants fewer security bugs shipped but can't hire enough senior reviewers to catch everything.",
+  "business_use_cases": [
+    "A software agency runs it on every client pull request to catch security issues (XSS, SQL injection) before code ships, reducing liability.",
+    "A CTO at a scaling startup uses it to maintain review quality as the team grows faster than senior engineers can be hired.",
+    "A dev-tools consultancy offers 'automated code review setup' as a service, configuring this tool against each client's specific model provider and ruleset."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a hosted/managed version with onboarding support for companies that don't want to self-host the Go binary", "revenue_model": "subscription" },
+    { "idea": "Sell a one-time 'security review audit' package using the tool's ruleset against a client's whole codebase", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Run it against your own (or a friend's) open-source repo this weekend, screenshot the security findings it catches, and use that as proof-of-value for a 'free code security audit' lead-gen offer to small dev shops.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-24T12:10:00Z"
+}

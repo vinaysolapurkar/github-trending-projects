@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-24",
+  "owner": "fastrepl",
+  "name": "anarlog",
+  "full_name": "fastrepl/anarlog",
+  "url": "https://github.com/fastrepl/anarlog",
+  "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+  "language": "Rust",
+  "stars_total": 13912,
+  "stars_today": 378,
+  "one_liner": "An app that quietly listens to your meetings on your own computer and writes you a summary and notes afterward, without a 'bot' joining the call or your data ever leaving your machine.",
+  "buyer": "A lawyer, therapist, consultant, or any privacy-conscious professional who takes client meetings and legally cannot have a cloud bot recording or storing those conversations.",
+  "business_use_cases": [
+    "A law firm partner uses it for client meetings so notes are taken without any third-party cloud service ever touching confidential conversations.",
+    "A healthcare or therapy practice uses it for session notes where compliance rules forbid cloud-recording bots.",
+    "A consulting firm standardizes on it across the team as a free, private alternative to paid meeting-notes SaaS tools like Granola."
+  ],
+  "money_ideas": [
+    { "idea": "Offer paid setup/training and a managed deployment package for law firms and healthcare practices needing compliance assurance", "revenue_model": "one-off" },
+    { "idea": "Build and sell a paid plugin/integration layer (e.g. auto-push notes into a firm's case management system)", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This directly answers 'I need a private AI chat/notes tool that won't leak client data' — package a setup guide and install it for one local law or therapy practice this weekend as a paid onboarding gig.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-24T12:10:00Z"
+}
