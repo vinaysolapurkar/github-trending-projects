@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "owner": "pingdotgg",
+  "name": "t3code",
+  "full_name": "pingdotgg/t3code",
+  "url": "https://github.com/pingdotgg/t3code",
+  "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+  "language": "TypeScript",
+  "stars_total": 111596,
+  "stars_today": 1283,
+  "one_liner": "An open-source app that lets you start an AI coding task on your computer, then check on it and approve its next move from your phone.",
+  "buyer": "An individual developer who already uses AI coding agents and wants to supervise long tasks away from their desk.",
+  "business_use_cases": [
+    "A developer starts a big refactor before leaving for the day and approves risky steps from their phone that evening.",
+    "A small dev team runs agents on a shared server and lets any team member review and approve pending actions from anywhere.",
+    "A freelancer manages multiple clients' agent sessions from one phone app instead of juggling several laptops."
+  ],
+  "money_ideas": [
+    {
+      "idea": "No real revenue model for an outside builder; the project itself could eventually sell a hosted remote-access tier, but that's the maintainers' call, not a third party's",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This is a free developer productivity tool with no monetization path of its own; adopt it personally rather than trying to build a business around it.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

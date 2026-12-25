@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-25",
+  "owner": "ccch1mneyyy",
+  "name": "dsh-TUI",
+  "full_name": "ccch1mneyyy/dsh-TUI",
+  "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+  "description": "DSH's officially top-recommended TUI plugin \u2014 high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH \u5b98\u65b9\u9996\u63a8\u7684 TUI \u63d2\u4ef6\uff0c\u9ad8\u6027\u80fd\u4f4e\u5360\u7528\uff0c\u53ef\u7231\u50cf\u7d20\u9cb8\u9c7c\uff0c\u6d41\u7545\u9f20\u6807\u4ea4\u4e92\uff0cnpm \u4e00\u952e\u5b89\u88c5",
+  "language": "TypeScript",
+  "stars_total": 9498,
+  "stars_today": 55,
+  "one_liner": "A nicer-looking terminal interface for developers using AI coding agents, with split-screen diffs and a cute pixel whale mascot.",
+  "buyer": "An individual developer already using AI coding agents from the terminal who wants a more pleasant interface.",
+  "business_use_cases": [
+    "A developer switches their daily terminal workflow to it for the split-diff view when reviewing AI-generated code changes.",
+    "A team standardizes on it so every developer gets the same agent-switching workflow across Claude, Codex, and DSH."
+  ],
+  "money_ideas": [
+    {
+      "idea": "No real revenue model here; at most, a developer could bundle a custom theme/config as a tip-supported side project",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is a free developer tool with no clear monetization path of its own; not a weekend business opportunity, just a nicer way to work.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-25",
+  "owner": "0x0funky",
+  "name": "agent-sprite-forge",
+  "full_name": "0x0funky/agent-sprite-forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "language": "Python",
+  "stars_total": 7178,
+  "stars_today": 127,
+  "one_liner": "Describe a character once and an AI turns it into a full set of animated game sprites — or even a whole playable browser game — automatically.",
+  "buyer": "An indie game developer or solo creator who wants game-quality character animation without hiring an animator.",
+  "business_use_cases": [
+    "A solo indie dev generates a full animated hero (idle, walk, attack) for a prototype in a weekend instead of commissioning pixel art.",
+    "A content creator builds a short playable browser game as a marketing stunt for their brand or YouTube channel.",
+    "A game-asset reseller generates themed character packs (fantasy, sci-fi) to sell on asset marketplaces."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell generated character/animation packs on asset marketplaces (itch.io, Unity Asset Store)",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a 'custom game mascot' commission service for streamers and small brands",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Generate one playable mini-game this weekend using the HTML export and ship it as a free, shareable browser game to drive traffic to a portfolio or product.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

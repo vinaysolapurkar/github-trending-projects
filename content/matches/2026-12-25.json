@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-25",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing in today's or recent trending repos is a short-form social video editor; we'll notify when one trends." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography tool trended today." },
+    { "problem_id": "p003", "repo": null, "why": "Nothing today solves cross-session agent memory specifically; still waiting for one that trends." },
+    { "problem_id": "p004", "repo": "alibaba/open-code-review", "why": "It gives line-level AI review comments on every diff, including complexity and style issues, which is a direct check against bloated AI-generated code.", "confidence": "medium" },
+    { "problem_id": "p005", "repo": null, "why": "No PDF/research-organizing tool trended today." },
+    { "problem_id": "p006", "repo": "google-gemini/demolab", "why": "Its research-visuals skill turns verified research into diagrams, illustrations, and maps without needing any filmed footage, which is exactly this use case.", "confidence": "high" },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics tooling trended today." },
+    { "problem_id": "p008", "repo": "BerriAI/litellm", "why": "Self-hosting it gives a law firm one gateway to any LLM under their own control, but it's plumbing, not a finished private-chat product, so this covers only part of the need.", "confidence": "medium" },
+    { "problem_id": "p009", "repo": null, "why": "No blog-to-narrated-video tool trended today; agent-sprite-forge is game art, not narration." },
+    { "problem_id": "p010", "repo": null, "why": "No self-hosted notes app trended today." },
+    { "problem_id": "p011", "repo": "alibaba/open-code-review", "why": "Its 'ocr scan' mode is built specifically to review entire unfamiliar files/codebases, not just diffs, for exactly this onboarding situation.", "confidence": "high" },
+    { "problem_id": "p012", "repo": "nextlevelbuilder/ui-ux-pro-max-skill", "why": "It gives a would-be founder with no design background a concrete design system and layout guidance to start building a presentable first app screen.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant/inventory management tool trended today." }
+  ]
+}

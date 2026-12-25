@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "owner": "Gamer92000",
+  "name": "echo-dot-assist",
+  "full_name": "Gamer92000/echo-dot-assist",
+  "url": "https://github.com/Gamer92000/echo-dot-assist",
+  "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+  "language": "C",
+  "stars_total": 3520,
+  "stars_today": 308,
+  "one_liner": "A hacker's guide to ripping Alexa out of an old Amazon Echo and replacing it with a private, offline voice assistant that still works just as well.",
+  "buyer": "A privacy-focused smart-home hobbyist with old Echo devices gathering dust, not a typical business buyer.",
+  "business_use_cases": [
+    "A hobbyist converts a drawer of old Echo Dots into free Home Assistant voice satellites instead of buying new hardware.",
+    "A privacy-conscious household removes Amazon's cloud dependency from their existing smart speakers.",
+    "A smart-home installer with technical skill offers 'de-Amazon your Echo' as a niche service to privacy-focused clients."
+  ],
+  "money_ideas": [
+    {
+      "idea": "A technically skilled installer could charge for the (soldering-required, bootloader-unlocking) conversion service",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Be honest: this is a hobbyist hardware-hacking project with explicit 'can brick your device' warnings, not a weekend business. Fun to tinker with, not to monetize.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

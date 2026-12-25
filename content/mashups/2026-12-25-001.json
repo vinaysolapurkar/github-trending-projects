@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-25-001",
+  "date": "2026-12-25",
+  "repo_a": "Thysrael/Horizon",
+  "repo_b": "hacksider/Deep-Live-Cam",
+  "title": "Your Own AI News Anchor",
+  "pitch": "Horizon already turns a pile of news sources into a short, personal daily briefing; Deep-Live-Cam already turns a face and a script into real-time synthesized video. Wire the first into the second and a creator, local business, or niche media outlet gets a daily 60-second 'news anchor' video presenting their own curated briefing, with no camera, no studio, and no on-camera talent needed. A local real-estate agency could ship a daily market-update video 'hosted' by its own brand face; a niche YouTuber could post a daily explainer without ever recording themselves. The buyer is any small content operator who wants the authority of a video news product without the cost of producing one.",
+  "why_now": "Both pieces just became one-command open-source tools in the same week: reliable AI text summarization (Horizon) and real-time face-driven video synthesis (Deep-Live-Cam) no longer require custom engineering to combine, which is exactly the point where a two-person team can ship the mashup as a weekend prototype instead of a research project."
+}

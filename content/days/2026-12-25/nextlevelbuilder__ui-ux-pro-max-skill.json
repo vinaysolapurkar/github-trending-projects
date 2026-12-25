@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "owner": "nextlevelbuilder",
+  "name": "ui-ux-pro-max-skill",
+  "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "language": "Python",
+  "stars_total": 171068,
+  "stars_today": 1963,
+  "one_liner": "An AI 'design brain' that tells your coding assistant exactly how to lay out, color, and style a screen like a professional designer would, instead of a generic template.",
+  "buyer": "A non-designer founder or freelance developer who needs client-ready-looking app screens but can't afford a UI/UX designer.",
+  "business_use_cases": [
+    "A solo SaaS founder uses it so their AI-built landing page and dashboard look like a funded startup's, not a weekend hack.",
+    "A freelance developer installs it to raise the perceived quality (and price) of every client site they deliver.",
+    "A no-code/low-code agency bakes it into their build pipeline so every client project gets a consistent, polished design system."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Freelancers raise their project rates by advertising 'professionally designed' output enabled by tools like this",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Install it and rebuild one ugly page of an existing side project this weekend; use the before/after as a portfolio piece to land design-conscious freelance clients.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

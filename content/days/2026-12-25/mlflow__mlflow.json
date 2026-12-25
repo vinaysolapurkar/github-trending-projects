@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-25",
+  "owner": "mlflow",
+  "name": "mlflow",
+  "full_name": "mlflow/mlflow",
+  "url": "https://github.com/mlflow/mlflow",
+  "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+  "language": "Python",
+  "stars_total": 30110,
+  "stars_today": 95,
+  "one_liner": "A dashboard and toolkit that lets a company see exactly what its AI features are doing, how much they cost, and when they're about to break — before customers notice.",
+  "buyer": "An engineering lead at a company shipping AI features who is currently flying blind on AI costs and quality in production.",
+  "business_use_cases": [
+    "A startup's platform team wires it in to see which customers' AI usage is driving their LLM bill, then prices accordingly.",
+    "A product team sets up automated evaluation so a prompt change can't ship if it silently makes answers worse.",
+    "An agency managing AI features for several clients self-hosts it to give each client a transparent cost/quality dashboard."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer managed self-hosting and dashboard setup for companies that don't want to run infra themselves",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sell an 'AI cost and quality audit' service built on top of it for companies already shipping AI features",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is infrastructure, not a weekend consumer product; the realistic move is deploying its tracing on one existing client's AI feature and presenting the cost/quality report as a sales hook for more work.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

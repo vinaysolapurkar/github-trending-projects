@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "owner": "thesysdev",
+  "name": "openui",
+  "full_name": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "description": "The Open Standard for Generative UI",
+  "language": "TypeScript",
+  "stars_total": 25497,
+  "stars_today": 301,
+  "one_liner": "A toolkit that lets an AI chatbot respond with real interactive buttons, charts, and forms instead of a wall of text — and have that work the same in Slack, WhatsApp, and your own app.",
+  "buyer": "A startup building an AI chatbot or copilot product that wants richer, app-like responses instead of plain text.",
+  "business_use_cases": [
+    "A customer-support SaaS uses it so its AI assistant can show an interactive order-status card instead of describing it in text.",
+    "An internal-tools team builds an AI ops assistant that renders real charts and approval buttons directly inside Slack.",
+    "An agency building AI copilots for clients standardizes on it to ship richer chat UIs faster across React, Vue, and mobile."
+  ],
+  "money_ideas": [
+    {
+      "idea": "An agency could specialize in building 'generative UI' chat products for clients using this as the foundation",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Not a weekend consumer product on its own; the move is using it as the UI layer inside a client's AI-assistant project to differentiate from plain-text chatbots.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

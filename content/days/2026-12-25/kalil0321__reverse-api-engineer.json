@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-25",
+  "owner": "kalil0321",
+  "name": "reverse-api-engineer",
+  "full_name": "kalil0321/reverse-api-engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "language": "Python",
+  "stars_total": 10779,
+  "stars_today": 1522,
+  "one_liner": "Point it at any website and it watches what the site's own app does, then hands you working code to pull that same data automatically — no more copying data by hand.",
+  "buyer": "A small business owner or data-driven operator who currently pays someone to manually copy competitor prices, listings, or job posts into a spreadsheet.",
+  "business_use_cases": [
+    "A reseller builds a client for a supplier's site to auto-track stock and pricing instead of refreshing the page all day.",
+    "A local agency builds a 'competitor price watch' client for a retail client to get alerted when rivals change prices.",
+    "A recruiter builds a client against a company's careers page to get instantly notified of new job postings for a niche talent pool."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer 'custom data feed' as a paid one-off service: build a client for whatever site a small business needs tracked",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Turn a popular site's client into a recurring data feed product sold to multiple buyers (e.g. real estate listings)",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Pick one local business's obvious pain point (a supplier site with no API, a competitor's price page) and build them a working data feed this weekend, then charge for it.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

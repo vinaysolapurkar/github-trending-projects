@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "owner": "ccch1mneyyy",
+  "name": "dsh-Go",
+  "full_name": "ccch1mneyyy/dsh-Go",
+  "url": "https://github.com/ccch1mneyyy/dsh-Go",
+  "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+  "language": "Dart",
+  "stars_total": 76473,
+  "stars_today": 2386,
+  "one_liner": "A phone and desktop app that lets you chat with and remote-control your AI coding assistants (Claude Code, Codex, and others) from anywhere.",
+  "buyer": "An individual developer who already pays for coding-agent subscriptions and wants to check on and steer long-running agent tasks from their phone.",
+  "business_use_cases": [
+    "A freelance developer kicks off a long refactor on their desktop before leaving the house, then approves risky steps from their phone at a coffee shop.",
+    "A small dev shop runs the 'Agent Hive' mode to coordinate multiple AI agents across team members' machines on one shared task board.",
+    "A consultant uses the SSH connector to babysit agent runs on a client's server without installing anything there."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a hosted/managed version with team seats and shared approval queues for dev teams",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This is a developer convenience tool, not a standalone business; the realistic move is just adopting it personally to manage your own agent workflow faster.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-25",
+  "owner": "Thysrael",
+  "name": "Horizon",
+  "full_name": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "language": "Python",
+  "stars_total": 17495,
+  "stars_today": 361,
+  "one_liner": "An AI assistant that reads the news for you every day and hands you back a short, personal briefing instead of a flood of headlines.",
+  "buyer": "A busy professional or small newsletter operator who wants a curated daily digest on one topic (e.g. an expat community, a niche industry) without hiring a writer.",
+  "business_use_cases": [
+    "An expat community organizer runs it to produce a daily bilingual (English/Chinese) briefing on hometown news for a paid subscriber group.",
+    "A niche trade newsletter (e.g. solar industry, local real estate) uses it to auto-generate the daily digest its editor used to write by hand.",
+    "A busy founder points it at their competitors' and industry's sources to get a 2-minute morning brief instead of scanning ten sites."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Run it as a paid daily-briefing newsletter for a specific niche audience (immigrants, an industry, a fandom)",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "White-label it for small media outlets that want an 'AI morning brief' product but can't build one",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Point it at one specific niche's sources this weekend (e.g. 'AI regulation news for small business owners') and launch it as a free newsletter to build a list before adding a paid tier.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

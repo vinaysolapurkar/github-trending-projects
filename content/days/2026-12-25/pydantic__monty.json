@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "owner": "pydantic",
+  "name": "monty",
+  "full_name": "pydantic/monty",
+  "url": "https://github.com/pydantic/monty",
+  "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+  "language": "Rust",
+  "stars_total": 10023,
+  "stars_today": 281,
+  "one_liner": "A super-fast, locked-down mini computer that lets AI-written code run safely, without being able to touch your files, network, or secrets.",
+  "buyer": "A company building an AI product that needs to run AI-generated code without it accidentally (or maliciously) damaging their systems.",
+  "business_use_cases": [
+    "An AI coding platform uses it to execute whatever code the AI writes, instantly, without spinning up a slow, costly container per run.",
+    "A no-code/AI-automation startup uses it as the safe execution engine behind a 'run this formula/script' feature.",
+    "A fintech building an AI analyst tool uses it to let the AI crunch numbers without any risk of it reaching the network or filesystem."
+  ],
+  "money_ideas": [
+    {
+      "idea": "The maintainers already sell a hosted version (Agent Sandboxes); others could offer integration consulting to companies adopting it",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This is deep infrastructure for companies already building AI agent products; not a standalone weekend project for most people.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-25T12:10:00Z"
+}

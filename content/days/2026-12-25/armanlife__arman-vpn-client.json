@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-25",
+  "owner": "armanlife",
+  "name": "arman-vpn-client",
+  "full_name": "armanlife/arman-vpn-client",
+  "url": "https://github.com/armanlife/arman-vpn-client",
+  "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+  "language": "Go",
+  "stars_total": 2171,
+  "stars_today": 396,
+  "one_liner": "A free, unofficial app that turns a Mozilla/Firefox account into a full VPN across your phone and computer, with no subscription.",
+  "buyer": "A privacy-conscious consumer who wants free VPN access, but this is a volunteer client for someone else's free service, not a business in itself.",
+  "business_use_cases": [
+    "An individual uses it as a free alternative to paid VPN subscriptions.",
+    "A small IT consultant recommends it to privacy-conscious clients as a no-cost option.",
+    "A digital-rights or privacy advocacy group points less technical users to it as an easy, free, open-source VPN."
+  ],
+  "money_ideas": [
+    {
+      "idea": "A tech-support freelancer could charge a one-off setup fee to install and configure it for non-technical clients who want free VPN access",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "There's no real business angle here for an outside builder: it's a free client riding on Mozilla's own free VPN allowance, with no monetization hook of its own.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-25T12:10:00Z"
+}
