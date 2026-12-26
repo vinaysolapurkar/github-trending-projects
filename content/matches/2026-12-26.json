@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing today edits or automates short-form video for social media." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography or image-generation tool trended today." },
+    { "problem_id": "p003", "repo": null, "why": "Nothing today addresses persistent memory for coding assistants." },
+    { "problem_id": "p004", "repo": null, "why": "Today's review tool catches bugs and security issues, not over-engineering or bloat specifically." },
+    { "problem_id": "p005", "repo": "opendatalab/MinerU", "why": "Built exactly to turn piles of PDFs and Office docs into clean, searchable, LLM-ready text and tables.", "confidence": "high" },
+    { "problem_id": "p006", "repo": "google-gemini/demolab", "why": "Its research-visuals skill turns verified facts into charts, diagrams and editorial illustrations without needing real footage.", "confidence": "medium" },
+    { "problem_id": "p007", "repo": null, "why": "Nothing today is a bioinformatics or lab-automation tool." },
+    { "problem_id": "p008", "repo": null, "why": "Nothing today is a private, self-hosted legal AI chat tool." },
+    { "problem_id": "p009", "repo": null, "why": "No text-to-narrated-video tool trended today." },
+    { "problem_id": "p010", "repo": null, "why": "No self-hosted note-taking app trended today." },
+    { "problem_id": "p011", "repo": "alibaba/open-code-review", "why": "Its 'ocr scan' mode is built specifically to audit whole unfamiliar codebases, not just diffs.", "confidence": "high" },
+    { "problem_id": "p012", "repo": "google-gemini/demolab", "why": "Ships ready-made, tested agent skills and scripts as a concrete starting template for a first AI product demo.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant or small-business inventory tool trended today." }
+  ]
+}

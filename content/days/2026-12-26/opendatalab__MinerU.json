@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "owner": "opendatalab",
+  "name": "MinerU",
+  "full_name": "opendatalab/MinerU",
+  "url": "https://github.com/opendatalab/MinerU",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "language": "Python",
+  "stars_total": 85799,
+  "stars_today": 51,
+  "one_liner": "Takes messy scanned PDFs and Office files and turns them into clean, searchable text and tables a computer can actually read.",
+  "buyer": "An operations manager at a law firm, accounting office, or research lab drowning in scanned PDFs that need to become searchable data.",
+  "business_use_cases": [
+    "A legal-tech service digitizes scanned contracts and case files into structured, searchable text for e-discovery.",
+    "A PhD researcher or lab builds a personal 'ask my papers' tool by converting hundreds of research PDFs into clean, citable text.",
+    "An accounting firm converts scanned invoices and statements into structured tables for faster bookkeeping and audits."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'document digitization' service for law firms and clinics: upload scans, get clean structured data back.", "revenue_model": "usage" },
+    { "idea": "Build a hosted API that charges per page converted for developers who don't want to run the OCR pipeline themselves.", "revenue_model": "usage" },
+    { "idea": "Package it as a 'PhD researcher's paper organizer' desktop app with search across all converted PDFs, sold as a subscription.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build a tiny 'upload your scanned PDFs, get searchable text and tables back' web tool this weekend and charge per batch.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

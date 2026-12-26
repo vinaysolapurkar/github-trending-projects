@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "owner": "anthropics",
+  "name": "claude-code-action",
+  "full_name": "anthropics/claude-code-action",
+  "url": "https://github.com/anthropics/claude-code-action",
+  "description": "",
+  "language": "TypeScript",
+  "stars_total": 10849,
+  "stars_today": 251,
+  "one_liner": "Lets a software team @-mention an AI assistant inside GitHub to answer questions and fix code, like having an extra junior developer on call.",
+  "buyer": "An engineering manager at a small software team who wants faster code reviews and small fixes without hiring another engineer.",
+  "business_use_cases": [
+    "A dev agency sets it up for every client repo to auto-review pull requests and triage issues, billing it as part of a managed-engineering retainer.",
+    "A startup CTO uses it to auto-label and triage incoming GitHub issues so the team spends less time on repo admin.",
+    "A code-review-as-a-service consultancy offers 'AI-assisted review setup' as a paid onboarding package for client teams."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a paid setup and tuning service that configures this action with custom prompts/checklists for a client's repo.", "revenue_model": "one-off" },
+    { "idea": "Bundle it into a 'managed GitHub hygiene' retainer for small dev teams (triage + review + docs sync).", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Offer a $500 'AI code reviewer in a day' setup package to three local dev shops this week.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

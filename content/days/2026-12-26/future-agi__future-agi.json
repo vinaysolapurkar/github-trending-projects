@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "owner": "future-agi",
+  "name": "future-agi",
+  "full_name": "future-agi/future-agi",
+  "url": "https://github.com/future-agi/future-agi",
+  "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+  "language": "Python",
+  "stars_total": 6131,
+  "stars_today": 1180,
+  "one_liner": "A dashboard that watches your company's AI chatbot in production, flags when it messes up, and tests fixes before they go live.",
+  "buyer": "A product lead at a company running a customer-facing AI agent who is losing sleep over silent failures and can't tell why the bot is wrong.",
+  "business_use_cases": [
+    "A customer-support startup self-hosts it to monitor its AI agent's live conversations and catch quality regressions before customers complain.",
+    "An AI consultancy offers 'agent reliability audits' for clients' chatbots using its tracing and eval tooling.",
+    "A healthtech or fintech company uses the guardrails layer to prove compliance-safe AI behavior to auditors."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a managed/hosted deployment with support contracts for companies that don't want to self-host.", "revenue_model": "subscription" },
+    { "idea": "Sell a one-off 'AI agent reliability audit' package: trace a client's bot for a week and deliver a report of failure modes.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Offer a free one-week 'AI agent health check' to a startup running a support bot, using this to generate the report, then upsell the ongoing monitoring.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

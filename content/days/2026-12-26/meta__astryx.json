@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "owner": "meta",
+  "name": "astryx",
+  "full_name": "meta/astryx",
+  "url": "https://github.com/meta/astryx",
+  "description": "An open source design system that's fully customizable and agent ready",
+  "language": "TypeScript",
+  "stars_total": 37622,
+  "stars_today": 271,
+  "one_liner": "A free, ready-made kit of polished website building blocks (buttons, forms, themes) that both humans and AI coding tools can use the same way.",
+  "buyer": "A startup founder or small dev shop who needs their product to look professionally designed without hiring a design team.",
+  "business_use_cases": [
+    "A no-code/low-code agency standardizes every client build on it so AI-generated MVPs look consistent and professional out of the box.",
+    "A freelance developer uses it as their default starter kit to ship client sites faster with a cohesive, themeable look.",
+    "A SaaS boilerplate seller builds and sells a themed starter template on top of it for a specific niche (e.g. 'SaaS dashboard kit')."
+  ],
+  "money_ideas": [
+    { "idea": "Sell premium themes and templates built on top of the free design system.", "revenue_model": "one-off" },
+    { "idea": "Offer a 'brand it for you' service that creates a custom theme matching a client's brand guidelines.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Build and sell one polished SaaS dashboard template on top of it this weekend on a template marketplace.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

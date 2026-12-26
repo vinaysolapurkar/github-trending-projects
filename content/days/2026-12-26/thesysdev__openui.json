@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "owner": "thesysdev",
+  "name": "openui",
+  "full_name": "thesysdev/openui",
+  "url": "https://github.com/thesysdev/openui",
+  "description": "The Open Standard for Generative UI",
+  "language": "TypeScript",
+  "stars_total": 26390,
+  "stars_today": 910,
+  "one_liner": "Lets a chatbot draw real buttons, charts and forms instead of just walls of text, and send that same rich reply into Slack or WhatsApp too.",
+  "buyer": "A product manager at a company building a customer-facing AI chatbot who wants it to feel like an app, not a text box.",
+  "business_use_cases": [
+    "A fintech support bot uses it to show an interactive account-balance card and a 'dispute this charge' button instead of a paragraph of text.",
+    "A SaaS company builds an AI assistant that renders live charts and tables inside its own app using the same chat backend.",
+    "An agency offers 'upgrade your chatbot to generative UI' as a packaged service for e-commerce clients with existing support bots."
+  ],
+  "money_ideas": [
+    { "idea": "Build and sell a component-library add-on pack (industry-specific cards: bookings, invoices, tickets) for teams adopting it.", "revenue_model": "one-off" },
+    { "idea": "Offer implementation consulting to companies retrofitting generative UI onto an existing chatbot.", "revenue_model": "one-off" },
+    { "idea": "Run a hosted rendering/analytics layer on top as a paid add-on (usage dashboards, A/B testing of generated UI).", "revenue_model": "usage" }
+  ],
+  "steal_this": "Take one existing support chatbot and rebuild its replies as three interactive cards (status, action button, chart) this weekend as a client demo.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

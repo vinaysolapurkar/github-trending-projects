@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-26-001",
+  "date": "2026-12-26",
+  "repo_a": "kalil0321/reverse-api-engineer",
+  "repo_b": "google/or-tools",
+  "title": "PriceRoute: Scrape the Competition, Then Beat Them on Math",
+  "pitch": "reverse-api-engineer turns any website into a clean data feed, even sites with no public API. or-tools turns raw numbers into optimal decisions: best price, best route, best schedule. Chain them and you get a tool for small retailers and delivery businesses: nightly scrapers watch competitor prices and delivery-zone demand on sites that publish neither an API nor a feed, and or-tools uses that fresh data to recompute the store's own prices and the next day's delivery routes automatically. A corner grocery or regional courier gets enterprise-grade dynamic pricing and route optimization that normally only big retailers can afford, for the cost of a monthly SaaS subscription instead of a data team.",
+  "why_now": "Reverse-api-engineer just made 'turn any website into structured data' a weekend project instead of a dev-DevTools slog, right as or-tools keeps getting easier to embed. The gap between 'we could scrape that' and 'we could optimize around it' has basically closed, and nobody has packaged the two together for small operators yet."
+}

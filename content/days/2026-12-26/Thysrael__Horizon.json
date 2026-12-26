@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "owner": "Thysrael",
+  "name": "Horizon",
+  "full_name": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "language": "Python",
+  "stars_total": 18764,
+  "stars_today": 1295,
+  "one_liner": "A robot that reads the news for you every morning and hands you a short briefing instead of a pile of articles.",
+  "buyer": "A busy executive assistant or a solo founder who needs a 5-minute industry briefing instead of scrolling ten news sites before 9am.",
+  "business_use_cases": [
+    "A boutique PR firm runs it on client-specific keywords and sends partners a branded 'morning radar' email each day.",
+    "A niche newsletter (e.g. 'African fintech daily') self-hosts it to auto-draft the first pass of each issue from its own source list.",
+    "A real-estate brokerage points it at local zoning and market news so agents get a one-page daily brief instead of checking five sites."
+  ],
+  "money_ideas": [
+    { "idea": "Host it and sell curated topic feeds (crypto, biotech, local politics) as paid daily email digests.", "revenue_model": "subscription" },
+    { "idea": "White-label the briefing generator for PR and comms agencies to resell to their own clients under their brand.", "revenue_model": "subscription" },
+    { "idea": "Offer a one-time setup service that configures sources and keywords for a company's specific industry.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Fork it, point it at 10 RSS feeds in one vertical (e.g. 'AI regulation'), and ship a paid daily email digest this weekend.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

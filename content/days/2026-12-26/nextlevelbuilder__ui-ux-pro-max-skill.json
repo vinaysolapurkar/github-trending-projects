@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "owner": "nextlevelbuilder",
+  "name": "ui-ux-pro-max-skill",
+  "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+  "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+  "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+  "language": "Python",
+  "stars_total": 172320,
+  "stars_today": 1280,
+  "one_liner": "A cheat sheet an AI coding assistant reads before designing a screen, so the result looks like a professional made it instead of a programmer.",
+  "buyer": "A solo SaaS founder or freelance developer who can code but has no design taste and can't afford a UI designer.",
+  "business_use_cases": [
+    "A freelance dev installs it in their coding agent so every client landing page they ship looks professionally designed without hiring a designer.",
+    "A no-code/low-code agency bakes it into their internal workflow to raise the visual quality of client MVPs they build with AI.",
+    "A bootcamp or course creator licenses a customized version as the 'taste layer' for a cohort's final project generator."
+  ],
+  "money_ideas": [
+    { "idea": "Package it as a premium design-system generator web tool with extra styles and export formats behind a paywall.", "revenue_model": "subscription" },
+    { "idea": "Sell a 'done for you' setup service that tunes the skill to a client's brand guidelines.", "revenue_model": "one-off" },
+    { "idea": "License a branded fork to agencies that want their own in-house design-intelligence skill.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Build a tiny SaaS: paste your brand colors and a page description, get a generated design-system spec and starter CSS, charge per export.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

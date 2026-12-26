@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "owner": "0x0funky",
+  "name": "agent-sprite-forge",
+  "full_name": "0x0funky/agent-sprite-forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "language": "Python",
+  "stars_total": 7691,
+  "stars_today": 519,
+  "one_liner": "Describe a game character in words and it hands you back the finished animated sprite sheet, ready to drop into a game.",
+  "buyer": "A solo indie game developer or a small mobile-game studio who has no budget for a pixel-art animator.",
+  "business_use_cases": [
+    "An indie dev studio uses it to generate placeholder-to-final character art for a game jam entry in a weekend instead of hiring an artist.",
+    "A kids' education app adds a 'design your own mascot' feature that calls this pipeline to produce an animated sprite on demand.",
+    "A game-asset marketplace seller mass-produces themed sprite packs (e.g. '50 fantasy enemies') to sell on itch.io or Unity Asset Store."
+  ],
+  "money_ideas": [
+    { "idea": "Wrap it as a hosted 'character to sprite sheet' web app charged per generation.", "revenue_model": "usage" },
+    { "idea": "Sell ready-made themed sprite packs generated in bulk on asset marketplaces.", "revenue_model": "one-off" },
+    { "idea": "Offer a monthly plan for indie studios with a quota of character generations and exports.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build a simple web form (prompt in, sprite sheet + Godot export out) and sell generations at $2 a character this weekend.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "owner": "google",
+  "name": "or-tools",
+  "full_name": "google/or-tools",
+  "url": "https://github.com/google/or-tools",
+  "description": "Google's Operations Research tools:",
+  "language": "C++",
+  "stars_total": 15020,
+  "stars_today": 127,
+  "one_liner": "A free math engine that works out the best way to route trucks, pack boxes, or schedule staff, so nobody has to solve it by hand.",
+  "buyer": "A logistics manager at a mid-size delivery or courier company who currently builds routes and shift schedules in spreadsheets.",
+  "business_use_cases": [
+    "A regional delivery company uses it to build a route-optimization tool that cuts daily driving distance and fuel cost.",
+    "A hospital or retail chain builds a staff-scheduling tool on top of it that automatically fills shifts around rules and preferences.",
+    "A warehouse software vendor adds bin-packing optimization to its product so customers ship more per truck."
+  ],
+  "money_ideas": [
+    { "idea": "Build a vertical SaaS (e.g. 'route planning for local delivery fleets') on top of it and charge per vehicle per month.", "revenue_model": "subscription" },
+    { "idea": "Offer consulting/implementation services that wire OR-Tools into a client's existing logistics or scheduling system.", "revenue_model": "one-off" },
+    { "idea": "Sell API access to a hosted solver endpoint for smaller companies that don't want to run it themselves.", "revenue_model": "usage" }
+  ],
+  "steal_this": "Build a 'last-mile route optimizer' demo for a local courier business this weekend and sell it as a $99/month add-on.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

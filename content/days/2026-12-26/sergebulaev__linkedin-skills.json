@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-26",
+  "owner": "sergebulaev",
+  "name": "linkedin-skills",
+  "full_name": "sergebulaev/linkedin-skills",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+  "language": "Python",
+  "stars_total": 6920,
+  "stars_today": 33,
+  "one_liner": "A set of AI helpers that write your LinkedIn posts and comments for you, in your own voice, so you look consistently active without doing it yourself.",
+  "buyer": "A busy consultant, coach, or B2B founder who knows LinkedIn generates leads but doesn't have time to post consistently.",
+  "business_use_cases": [
+    "A personal-branding coach offers a 'LinkedIn ghostwriting on autopilot' service for busy executives using this toolkit under the hood.",
+    "A B2B sales rep uses the comment-crafting skill to stay visible on prospects' posts without spending an hour a day on LinkedIn.",
+    "A small agency sells a 'LinkedIn content cadence' retainer to founders who want a steady drumbeat of posts without hiring a full-time social media manager."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a monthly 'LinkedIn ghostwriting' retainer for consultants and founders, using the toolkit to draft and you to approve.", "revenue_model": "subscription" },
+    { "idea": "Sell a one-off 'LinkedIn voice setup' package that tunes the skills to a client's tone before handing it off.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Offer three local consultants a free week of AI-drafted LinkedIn posts (you approve before posting) to prove the retainer is worth paying for.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-26T12:04:48Z"
+}

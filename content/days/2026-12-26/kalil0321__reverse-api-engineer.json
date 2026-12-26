@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "owner": "kalil0321",
+  "name": "reverse-api-engineer",
+  "full_name": "kalil0321/reverse-api-engineer",
+  "url": "https://github.com/kalil0321/reverse-api-engineer",
+  "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+  "language": "Python",
+  "stars_total": 12144,
+  "stars_today": 1377,
+  "one_liner": "Point it at a website and it hands you working code to pull data from that site automatically, no official API needed.",
+  "buyer": "A small business owner who wants to track a competitor's prices or pull data from a site that has no public API, without hiring a developer.",
+  "business_use_cases": [
+    "A local retailer uses it to build a daily competitor price-tracker from sites that don't offer an API.",
+    "A real-estate agent builds a scraper client that watches listing sites for new properties matching their buyers' criteria.",
+    "A market-research freelancer offers 'custom data feed' gigs where they turn any client-requested website into a structured data feed for resale."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a done-for-you service: client names a site and a goal, you deliver a working API client and a small monthly maintenance fee.", "revenue_model": "subscription" },
+    { "idea": "Build a 'competitor price monitoring' SaaS for small e-commerce sellers using this under the hood.", "revenue_model": "subscription" },
+    { "idea": "Sell one-off custom scrapers/API clients as freelance gigs on marketplaces.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Pick one popular site with no API (e.g. a local job board), build the client this weekend, and sell access to the structured feed.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-26T12:04:48Z"
+}
