@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "Thysrael",
+  "name": "Horizon",
+  "full_name": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+  "language": "Python",
+  "stars_total": 20291,
+  "stars_today": 1578,
+  "one_liner": "An AI tool that reads a pile of news sources overnight and hands you back a short daily briefing, so you don't have to scroll five news apps yourself.",
+  "buyer": "A busy exec, analyst, or niche-newsletter writer who wants a personalized morning briefing without subscribing to a research service.",
+  "business_use_cases": [
+    "A boutique market-research firm runs it to generate client-specific morning briefings on their industry instead of paying an analyst to skim headlines.",
+    "A niche newsletter writer uses it to draft the first pass of their daily roundup, then edits it for voice before sending.",
+    "A busy founder self-hosts it to get a one-page briefing on competitors and their market every morning instead of reading multiple apps."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a hosted version with topic/company tracking as a subscription daily-briefing product.", "revenue_model": "subscription" },
+    { "idea": "Sell a white-label version to small research shops that want their own branded briefing product.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Fork it, point it at a single niche (e.g. AI policy or crypto regulation), and sell the daily briefing as a $10/mo newsletter this weekend.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-27T12:05:47Z"
+}

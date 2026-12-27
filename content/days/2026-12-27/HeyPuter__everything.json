@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "HeyPuter",
+  "name": "everything",
+  "full_name": "HeyPuter/everything",
+  "url": "https://github.com/HeyPuter/everything",
+  "description": "We're rebuilding and open-sourcing the world's software from scratch.",
+  "language": "JavaScript",
+  "stars_total": 13052,
+  "stars_today": 1465,
+  "one_liner": "A free, open-source clone of an entire office and collaboration suite — Word, Excel, Slack, Zoom, and more — that anyone can self-host instead of paying for each one separately.",
+  "buyer": "A budget-conscious small business, school, or government office that wants to drop several SaaS subscriptions for one self-hosted bundle.",
+  "business_use_cases": [
+    "A school district self-hosts the suite to avoid per-seat licensing fees for office apps and video-call tools across hundreds of student accounts.",
+    "A company in a regulated industry self-hosts it to keep all office data on its own servers instead of in third-party clouds.",
+    "A hosting company offers 'managed self-hosted office suite' plans to small businesses that want to escape subscription fatigue."
+  ],
+  "money_ideas": [
+    { "idea": "Managed hosting and setup service for businesses that want it self-hosted but don't want to run the servers themselves.", "revenue_model": "subscription" },
+    { "idea": "Paid support and customization contracts for larger organizations, like schools or agencies, adopting it.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Offer a 'cancel your Office 365, we'll host this for you' migration package to one small local business this weekend — charge a setup fee plus monthly hosting.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-27T12:05:47Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "lusor-ai",
+  "name": "lusor",
+  "full_name": "lusor-ai/lusor",
+  "url": "https://github.com/lusor-ai/lusor",
+  "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+  "language": "TypeScript",
+  "stars_total": 1297,
+  "stars_today": 46,
+  "one_liner": "Lets an AI agent actually operate real iPhone and Android apps in the cloud — tapping buttons and reading screens — instead of just testing in a simulator.",
+  "buyer": "A QA/automation team at an app-heavy company, or a growth team that needs to automate mobile-only tasks (bookings, listings, account actions) at scale.",
+  "business_use_cases": [
+    "A travel agency automates checking and rebooking flights across multiple airline apps that have no public API.",
+    "A QA team runs real-device regression tests on their own app using AI agents instead of maintaining brittle test scripts.",
+    "A reseller business automates listing and relisting products across marketplace apps that only exist as mobile apps."
+  ],
+  "money_ideas": [
+    { "idea": "Resell managed cloud-phone automation subscriptions to businesses that need it but can't run the infrastructure themselves.", "revenue_model": "subscription" },
+    { "idea": "Build a narrow automation product, such as auto-relisting items across several marketplace apps, and charge per action.", "revenue_model": "usage" }
+  ],
+  "steal_this": "Pick one tedious mobile-only task, like checking in a client's flight every morning, and automate it with this for a single paying client this weekend.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-27T12:05:47Z"
+}

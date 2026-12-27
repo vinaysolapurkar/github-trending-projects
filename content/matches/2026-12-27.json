@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-27",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing today edits or automates short-form video for social media." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography or image-generation tool trended today." },
+    { "problem_id": "p003", "repo": null, "why": "Nothing today addresses persistent memory for coding assistants." },
+    { "problem_id": "p004", "repo": null, "why": "Nothing today reviews code for bloat or over-engineering specifically." },
+    { "problem_id": "p005", "repo": "opendatalab/MinerU", "why": "Built exactly to turn piles of PDFs and Office docs into clean, searchable, LLM-ready text and tables.", "confidence": "high" },
+    { "problem_id": "p006", "repo": "google-gemini/demolab", "why": "Its research-visuals skill turns verified facts into charts, diagrams, and editorial illustrations without needing real footage.", "confidence": "medium" },
+    { "problem_id": "p007", "repo": null, "why": "Nothing today is a bioinformatics or lab-automation tool." },
+    { "problem_id": "p008", "repo": null, "why": "Nothing today is a private, self-hosted legal AI chat tool." },
+    { "problem_id": "p009", "repo": null, "why": "Whisper transcribes speech to text, the opposite direction of turning written posts into narrated video; nothing today covers that." },
+    { "problem_id": "p010", "repo": "HeyPuter/everything", "why": "Ships a self-hosted Notes app clone as part of a suite you fully own and run yourself, instead of a cloud note service.", "confidence": "high" },
+    { "problem_id": "p011", "repo": null, "why": "No codebase-auditing or onboarding tool trended today." },
+    { "problem_id": "p012", "repo": "google-gemini/demolab", "why": "Ships ready-made, tested agent skills and scripts as a concrete starting template for a first AI product demo.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant or small-business inventory tool trended today." }
+  ]
+}

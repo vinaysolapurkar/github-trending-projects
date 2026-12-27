@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "Panniantong",
+  "name": "Agent-Reach",
+  "full_name": "Panniantong/Agent-Reach",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+  "language": "Python",
+  "stars_total": 125767,
+  "stars_today": 1925,
+  "one_liner": "A tool that lets an AI agent read and search social media, video, and forum sites (Twitter, Reddit, YouTube, and more) without paying for each platform's API.",
+  "buyer": "A social-listening or market-research agency that currently pays for expensive scraping/API tools to track brand mentions.",
+  "business_use_cases": [
+    "A marketing agency monitors what Reddit and Xiaohongshu users say about a client's product launch without buying enterprise-tier social listening tools.",
+    "A stock analyst has an AI agent pull real-time sentiment from Twitter and YouTube comments on a company before its earnings call.",
+    "An e-commerce brand tracks competitor reviews and influencer mentions across platforms automatically every morning."
+  ],
+  "money_ideas": [
+    { "idea": "Hosted 'social listening as a service' built on top, billed per query or report.", "revenue_model": "usage" },
+    { "idea": "Managed version with reliability and proxy handling for agencies, sold as a subscription.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build a 'competitor mention tracker' Slack bot that runs this nightly and posts a digest — sell it to five small e-commerce brands at $49/mo this weekend.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-27T12:05:47Z"
+}

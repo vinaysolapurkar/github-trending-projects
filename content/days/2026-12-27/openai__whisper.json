@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "openai",
+  "name": "whisper",
+  "full_name": "openai/whisper",
+  "url": "https://github.com/openai/whisper",
+  "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+  "language": "Python",
+  "stars_total": 115902,
+  "stars_today": 148,
+  "one_liner": "A free AI model that turns spoken audio into written text in many languages, accurately and without a monthly fee.",
+  "buyer": "A podcast network or small call-center owner who currently pays per-minute for commercial transcription and wants to cut that cost.",
+  "business_use_cases": [
+    "A podcast network self-hosts it to auto-generate transcripts and show notes for every episode instead of paying a transcription service.",
+    "A small call center runs it to transcribe and QA customer calls in-house instead of paying a cloud speech API per minute.",
+    "A course creator auto-generates subtitles and searchable transcripts for their entire video library."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'transcribe your podcast or video library' service for creators, billed per hour of audio.", "revenue_model": "usage" },
+    { "idea": "Build a subtitle and show-notes SaaS for YouTubers on top of it.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Spin up a simple 'upload audio, get transcript plus show notes' site this weekend and sell it to five local podcasters at $5 an episode.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-27T12:05:47Z"
+}

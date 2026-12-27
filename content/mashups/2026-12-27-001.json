@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-27-001",
+  "date": "2026-12-27",
+  "repo_a": "opendatalab/MinerU",
+  "repo_b": "Panniantong/Agent-Reach",
+  "title": "The Competitor File",
+  "pitch": "Combine MinerU's document-to-clean-data pipeline with Agent-Reach's zero-API social and web reading to build a single nightly dossier generator for small businesses: it pulls competitor PDFs (pricing sheets, spec docs, menus) through MinerU to extract clean structured data, and pulls what people are saying about those same competitors on Reddit, Twitter, and YouTube through Agent-Reach, then merges both into one short 'what changed with your competitors today' report. A local restaurant group, boutique retailer, or B2B SaaS founder buys this because it replaces hours of manual competitor-checking with one email every morning.",
+  "why_now": "Today's scrape independently trended a best-in-class document parser (MinerU) and a zero-fee multi-platform social reader (Agent-Reach) — neither alone is a product, but together they cover both halves of competitive intelligence (what competitors publish, and what people say about them) without a single paid API."
+}

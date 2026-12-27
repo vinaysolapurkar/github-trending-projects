@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "opendatalab",
+  "name": "MinerU",
+  "full_name": "opendatalab/MinerU",
+  "url": "https://github.com/opendatalab/MinerU",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "language": "Python",
+  "stars_total": 86732,
+  "stars_today": 962,
+  "one_liner": "A tool that turns messy PDFs, scans, and Office documents into clean text and tables that AI tools can actually read and use.",
+  "buyer": "A legal, insurance, or research-operations manager drowning in scanned PDFs who needs them searchable and structured without manual re-typing.",
+  "business_use_cases": [
+    "A law firm's back office converts years of scanned contracts into structured, searchable text for their internal AI assistant.",
+    "An insurance claims team auto-extracts tables and figures from submitted PDF claim forms instead of doing manual data entry.",
+    "A market-research firm turns a library of PDF industry reports into a clean dataset for an internal chatbot."
+  ],
+  "money_ideas": [
+    { "idea": "Hosted 'PDF to clean data' API billed per document processed.", "revenue_model": "usage" },
+    { "idea": "A vertical product for one industry, such as legal contract digitization, sold as a subscription.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Spin up a simple upload tool: drop a messy PDF, get back clean markdown/JSON — charge $0.10/page and pitch it to a local law firm this weekend.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-27T12:05:47Z"
+}

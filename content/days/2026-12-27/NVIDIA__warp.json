@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "NVIDIA",
+  "name": "warp",
+  "full_name": "NVIDIA/warp",
+  "url": "https://github.com/NVIDIA/warp",
+  "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+  "language": "Python",
+  "stars_total": 7761,
+  "stars_today": 208,
+  "one_liner": "A toolkit that lets Python code run very fast on NVIDIA GPUs for physics simulations, used in robotics and game-like simulations.",
+  "buyer": "A robotics startup or game-physics studio that needs fast custom simulations but can't afford a dedicated GPU-programming team.",
+  "business_use_cases": [
+    "A robotics startup builds custom physics simulations to train robot-control AI instead of licensing an expensive simulation engine.",
+    "A game studio prototypes high-fidelity particle and fluid effects for a trailer without buying specialized VFX software.",
+    "A simulation consultancy builds digital-twin prototypes for manufacturing clients who need custom physical models."
+  ],
+  "money_ideas": [
+    { "idea": "Simulation-building consultancy for robotics and manufacturing clients.", "revenue_model": "one-off" },
+    { "idea": "A narrow vertical simulation SaaS, such as a warehouse-robot training simulator, built on top and licensed.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This is a dev library for specialists, not a weekend consumer product — the real move is a one-off paid simulation prototype for a single robotics client.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-27T12:05:47Z"
+}

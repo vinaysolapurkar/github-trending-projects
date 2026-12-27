@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "sergebulaev",
+  "name": "linkedin-skills",
+  "full_name": "sergebulaev/linkedin-skills",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+  "language": "Python",
+  "stars_total": 7585,
+  "stars_today": 679,
+  "one_liner": "A set of ready-made AI 'skills' that draft LinkedIn posts and comments in your own voice and help you keep a regular posting schedule.",
+  "buyer": "A solo consultant or coach who knows LinkedIn growth brings in leads but has no time to post consistently.",
+  "business_use_cases": [
+    "A B2B consultant turns three ideas scribbled on the commute into a week of LinkedIn posts drafted in their own voice.",
+    "A personal-brand coaching business bundles it into their 'LinkedIn growth' package as the tool clients actually use.",
+    "A social-media agency uses the skill set as its internal production pipeline for ghostwriting several executives' LinkedIn presence at once."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a done-for-you LinkedIn ghostwriting service built on top of this toolchain.", "revenue_model": "subscription" },
+    { "idea": "Sell a setup/onboarding service for non-technical clients who want this running but can't install Claude Code themselves.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Package it as a $99 'install it plus your first week of posts' service for local business owners who keep meaning to post on LinkedIn.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-27T12:05:47Z"
+}

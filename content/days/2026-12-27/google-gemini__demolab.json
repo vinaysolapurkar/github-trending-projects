@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-27",
+  "owner": "google-gemini",
+  "name": "demolab",
+  "full_name": "google-gemini/demolab",
+  "url": "https://github.com/google-gemini/demolab",
+  "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+  "language": "JavaScript",
+  "stars_total": 11016,
+  "stars_today": 505,
+  "one_liner": "A library of reusable 'recipes' that help AI coding assistants design and build polished websites, research reports, and interactive demos.",
+  "buyer": "A freelance developer or small agency that builds client websites or demos with AI assistance and wants more consistent, polished output.",
+  "business_use_cases": [
+    "A freelance web developer uses the frontend-design skill to consistently produce higher-quality client site mockups, faster.",
+    "An agency uses the deep-research skill to generate client market-research reports with visuals in a fraction of the usual time.",
+    "An internal innovation team uses the parallax-storytelling skill to build flashy marketing microsites for product launches."
+  ],
+  "money_ideas": [
+    { "idea": "A freelancer markets 'AI-accelerated website builds' using these skills, charging per project.", "revenue_model": "one-off" },
+    { "idea": "An agency sells a monthly research-report-as-a-service built on the deep-research and research-visuals skills.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Not a product itself — install the frontend-design skill and use it to redo one client's outdated website mockup this weekend, then pitch the before/after.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-27T12:05:47Z"
+}
