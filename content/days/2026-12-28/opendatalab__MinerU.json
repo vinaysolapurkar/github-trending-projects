@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "owner": "opendatalab",
+  "name": "MinerU",
+  "full_name": "opendatalab/MinerU",
+  "url": "https://github.com/opendatalab/MinerU",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "language": "Python",
+  "stars_total": 87802,
+  "stars_today": 1076,
+  "one_liner": "Turns messy scanned PDFs and Office documents — including tables, formulas, and scans — into clean, searchable text an AI (or a person) can actually use.",
+  "buyer": "An operations manager at a law firm, accounting practice, or clinic who is drowning in scanned contracts, invoices, or forms that aren't searchable or usable in any system.",
+  "business_use_cases": [
+    "A law firm converts years of scanned contracts into searchable, structured text so an internal AI assistant can answer questions about them with page citations.",
+    "An accounting firm automates pulling tables out of scanned invoices straight into its bookkeeping system instead of manual data entry.",
+    "A research lab builds a search tool over a library of academic PDFs that keeps accurate page and section citations."
+  ],
+  "money_ideas": [
+    { "idea": "Run a hosted document-conversion API billed per page for companies that don't want to self-host the pipeline.", "revenue_model": "usage" },
+    { "idea": "Build a vertical SaaS — e.g. 'contract intelligence' for law firms — using this as the parsing backbone and charging monthly.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build a simple drag-and-drop site: upload scanned PDFs, get back clean searchable text, sell it as a pay-per-batch service to small paper-heavy firms (law, medical, accounting) that have boxes of unsearchable documents.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-28T12:10:00Z"
+}

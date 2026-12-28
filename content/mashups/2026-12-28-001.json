@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-28-001",
+  "date": "2026-12-28",
+  "repo_a": "Panniantong/Agent-Reach",
+  "repo_b": "opendatalab/MinerU",
+  "title": "The One-Page Competitor Briefing",
+  "pitch": "Agent-Reach gives an AI agent live eyes on Twitter, Reddit, and YouTube comments; MinerU turns messy PDFs — analyst reports, SEC filings, scanned press releases — into clean structured text. Wire them together and you get a weekly briefing generator: pull what real people are saying about a competitor right now, cross-reference it against their latest filed documents and press materials, and output one clean page a busy founder or brand manager actually reads. Sell it as a $99/month subscription to small and mid-size brands who need competitive intelligence but can't afford a Brandwatch or a full-time analyst.",
+  "why_now": "Both tools trended today specifically because they remove a paywall: Agent-Reach kills social-platform API fees, and MinerU kills the manual-PDF-wrangling step. Together they make a workflow that used to need a research analyst and a paid data subscription buildable in a weekend for near-zero marginal cost per report."
+}

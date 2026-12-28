@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-28",
+  "matches": [
+    { "problem_id": "p001", "repo": null, "why": "Nothing today edits or automates short-form video for social media." },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography or image-generation tool trended today." },
+    { "problem_id": "p003", "repo": null, "why": "Nothing today addresses persistent memory for coding assistants." },
+    { "problem_id": "p004", "repo": null, "why": "Nothing today reviews code for bloat or over-engineering specifically." },
+    { "problem_id": "p005", "repo": "opendatalab/MinerU", "why": "Built exactly to turn piles of scanned PDFs and Office docs into clean, searchable, LLM-ready text and tables with page citations.", "confidence": "high" },
+    { "problem_id": "p006", "repo": null, "why": "Nothing today generates visual explainers or illustrations from news facts; today's game-art tool makes fictional characters, not news visuals." },
+    { "problem_id": "p007", "repo": null, "why": "Nothing today is a bioinformatics or lab-automation tool; Warp and OR-Tools are general-purpose simulation and optimization libraries, not lab-specific." },
+    { "problem_id": "p008", "repo": null, "why": "Nothing today is a private, self-hosted legal AI chat tool." },
+    { "problem_id": "p009", "repo": null, "why": "No text-to-narrated-video tool trended today." },
+    { "problem_id": "p010", "repo": null, "why": "No self-hosted note-taking app trended today." },
+    { "problem_id": "p011", "repo": null, "why": "No codebase-auditing or onboarding tool trended today." },
+    { "problem_id": "p012", "repo": null, "why": "Nothing today is a ready-made starting template for a first AI product; today's repos are either dev libraries or single-purpose automation tools." },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant or small-business inventory tool trended today; OR-Tools could power one but is a general optimization library, not an inventory product." }
+  ]
+}

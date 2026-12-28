@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "owner": "lusor-ai",
+  "name": "lusor",
+  "full_name": "lusor-ai/lusor",
+  "url": "https://github.com/lusor-ai/lusor",
+  "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+  "language": "TypeScript",
+  "stars_total": 2200,
+  "stars_today": 922,
+  "one_liner": "Gives an AI agent control of a real iPhone or Android phone — not a simulator — so it can test or operate real apps the way a real person would.",
+  "buyer": "A QA lead at a mobile app company who needs automated regression testing on real devices and real logged-in app state, not a device lab or simulator that misses real-world bugs.",
+  "business_use_cases": [
+    "A mobile app startup runs nightly regression tests of its critical flows across real cloud Android and iPhone devices instead of maintaining its own device lab.",
+    "A growth team automates repetitive manual mobile tasks (checking app store reviews, verifying a signup funnel) using real devices in the cloud.",
+    "A dev agency offers 'mobile QA as a service' to clients, billing for a pool of monitored devices rather than hiring in-house QA testers."
+  ],
+  "money_ideas": [
+    { "idea": "Resell managed device pools as 'managed mobile QA' to agencies and indie app teams, marking up the existing $40/month-per-phone cloud pricing.", "revenue_model": "usage" },
+    { "idea": "Build a vertical SaaS — e.g. automated test suites specifically for e-commerce checkout flows — on top of the SDK.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Build a 'run my app's 3 most important user flows nightly on real cloud phones and alert me the moment one breaks' monitoring service, sold to indie app developers as a subscription.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-28T12:10:00Z"
+}

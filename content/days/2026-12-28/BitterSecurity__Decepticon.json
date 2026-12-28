@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "owner": "BitterSecurity",
+  "name": "Decepticon",
+  "full_name": "BitterSecurity/Decepticon",
+  "url": "https://github.com/BitterSecurity/Decepticon",
+  "description": "Autonomous Hacking Agent for Red Team",
+  "language": "Python",
+  "stars_total": 26810,
+  "stars_today": 1547,
+  "one_liner": "An AI agent that runs the repetitive parts of a security test on its own — scanning, probing, and reporting — for teams that already have permission to attack a system.",
+  "buyer": "A lead at a penetration-testing or security-consulting firm who bills clients by the engagement and wants to cut the hours spent on routine recon and scanning.",
+  "business_use_cases": [
+    "A pentest firm uses it to automate initial recon and enumeration on an authorized client engagement, freeing human testers for the harder parts.",
+    "A bug bounty hunter automates repetitive scanning and enumeration across in-scope targets to cover more ground per week.",
+    "A security training company builds CTF or red-team training labs and exercises structured around how the agent approaches a target."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'managed autonomous recon' add-on for existing pentest retainers, with a human signing off before anything destructive runs.", "revenue_model": "subscription" },
+    { "idea": "Build and sell a training workshop or CTF curriculum around using autonomous agents responsibly in red-team work.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This is a professional security tool for authorized engagements, not a weekend consumer product — the realistic fast build is a clean report-generation layer that turns its findings into a client-ready pentest deliverable, not the attack tooling itself.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-28T12:10:00Z"
+}

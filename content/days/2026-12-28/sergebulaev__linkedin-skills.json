@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "owner": "sergebulaev",
+  "name": "linkedin-skills",
+  "full_name": "sergebulaev/linkedin-skills",
+  "url": "https://github.com/sergebulaev/linkedin-skills",
+  "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+  "language": "Python",
+  "stars_total": 8494,
+  "stars_today": 911,
+  "one_liner": "A set of AI skills that draft LinkedIn posts and comments in your own voice, which you review and approve before anything gets published.",
+  "buyer": "A solo consultant, coach, or job seeker who knows posting on LinkedIn consistently brings in leads or opportunities, but doesn't have time to write content several times a week.",
+  "business_use_cases": [
+    "A B2B consultant keeps up a 3x-a-week LinkedIn posting cadence for inbound leads, using the skill to draft posts they just review and approve.",
+    "A job seeker writes thoughtful comments on target companies' posts to get noticed by recruiters without spending hours crafting each one.",
+    "A small agency offers 'AI-assisted, human-reviewed LinkedIn ghostwriting' as a cheaper alternative to traditional LinkedIn ghostwriting retainers."
+  ],
+  "money_ideas": [
+    { "idea": "Run a 'LinkedIn content engine' service for solo professionals: deliver draft posts weekly for approval, charge a flat monthly fee.", "revenue_model": "subscription" },
+    { "idea": "Sell a done-for-you setup and onboarding service for non-technical users who want this installed and configured for them.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Package this as 'LinkedIn ghostwriter in a box': clients get three draft posts a week in their inbox to approve, and you keep the underlying skill running for them.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-28T12:10:00Z"
+}

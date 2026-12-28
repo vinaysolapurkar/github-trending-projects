@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "owner": "Thysrael",
+  "name": "Horizon",
+  "full_name": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+  "language": "Python",
+  "stars_total": 22105,
+  "stars_today": 1851,
+  "one_liner": "A personal news robot that reads everything on topics you pick and hands you a short daily digest instead of a flood of headlines.",
+  "buyer": "A busy professional — an analyst, founder, or journalist — who needs to track a narrow beat closely but doesn't have time to read dozens of sources a day.",
+  "business_use_cases": [
+    "A venture analyst sets up a radar on their portfolio companies' sectors and gets a daily brief instead of manually checking 20 news sites.",
+    "A journalist runs a radar on their specific beat (e.g. regional policy) to catch stories before competitors.",
+    "A small business owner tracks their industry and competitors through one free digest instead of paying for three separate newsletter subscriptions."
+  ],
+  "money_ideas": [
+    { "idea": "Host a managed version with pre-built topic templates (e.g. 'AI research radar', 'crypto radar') and charge a monthly fee per feed.", "revenue_model": "subscription" },
+    { "idea": "Offer a paid setup service that configures a custom radar for a client's exact niche.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Stand up a hosted version with three or four ready-made niche templates and charge $10/month — the differentiation is the curated templates, since the scraper itself is free and self-hostable.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-28T12:10:00Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "owner": "Panniantong",
+  "name": "Agent-Reach",
+  "full_name": "Panniantong/Agent-Reach",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+  "language": "Python",
+  "stars_total": 127926,
+  "stars_today": 2228,
+  "one_liner": "Lets your AI assistant actually read Twitter, Reddit, YouTube, and other sites in full — including comments and video transcripts — instead of just a search snippet.",
+  "buyer": "A social-listening or market-research analyst at a small brand who needs to track what people really say about a product across many platforms, but can't afford enterprise tools like Brandwatch.",
+  "business_use_cases": [
+    "A brand team monitors real user complaints and reviews about their product across Reddit, Twitter, and XiaoHongShu for a weekly sentiment report.",
+    "A research analyst asks their AI to summarize what people are actually saying about a competitor's product launch instead of manually searching five platforms.",
+    "A content creator pulls top comments and trending takes on a topic from multiple platforms to seed video scripts."
+  ],
+  "money_ideas": [
+    { "idea": "Build a hosted 'social listening agent' dashboard on top of this and sell it to small brands who can't afford enterprise monitoring tools.", "revenue_model": "subscription" },
+    { "idea": "Package it as a pay-per-report service: point it at a brand or topic, generate a cross-platform summary on demand.", "revenue_model": "usage" }
+  ],
+  "steal_this": "Build a 'weekly competitor pulse' report generator — point it at a brand name, auto-generate a PDF summarizing what's trending about them across five platforms, and sell it to small agencies as a subscription add-on.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-28T12:10:00Z"
+}

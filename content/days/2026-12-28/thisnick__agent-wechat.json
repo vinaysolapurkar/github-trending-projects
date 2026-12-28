@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-28",
+  "owner": "thisnick",
+  "name": "agent-wechat",
+  "full_name": "thisnick/agent-wechat",
+  "url": "https://github.com/thisnick/agent-wechat",
+  "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+  "language": "Rust",
+  "stars_total": 2850,
+  "stars_today": 1183,
+  "one_liner": "Lets a computer program operate a WeChat account directly — sending messages, posting, replying — without clicking around the official app.",
+  "buyer": "A cross-border e-commerce seller or small agency serving Chinese-speaking customers who needs to automate WeChat replies and posts at a scale one person can't keep up with by hand.",
+  "business_use_cases": [
+    "A cross-border seller auto-replies to common order-status questions on WeChat instead of hiring a night-shift support agent.",
+    "A social media agency schedules and posts WeChat Moments updates across several small-business client accounts from one dashboard.",
+    "A developer builds a WeChat-to-helpdesk bridge so support tickets raised over WeChat land directly in a ticketing system."
+  ],
+  "money_ideas": [
+    { "idea": "Host this for clients who don't want to self-host, billed per connected account.", "revenue_model": "subscription" },
+    { "idea": "Sell implementation and integration consulting to businesses that want WeChat automation wired into their existing CRM.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Build a simple 'WeChat inbox for small business' dashboard on top of this, charged monthly per account — but be upfront with buyers that automating a personal WeChat account this way carries real risk of the account being banned, since it isn't the official enterprise API.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-28T12:10:00Z"
+}
