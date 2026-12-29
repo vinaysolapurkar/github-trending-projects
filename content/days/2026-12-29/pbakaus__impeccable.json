@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "pbakaus",
+  "name": "impeccable",
+  "full_name": "pbakaus/impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+  "language": "Rust",
+  "stars_total": 132480,
+  "stars_today": 528,
+  "one_liner": "It gives your AI coding tool a vocabulary of design commands ('bolder', 'quieter', 'polish') and a checklist review, so the app it builds for you doesn't come out looking like generic, obviously-AI-made software.",
+  "buyer": "An indie founder who vibe-coded their product with AI and is worried it looks like every other AI-generated app — same font, same gradient, same rounded cards.",
+  "business_use_cases": [
+    "An indie SaaS founder runs a design audit on their AI-built landing page before launch so it doesn't read as an obvious AI template to visitors.",
+    "A no-code or 'vibe coding' agency offers a paid polish pass on client sites built quickly with AI, using this as the QA layer.",
+    "A freelance designer builds a niche service specifically around fixing 'AI slop' for founders who built their MVP with an agent and now need it to look credible."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a flat-fee 'make your AI-built app not look AI-built' audit-and-polish service aimed at indie hackers.", "revenue_model": "one-off" },
+    { "idea": "Agencies bill clients a line item for an 'AI design QA pass' on every AI-assisted project they deliver.", "revenue_model": "usage" }
+  ],
+  "steal_this": "This weekend, offer a $150 flat-fee 'AI slop audit' to five indie founders on social media, using this tool as the engine behind the review.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

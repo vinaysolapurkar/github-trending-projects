@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-29-001",
+  "date": "2026-12-29",
+  "repo_a": "Thysrael/Horizon",
+  "repo_b": "shinyobjectz/raea",
+  "title": "The Daily News Video Briefing Machine",
+  "pitch": "Horizon filters the day's firehose of news down to a short, signal-only personal feed; raea lets an AI agent write code that renders into a real, finished video on your own GPU. Wire them together: each morning, feed Horizon's top items into an AI agent that writes a raea composition — a 60-second anchor-style recap with lower-thirds and motion-graphic b-roll — and render it with no camera and no editor involved. Sell it to niche YouTube or TikTok 'daily briefing' channels (crypto, local news, AI news) who want a video published every day without ever filming, or license a branded version to a PR or comms team that wants a weekly video recap of their own industry's news automatically produced from a feed they control.",
+  "why_now": "Both tools trended today because each removes one half of the same bottleneck: Horizon removes the time cost of finding what's worth saying, and raea removes the cost and skill barrier of turning words into a polished rendered video. Together they turn 'what happened today' into a finished video with no human editor at all."
+}

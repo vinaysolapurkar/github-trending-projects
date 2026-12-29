@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "thisnick",
+  "name": "agent-wechat",
+  "full_name": "thisnick/agent-wechat",
+  "url": "https://github.com/thisnick/agent-wechat",
+  "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+  "language": "Rust",
+  "stars_total": 4725,
+  "stars_today": 1875,
+  "one_liner": "It lets you (or an AI agent) read and send WeChat messages, manage groups, and handle media through a script or API, without opening the official WeChat app.",
+  "buyer": "A small e-commerce seller or local business in a WeChat-first market who wants to automate customer replies and order updates without hiring extra support staff.",
+  "business_use_cases": [
+    "A small online shop sets up an AI auto-responder that answers common WeChat customer questions and confirms orders around the clock.",
+    "A marketing agency automates sending promotions and updates to a brand's WeChat subscriber groups instead of doing it by hand.",
+    "A developer builds a personal analytics tool over their own WeChat Moments and contacts data for research or memory-keeping."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a done-for-you 'AI WeChat customer service bot' setup and monthly upkeep service for small local businesses.", "revenue_model": "subscription" },
+    { "idea": "Sell a library of ready-made WeChat automation workflows (order confirmations, FAQ replies, broadcast scheduling) as a template pack.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Be honest with any client about the catch before building anything: automating WeChat outside the official app risks the account being flagged or banned, so the weekend build should be a low-volume FAQ bot for a business that accepts that risk, not a scaled campaign tool.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "Panniantong",
+  "name": "Agent-Reach",
+  "full_name": "Panniantong/Agent-Reach",
+  "url": "https://github.com/Panniantong/Agent-Reach",
+  "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+  "language": "Python",
+  "stars_total": 129551,
+  "stars_today": 1682,
+  "one_liner": "It lets your AI assistant actually read Twitter threads, Reddit comments, and YouTube subtitles in full, instead of just seeing a search-result snippet, and without paying each platform for API access.",
+  "buyer": "A brand manager or market researcher who needs to know what real people are saying about their product or competitors across multiple platforms, but can't afford a paid social-listening tool like Brandwatch.",
+  "business_use_cases": [
+    "A brand manager monitors Reddit, Twitter, and review-heavy platforms for honest customer sentiment about their product without an enterprise listening subscription.",
+    "A content creator researches what's trending and what comments say across YouTube, Reddit, and short-video platforms to pick their next video topic.",
+    "A small SaaS founder reads through competitor reviews and community complaints across multiple platforms to find a gap to build into."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a weekly 'what people are really saying about you' competitor-intelligence report to small and mid-size brands.", "revenue_model": "subscription" },
+    { "idea": "Build niche monitoring dashboards for specific industries (e.g. restaurant review tracking, local service business reputation) and sell seats.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, build a one-page weekly cross-platform sentiment digest for a single real brand and pitch it as a $99/month pilot before building anything bigger.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

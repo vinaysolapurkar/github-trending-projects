@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "0x0funky",
+  "name": "agent-sprite-forge",
+  "full_name": "0x0funky/agent-sprite-forge",
+  "url": "https://github.com/0x0funky/agent-sprite-forge",
+  "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+  "language": "Python",
+  "stars_total": 12025,
+  "stars_today": 2028,
+  "one_liner": "You describe a character in plain English and it draws you a full animated 2D game sprite — walking, jumping, fighting — with no artist involved.",
+  "buyer": "An indie or hobbyist game developer who can code but can't draw, and can't afford to hire a pixel artist for every character and animation.",
+  "business_use_cases": [
+    "A solo mobile-game developer generates a full cast of animated enemy sprites for a side-scroller instead of commissioning an artist for $200+ per character.",
+    "A game-jam team uses it to produce playable art overnight so they can ship a finished entry instead of placeholder squares.",
+    "An education company builds a 'make your own retro game' kids' course where students describe characters in English and get real playable sprites back."
+  ],
+  "money_ideas": [
+    { "idea": "Sell ready-made themed sprite packs (fantasy, sci-fi, ninja) generated with this, bundled for itch.io/Unity Asset Store buyers.", "revenue_model": "one-off" },
+    { "idea": "Offer a 'describe your character, get your sprite sheet back in an hour' commission service for indie devs who don't want to set up the tooling themselves.", "revenue_model": "usage" }
+  ],
+  "steal_this": "This weekend, take five common game-character archetypes, generate full sprite sheets with this, and list them as a paid asset pack — the product is the output, not the tool.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

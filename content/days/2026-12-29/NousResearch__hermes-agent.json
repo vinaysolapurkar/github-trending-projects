@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "NousResearch",
+  "name": "hermes-agent",
+  "full_name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "language": "Python",
+  "stars_total": 277155,
+  "stars_today": 365,
+  "one_liner": "A personal AI assistant that remembers your preferences across conversations, lives inside apps you already use like Telegram and Slack, and can run scheduled tasks for you on its own.",
+  "buyer": "A freelancer or small-business owner who wants a personal AI assistant that actually remembers context and can run recurring tasks, but doesn't have the technical skill to set it up themselves.",
+  "business_use_cases": [
+    "A freelancer uses it as a personal assistant that remembers each client's preferences and drafts a weekly status report automatically on a schedule.",
+    "A small agency sets up scheduled automations — nightly backups, weekly competitor checks — delivered straight into their team Slack or Telegram.",
+    "A power user builds and sells custom 'skill packs' tailored to a specific profession, like a real-estate agent's daily workflow assistant."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a done-for-you setup service — install it, configure 2-3 custom scheduled automations, hand it over — for non-technical professionals.", "revenue_model": "one-off" },
+    { "idea": "Build and sell vertical 'skill packs' (legal assistant, real-estate assistant, bookkeeping assistant) as an add-on marketplace.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, set it up for one real small-business owner with two or three concrete scheduled automations (like a weekly sales summary) and sell it as a $200 setup plus $30/month maintenance package.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

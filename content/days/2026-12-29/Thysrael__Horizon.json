@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "Thysrael",
+  "name": "Horizon",
+  "full_name": "Thysrael/Horizon",
+  "url": "https://github.com/Thysrael/Horizon",
+  "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+  "language": "Python",
+  "stars_total": 23272,
+  "stars_today": 1223,
+  "one_liner": "It reads through a flood of news sources every day and hands you back a short list of only what actually matters to you — like having a personal news editor.",
+  "buyer": "A busy founder, analyst, or exec who wants to stay informed on their industry but doesn't have time to scroll ten news sites and a dozen Twitter lists every morning.",
+  "business_use_cases": [
+    "A solo content creator uses it to spot the handful of stories in their niche worth writing about today, instead of doom-scrolling for an hour first.",
+    "A PR or comms person sets it up to track every mention of their client's industry and competitors in one filtered daily digest.",
+    "An independent analyst builds a paid niche newsletter (crypto, biotech, AI policy) where this does the sourcing and they just add the take."
+  ],
+  "money_ideas": [
+    { "idea": "Launch a niche daily-digest newsletter in a specific industry, using this as the sourcing engine and charging readers for the curation.", "revenue_model": "subscription" },
+    { "idea": "White-label a configured version of it as a 'competitor and industry watch' add-on for small PR and marketing agencies.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Pick one niche you actually know, point this at it, and launch a paid daily or weekly digest newsletter this weekend — the curation is the product.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

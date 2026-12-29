@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-29",
+  "matches": [
+    { "problem_id": "p001", "repo": "shinyobjectz/raea", "why": "raea lets an AI agent write and render finished video and motion-graphics clips, cutting most of the manual editing out of making short social videos.", "confidence": "medium" },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography or image-generation tool trended today." },
+    { "problem_id": "p003", "repo": null, "why": "Nothing today gives a coding assistant specifically persistent memory of a project; Hermes Agent has general-purpose memory but isn't the coding-assistant workflow this problem describes." },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "This skill library exists specifically to stop AI coding agents from shipping bloated, over-engineered code by giving them shared process and constraints.", "confidence": "high" },
+    { "problem_id": "p005", "repo": "infiniflow/ragflow", "why": "RAGFlow is built exactly to turn a pile of messy documents and PDFs into a searchable, cited AI knowledge base.", "confidence": "high" },
+    { "problem_id": "p006", "repo": "shinyobjectz/raea", "why": "raea can turn a script into rendered motion-graphics video from an AI-written composition, which covers visual explainers when there's no real footage.", "confidence": "medium" },
+    { "problem_id": "p007", "repo": null, "why": "Nothing today is a bioinformatics or lab-automation tool." },
+    { "problem_id": "p008", "repo": "infiniflow/ragflow", "why": "RAGFlow can be fully self-hosted, turning a firm's own documents into a private AI chat layer that never leaves their servers — though it's a general RAG engine, not purpose-built for legal compliance.", "confidence": "medium" },
+    { "problem_id": "p009", "repo": null, "why": "Nothing today does text-to-narrated-video specifically; raea renders video from code but doesn't handle narration." },
+    { "problem_id": "p010", "repo": "HeyPuter/everything", "why": "It includes an open-source, self-hostable Notes app — a direct drop-in alternative to cloud note services like Evernote or OneNote.", "confidence": "high" },
+    { "problem_id": "p011", "repo": "mattpocock/skills", "why": "Includes skills for building a project glossary and domain model, aimed at exactly the jargon-and-structure confusion of inheriting an unfamiliar codebase.", "confidence": "medium" },
+    { "problem_id": "p012", "repo": "infiniflow/ragflow", "why": "RAGFlow gives a first-time builder a ready-made agent-plus-RAG platform to customize instead of building retrieval infrastructure from scratch.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": "HeyPuter/everything", "why": "It includes an open-source 'Records' app (an Airtable/Access alternative) a restaurant owner could repurpose as a free inventory tracker, though it isn't restaurant-specific.", "confidence": "low" }
+  ]
+}

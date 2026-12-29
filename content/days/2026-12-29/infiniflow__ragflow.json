@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "infiniflow",
+  "name": "ragflow",
+  "full_name": "infiniflow/ragflow",
+  "url": "https://github.com/infiniflow/ragflow",
+  "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+  "language": "Go",
+  "stars_total": 96390,
+  "stars_today": 273,
+  "one_liner": "You feed it a pile of messy documents — PDFs, spreadsheets, reports — and it turns them into a searchable AI assistant that can answer questions and cite exactly where the answer came from.",
+  "buyer": "An operations or IT lead at a mid-size company who wants an internal 'ask our own documents' AI assistant but has no in-house machine-learning team to build one from scratch.",
+  "business_use_cases": [
+    "A law firm builds an internal assistant that answers questions over its own case files and contracts, with citations back to the source document.",
+    "A support team stands up a customer-facing help assistant trained on their product manuals and past tickets instead of a generic chatbot.",
+    "A consulting firm offers 'deploy an AI knowledge base over your documents' as a fixed-price engagement for clients who can't build it themselves."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a fixed-price implementation package: 'your company's own AI assistant, built on your documents, live in one week.'", "revenue_model": "one-off" },
+    { "idea": "Run a hosted, white-labeled version of it as a 'company brain' subscription for small businesses that don't want to self-host.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, stand up an instance for one real small business's document pile (manuals, policies, FAQs) and sell it as a flat-fee 'AI knowledge base in a weekend' package.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

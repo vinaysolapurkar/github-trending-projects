@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "HeyPuter",
+  "name": "everything",
+  "full_name": "HeyPuter/everything",
+  "url": "https://github.com/HeyPuter/everything",
+  "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+  "language": "JavaScript",
+  "stars_total": 16426,
+  "stars_today": 2380,
+  "one_liner": "A free, open-source copy of the whole office and creative software stack — Word, Excel, PowerPoint, Zoom, a whiteboard, notes, and more — that anyone can run themselves instead of paying for Microsoft or Google subscriptions.",
+  "buyer": "A school, nonprofit, or small business that currently pays per-seat for Microsoft 365 or Google Workspace and would switch to a free, self-hosted alternative if someone else handled the setup.",
+  "business_use_cases": [
+    "A school district or nonprofit with no software budget self-hosts this instead of paying ongoing per-seat licensing fees for Office or Google Workspace.",
+    "An IT reseller or hosting provider offers a managed 'we host your free office suite, you just use it' service for small businesses that can't afford standard SaaS tools.",
+    "A privacy-conscious business in a regulated industry self-hosts the suite to keep documents off Microsoft's or Google's servers entirely."
+  ],
+  "money_ideas": [
+    { "idea": "Run managed hosting plus support for businesses that want this but don't want to self-host it — the classic open-core-around-free-software play.", "revenue_model": "subscription" },
+    { "idea": "Build a vertical-specific bundle (e.g. for schools) with extra onboarding and support, sold as a single annual license.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, host an instance for one real small business or nonprofit that currently pays for Microsoft 365, and pitch them a cheaper monthly 'we host your free office suite' plan.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

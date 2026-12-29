@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-29",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 360051,
+  "stars_today": 1073,
+  "one_liner": "A free library of ready-made instructions that teach AI coding assistants like Claude Code to work more carefully — asking better questions, writing less bloated code, and keeping docs in sync.",
+  "buyer": "No real external buyer here — this is a free developer productivity tool for engineers who already use AI coding agents, not something a non-technical business would pay for on its own.",
+  "business_use_cases": [
+    "A solo developer installs the skill pack to stop their AI coding agent from shipping over-engineered, hard-to-maintain code on a one-person project.",
+    "An engineering manager rolls the skills out across their team so every engineer's AI agent follows the same process for planning and reviewing changes.",
+    "A developer-tools consultant uses this skill pack as the starting template inside a paid 'get your team's AI coding setup right' onboarding engagement."
+  ],
+  "money_ideas": [
+    { "idea": "Package a short, paid 'set up your AI coding agent properly' consulting session for solo founders, using this skill library as the core deliverable.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Honestly, the fastest 'business' here is a service wrapper, not a product: offer a flat-fee session installing and tuning this (or a similar) skill set for non-technical founders who vibe-code but don't know these tools exist.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-29T12:04:49Z"
+}

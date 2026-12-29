@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-29",
+  "owner": "shinyobjectz",
+  "name": "raea",
+  "full_name": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
+  "language": "TypeScript",
+  "stars_total": 7069,
+  "stars_today": 222,
+  "one_liner": "You chat with your AI about a video or animation you want, and it writes code that gets rendered on your own computer into a real video file — no camera, no video editor, no cloud rendering bill.",
+  "buyer": "A course creator, small marketing team, or YouTuber who needs polished explainer videos and motion graphics regularly but can't afford a video editor on staff.",
+  "business_use_cases": [
+    "A course creator turns written lesson scripts into narrated, animated explainer videos without hiring a motion-graphics artist.",
+    "A small marketing agency generates on-brand animated ad variations for clients quickly instead of outsourcing each one.",
+    "An indie developer builds a small browser game or interactive demo directly from a chat conversation with their AI, with no separate game engine to learn."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'script to finished explainer video' production service for course creators and YouTubers, built on this pipeline.", "revenue_model": "usage" },
+    { "idea": "Sell a library of ready-made video 'compositions' (intros, lower-thirds, ad templates) that buyers plug their own content into.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, build a simple script-to-video pipeline for one specific niche (e.g. real-estate listing videos) and offer it as a flat-fee service before building anything general-purpose.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-29T12:04:49Z"
+}
