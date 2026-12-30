@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "coreyhaines31",
+  "name": "marketingskills",
+  "full_name": "coreyhaines31/marketingskills",
+  "url": "https://github.com/coreyhaines31/marketingskills",
+  "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+  "language": "JavaScript",
+  "stars_total": 69590,
+  "stars_today": 375,
+  "one_liner": "A library of ready-made playbooks that teach an AI assistant how to do real marketing work — writing better ad copy, improving a landing page's conversion rate, researching SEO — instead of generic advice.",
+  "buyer": "A solo marketing freelancer or small agency that wants to offer more services (CRO audits, SEO, copywriting) without hiring specialists for each one.",
+  "business_use_cases": [
+    "A freelance marketer uses the CRO skill to run structured landing-page audits for small e-commerce clients, delivering a prioritized fix list in hours instead of days.",
+    "A solo founder uses the copywriting and SEO skills to produce and optimize their own site content without hiring a copywriter.",
+    "A small agency standardizes its AI-assisted workflow across clients using these skills, so junior staff produce senior-level marketing analysis."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a flat-fee 'AI-powered CRO audit' service for small e-commerce sites, using the CRO and analytics skills as the engine.", "revenue_model": "one-off" },
+    { "idea": "Run a retainer-based 'AI marketing ops' service for small businesses that can't afford a full marketing team.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, run the CRO and copywriting skills against three local small-business websites, write up one-page improvement reports, and pitch paid implementation to the owners.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

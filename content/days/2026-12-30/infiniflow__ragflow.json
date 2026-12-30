@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "infiniflow",
+  "name": "ragflow",
+  "full_name": "infiniflow/ragflow",
+  "url": "https://github.com/infiniflow/ragflow",
+  "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+  "language": "Go",
+  "stars_total": 96998,
+  "stars_today": 280,
+  "one_liner": "A system that lets a company dump its messy documents in and get back an AI assistant that actually knows those documents cold, instead of making things up.",
+  "buyer": "An operations manager at a mid-size company (law firm, insurer, manufacturer) who wants an internal 'ask our own documents' chatbot but has no in-house AI team to build the retrieval pipeline.",
+  "business_use_cases": [
+    "A law firm builds an internal assistant that answers questions against its own case files and contracts, cutting associate research time.",
+    "An insurance company lets adjusters query policy wordings and claims history in plain English instead of searching shared drives.",
+    "A manufacturer builds a support assistant over its equipment manuals so field technicians get instant, accurate answers on-site."
+  ],
+  "money_ideas": [
+    { "idea": "Run a 'bring your own documents' implementation and hosting service for mid-size companies, charging setup plus monthly hosting.", "revenue_model": "subscription" },
+    { "idea": "Build a vertical-specific packaged version (e.g. for law firms or clinics) and sell it as a turnkey product.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, stand up a demo against one small business's public documents (manuals, FAQs, policies) and pitch it to them as a working proof before they've even asked for one.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

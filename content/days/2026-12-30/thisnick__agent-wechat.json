@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "owner": "thisnick",
+  "name": "agent-wechat",
+  "full_name": "thisnick/agent-wechat",
+  "url": "https://github.com/thisnick/agent-wechat",
+  "description": "Paused. Updates: thisnick.me/updates",
+  "language": "HTML",
+  "stars_total": 5694,
+  "stars_today": 1877,
+  "one_liner": "A tool that let an AI agent operate WeChat on someone's behalf — the author has paused development, pulled the download, and stopped handling issues or pull requests.",
+  "buyer": "No current buyer. The repository is explicitly paused, downloads are removed, and the author warns that users of already-installed copies have had WeChat accounts restricted.",
+  "business_use_cases": [
+    "None available right now — there is no working release to build on, and the author has stopped support.",
+    "The underlying idea (an AI agent operating a messaging app on a user's behalf) has business value in general, but this specific project is not a usable starting point today.",
+    "The account-restriction warning suggests the approach itself clashes with WeChat's platform rules, which any future attempt would need to solve first."
+  ],
+  "money_ideas": [
+    { "idea": "None worth pursuing against this repo as it stands — there is no product to sell and a real platform-ban risk already reported.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Don't build on this one. If the underlying idea (AI-assisted messaging automation) still appeals, look instead at an official, ToS-compliant messaging API rather than an unofficial client automation tool.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

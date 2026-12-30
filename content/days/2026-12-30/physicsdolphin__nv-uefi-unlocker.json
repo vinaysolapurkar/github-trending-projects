@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "owner": "physicsdolphin",
+  "name": "nv-uefi-unlocker",
+  "full_name": "physicsdolphin/nv-uefi-unlocker",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+  "language": "Rust",
+  "stars_total": 5105,
+  "stars_today": 541,
+  "one_liner": "A boot-time tool that unlocks extra AI/graphics performance that NVIDIA's firmware artificially caps on certain consumer GPUs, by patching the chip before the normal driver loads.",
+  "buyer": "No legitimate business buyer. This is a firmware-level workaround of vendor-imposed limits, aimed at individual hobbyists, not a product a company could resell or support.",
+  "business_use_cases": [
+    "An individual hobbyist speeds up their own local AI model inference on hardware they own, strictly for personal, non-commercial use.",
+    "A hardware enthusiast benchmarks and documents real-world performance gains across GPU models, feeding a hobbyist community rather than a business.",
+    "Beyond individual tinkering there is no clean business use case: reselling 'unlocked' performance, bundling this into a product, or offering it as a service would mean distributing a warranty-voiding, vendor-restriction-bypassing firmware patch to customers, which carries real legal and support-liability risk."
+  ],
+  "money_ideas": [
+    { "idea": "None recommended as a business. Any monetization here means shipping a firmware exploit to paying customers, with no vendor support and real risk of bricked hardware or legal exposure.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Don't build a business on this. If the real appeal is 'cheaper AI compute,' the legitimate weekend project is comparing cloud GPU rental prices instead of patching firmware.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "obra",
+  "name": "superpowers",
+  "full_name": "obra/superpowers",
+  "url": "https://github.com/obra/superpowers",
+  "description": "An agentic skills framework & software development methodology that works.",
+  "language": "Shell",
+  "stars_total": 345821,
+  "stars_today": 584,
+  "one_liner": "A structured process that makes an AI coding assistant stop and ask what you actually want, plan it out, and get sign-off before writing code — instead of guessing and sprinting ahead.",
+  "buyer": "A non-technical founder or small-business owner who wants to use AI coding tools to build their own product but keeps getting burned by the AI building the wrong thing.",
+  "business_use_cases": [
+    "A solo non-technical founder uses it to get a proper spec and plan out of their AI assistant before any code is written, avoiding wasted rebuilds.",
+    "A dev agency adopts it as a standard process so every client project has a reviewable spec and plan before implementation, reducing scope disputes.",
+    "A software-consulting firm sells 'AI-assisted development done right' as a premium service, using this methodology as the credibility pitch."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a paid 'AI build coaching' service that walks non-technical founders through using this methodology to build their own MVP.", "revenue_model": "one-off" },
+    { "idea": "Run a subscription community/course teaching teams how to adopt subagent-driven development using this framework.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, take one real small-business idea from a non-technical friend, run it through this methodology end to end, and package the resulting spec-to-build process as your pitch for future clients.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

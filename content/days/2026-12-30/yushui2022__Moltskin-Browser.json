@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "yushui2022",
+  "name": "Moltskin-Browser",
+  "full_name": "yushui2022/Moltskin-Browser",
+  "url": "https://github.com/yushui2022/Moltskin-Browser",
+  "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+  "language": "Python",
+  "stars_total": 2524,
+  "stars_today": 480,
+  "one_liner": "A browser that gives each window its own fake 'fingerprint' (device, location, history) so dozens of accounts, or AI agents browsing on your behalf, don't get flagged as the same user.",
+  "buyer": "A social-media or e-commerce agency that legitimately manages many separate client accounts and needs to avoid cross-contaminating them, not someone trying to evade a platform's ban on fake accounts.",
+  "business_use_cases": [
+    "A social-media management agency runs each client's accounts from its own isolated, consistent browser profile so platforms don't flag unrelated clients as linked.",
+    "A QA team testing an AI agent's web-browsing behavior uses isolated profiles so test runs don't pollute each other's cookies and history.",
+    "An e-commerce reseller manages multiple legitimate storefront accounts (on marketplaces that permit multi-store sellers) without them bleeding into one fingerprint."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a managed 'multi-account browser infrastructure' service to agencies that legitimately run many separate client accounts, with clear terms excluding fraud/ban-evasion use.", "revenue_model": "subscription" },
+    { "idea": "Sell a configured, support-included version aimed at QA/testing teams who need isolated agent browsing environments.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Be honest about the risk before building here: this tool's main real-world use is evading platform anti-fraud and multi-accounting rules, which most platforms' terms of service explicitly prohibit — any business built on it should stick strictly to the legitimate QA/agency cases above and avoid anything resembling ban evasion.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

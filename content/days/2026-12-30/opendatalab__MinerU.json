@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "opendatalab",
+  "name": "MinerU",
+  "full_name": "opendatalab/MinerU",
+  "url": "https://github.com/opendatalab/MinerU",
+  "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+  "language": "Python",
+  "stars_total": 89276,
+  "stars_today": 1025,
+  "one_liner": "Feed it messy scanned PDFs, Word files, or old documents and it hands back clean, structured text and tables that an AI (or a person) can actually use, tables and formulas included.",
+  "buyer": "An office manager at a law firm, accounting practice, or clinic sitting on boxes of scanned paperwork who needs it searchable and usable by staff or an AI assistant, but has no data-entry budget.",
+  "business_use_cases": [
+    "An accounting firm converts years of scanned client tax documents into structured, searchable data for faster retrieval during audits.",
+    "A law firm digitizes old contracts and filings into clean text so an internal AI assistant can search and summarize them accurately.",
+    "A market-research company bulk-converts competitor PDF reports and filings into structured data for faster analysis."
+  ],
+  "money_ideas": [
+    { "idea": "Run a 'digitize your archive' service for small professional firms: they send scanned documents, you return clean structured data.", "revenue_model": "one-off" },
+    { "idea": "Offer an ongoing document-ingestion pipeline as a subscription for firms that receive a steady stream of paper or scanned documents.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, process a batch of real-world messy PDFs (old invoices, scanned contracts) end to end and package the before/after as a sales demo for local professional-services firms.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

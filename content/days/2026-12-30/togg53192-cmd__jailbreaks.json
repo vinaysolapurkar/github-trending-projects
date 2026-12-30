@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-30",
+  "owner": "togg53192-cmd",
+  "name": "jailbreaks",
+  "full_name": "togg53192-cmd/jailbreaks",
+  "url": "https://github.com/togg53192-cmd/jailbreaks",
+  "description": "LIST OF ALL MY JAILBREAKS",
+  "language": null,
+  "stars_total": 32242,
+  "stars_today": 1158,
+  "one_liner": "A personal collection of prompts designed to trick AI chatbots into ignoring their safety rules — built by a hobbyist, not a company, and explicitly for research/educational framing only.",
+  "buyer": "There is no legitimate buyer for the jailbreaks themselves. The only defensible commercial angle is an AI-safety team that studies this kind of catalog to build better defenses against prompt-injection and jailbreak attacks.",
+  "business_use_cases": [
+    "An AI-safety or trust-and-safety team uses the catalog as a labeled set of known attack patterns to test and harden their own product's guardrails.",
+    "A security researcher studies the techniques to publish defensive research on instruction-hierarchy and prompt-injection resistance.",
+    "There is no viable use case built around helping end users bypass an AI provider's safety rules — that use violates the terms of service of every major AI platform and is not a business."
+  ],
+  "money_ideas": [
+    { "idea": "Build and sell a jailbreak-detection/guardrail product to AI companies, using catalogs like this purely as labeled test data to evaluate detection accuracy — never to help users bypass filters.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "Don't build anything that helps people jailbreak AI systems — that's not a business, it violates platform terms, and invites real legal and reputational risk. The only honest weekend project here is the opposite: build a small classifier that detects prompts like these, using the collection as a test set for your own red-teaming of AI products you own or have permission to test.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

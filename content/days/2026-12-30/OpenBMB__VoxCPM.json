@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "OpenBMB",
+  "name": "VoxCPM",
+  "full_name": "OpenBMB/VoxCPM",
+  "url": "https://github.com/OpenBMB/VoxCPM",
+  "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+  "language": "Python",
+  "stars_total": 46342,
+  "stars_today": 864,
+  "one_liner": "Type text in any of 30 languages and get back studio-quality spoken audio in a chosen voice — including a voice you invent from a description, or one cloned from a short recording.",
+  "buyer": "An audiobook or e-learning producer who currently pays voice actors per project and needs narration in multiple languages without re-booking talent each time.",
+  "business_use_cases": [
+    "An audiobook publisher narrates backlist titles in several languages from one script, instead of hiring and scheduling a voice actor per language.",
+    "A call-center software vendor builds natural-sounding, brand-specific IVR and phone-bot voices without licensing a commercial TTS API per minute.",
+    "A course creator turns written lesson scripts into narrated video lessons in multiple languages for international students."
+  ],
+  "money_ideas": [
+    { "idea": "Run a paid multilingual audiobook/e-learning narration service built on this model, charging per finished hour of audio.", "revenue_model": "usage" },
+    { "idea": "License a custom branded voice (built with Voice Design) to companies for their IVR, ads, or product narration.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, take one public-domain book chapter, narrate it in three languages with this, and list the audio as a sample pack to pitch to indie audiobook publishers.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

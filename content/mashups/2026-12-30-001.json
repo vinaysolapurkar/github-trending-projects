@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-30-001",
+  "date": "2026-12-30",
+  "repo_a": "opendatalab/MinerU",
+  "repo_b": "OpenBMB/VoxCPM",
+  "title": "DocVoice: any PDF, narrated, in minutes",
+  "pitch": "MinerU turns messy PDFs, scans, and Office docs into clean structured text — tables, formulas, and all. VoxCPM turns text into studio-quality speech in 30 languages, including a cloned or custom-designed voice. Chain them and you get a pipeline that takes a pile of scanned contracts, textbooks, or government forms and hands back a narrated audiobook, in any language, in a consistent voice, with no human typist and no voice actor booking. The buyer is a publisher converting a backlist catalog to audio without re-recording each title, a university or employer's disability-services office making printed materials accessible on demand, or a law firm producing spoken briefings of long documents for executives who don't have time to read them.",
+  "why_now": "Document parsing and multilingual TTS have each individually crossed from 'impressive demo' to 'good enough to ship' this year, and both landed on GitHub Trending the same day — the pipeline that used to take a funded startup to build is now two days of gluing together open-source pieces."
+}

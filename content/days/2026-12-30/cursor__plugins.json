@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "cursor",
+  "name": "plugins",
+  "full_name": "cursor/plugins",
+  "url": "https://github.com/cursor/plugins",
+  "description": "Cursor plugin specification and official plugins",
+  "language": "TypeScript",
+  "stars_total": 31601,
+  "stars_today": 2631,
+  "one_liner": "A catalog of ready-made add-ons that let an AI coding assistant plug straight into tools like Gmail, Salesforce, or Google Sheets, instead of a developer wiring that up by hand.",
+  "buyer": "A freelance developer or small dev agency that builds custom AI-agent setups for non-technical clients and gets paid to connect the client's existing software to an AI assistant.",
+  "business_use_cases": [
+    "An agency wires up a client's Salesforce, Gmail, and Google Sheets plugins in a day so their sales team can ask an AI agent to pull and update records in plain English, billed as a fixed-fee setup project.",
+    "A consultant builds and sells a private plugin for a niche SaaS tool (e.g. a vertical CRM) that isn't on the official list yet, licensing it to other agencies serving the same niche.",
+    "A dev-tools educator runs a paid workshop teaching freelancers how to package internal company tools as agent plugins for clients."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a 'connect my AI agent to my business tools' setup package to small businesses, using the official plugins as the toolkit.", "revenue_model": "one-off" },
+    { "idea": "Build and license a custom plugin for an underserved SaaS product, sold to other agencies on a per-seat basis.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, pick one plugin here (e.g. Salesforce or Google Sheets), wire it into a demo agent, and offer local small businesses a one-day 'AI assistant setup' package using it.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

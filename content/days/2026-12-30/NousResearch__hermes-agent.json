@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "NousResearch",
+  "name": "hermes-agent",
+  "full_name": "NousResearch/hermes-agent",
+  "url": "https://github.com/NousResearch/hermes-agent",
+  "description": "The agent that grows with you",
+  "language": "Python",
+  "stars_total": 277870,
+  "stars_today": 390,
+  "one_liner": "A personal AI assistant that remembers your preferences across conversations, lives in Telegram/Slack/WhatsApp/CLI, and can run scheduled tasks like a daily report, all without being tied to one AI provider.",
+  "buyer": "A solo professional (consultant, small-business owner, real-estate agent) who wants an always-available assistant that remembers context across channels, without paying for a full SaaS platform built around one vendor's model.",
+  "business_use_cases": [
+    "A real-estate agent sets it up with daily automations (new listing summaries, follow-up reminders) delivered to WhatsApp, acting like a cheap personal ops assistant.",
+    "A consultant deploys it with client-specific memory so the assistant recalls each client's history and preferences across sessions.",
+    "A small agency builds a branded version for clients, running their own scheduled reports and workflows through the agent's automation layer."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a 'personal AI assistant setup and management' service for solo professionals, configuring memory, integrations, and automations for a monthly fee.", "revenue_model": "subscription" },
+    { "idea": "Build a vertical-specific packaged version (e.g. for real-estate agents or local service businesses) with pre-built automations and sell it as a product.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, set it up for one real small-business owner with two or three daily automations (lead follow-ups, daily summary) delivered to their phone via their preferred messaging app, and charge monthly for upkeep.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "pbakaus",
+  "name": "impeccable",
+  "full_name": "pbakaus/impeccable",
+  "url": "https://github.com/pbakaus/impeccable",
+  "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+  "language": "Rust",
+  "stars_total": 133523,
+  "stars_today": 561,
+  "one_liner": "A toolkit that spots the generic, cookie-cutter look AI-built websites tend to have, and gives simple commands to fix it so the site looks custom-designed instead of templated.",
+  "buyer": "A solo 'vibe coder' or indie SaaS founder who built their product with an AI coding assistant and knows it looks generic, but has no design background and can't afford a designer.",
+  "business_use_cases": [
+    "An indie founder runs a design audit on their AI-built landing page before launch, catching the same gray-text-on-gradient look every AI-generated site seems to have.",
+    "A freelance developer offers a 'polish pass' add-on service: take a client's AI-built app and make it look professionally designed before it ships to real users.",
+    "A no-code/low-code agency bundles this into their delivery checklist so every AI-assisted project gets a consistent quality bar before handoff."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a fixed-price 'de-slop my AI app' design review and fix service for indie founders who built with AI tools.", "revenue_model": "one-off" },
+    { "idea": "Build a hosted dashboard version that continuously audits a client's live site and reports design/accessibility issues.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, run critique and audit against five popular AI-app-builder showcase sites, write up the common slop patterns you find, and offer a paid fix-it service to the worst offenders.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-30T12:04:39Z"
+}

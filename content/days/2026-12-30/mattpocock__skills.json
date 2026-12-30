@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 361696,
+  "stars_today": 1134,
+  "one_liner": "A set of pre-written playbooks that teach an AI coding assistant how a disciplined senior engineer actually works, instead of letting it guess.",
+  "buyer": "A startup's engineering lead who has several developers using AI coding tools and wants consistent, well-planned output instead of each person getting different quality from the same assistant.",
+  "business_use_cases": [
+    "An engineering manager rolls these skills out team-wide so every developer's AI assistant follows the same planning-before-coding discipline, cutting rework from misunderstood requirements.",
+    "A fractional CTO installs this skill set as a standard part of onboarding every new client's codebase to an AI workflow, as a billable setup step.",
+    "A coding bootcamp or training company builds a paid course teaching junior engineers 'how to work with AI agents properly' using this repo as the backbone."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a paid 'AI engineering workflow setup' service for small dev teams, installing and customizing this skill set for their stack.", "revenue_model": "one-off" },
+    { "idea": "Run a recurring newsletter or course teaching advanced use of these skills, monetized via subscription.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, package a 'client onboarding kit' that installs this skill set plus a short video walkthrough, and sell it as a fixed-price add-on to freelance dev clients.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-30T12:04:39Z"
+}
