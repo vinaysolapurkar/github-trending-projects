@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "owner": "hatchet-dev",
+  "name": "hatchet",
+  "full_name": "hatchet-dev/hatchet",
+  "url": "https://github.com/hatchet-dev/hatchet",
+  "description": "An orchestration engine for background tasks, AI agents, and durable workflows",
+  "language": "Go",
+  "stars_total": 8597,
+  "stars_today": 22,
+  "one_liner": "Infrastructure that reliably runs background jobs and AI agent tasks for a company's software, making sure things like 'send this email' or 'run this AI workflow' actually finish even if something crashes.",
+  "buyer": "A CTO or platform engineer at a growing startup whose homemade job queue keeps silently dropping tasks or getting stuck, and who doesn't want to build this plumbing themselves.",
+  "business_use_cases": [
+    "A fintech startup uses it to guarantee every payment-processing workflow step completes and retries correctly, even across server restarts.",
+    "An AI SaaS company runs its multi-step agent pipelines (fetch data, call model, write result) on it so a crashed worker doesn't silently lose a customer's job.",
+    "A marketing automation company uses its scheduling and rate-limiting features to safely run large email or SMS campaigns without violating provider rate limits."
+  ],
+  "money_ideas": [
+    { "idea": "Use Hatchet Cloud, their own hosted offering, instead of self-hosting, paying a monthly fee scaled to task volume — this is literally their own business model.", "revenue_model": "subscription" },
+    { "idea": "A consultancy offers 'reliable background jobs in a week' implementation packages for startups migrating off a homegrown cron or queue system.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, migrate one flaky cron job or queue at a small client's company onto it and bill them for the peace of mind.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-31T12:05:00Z"
+}

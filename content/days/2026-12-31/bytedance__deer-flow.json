@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "owner": "bytedance",
+  "name": "deer-flow",
+  "full_name": "bytedance/deer-flow",
+  "url": "https://github.com/bytedance/deer-flow",
+  "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+  "language": "Python",
+  "stars_total": 88015,
+  "stars_today": 329,
+  "one_liner": "A ready-made 'brain' for building AI agents that can research, write code, and complete long multi-step jobs on their own, instead of building that plumbing from scratch.",
+  "buyer": "A product team at a mid-size company that wants to ship an internal 'AI analyst' (for market research or report generation) but doesn't have the resources to build an agent framework in-house.",
+  "business_use_cases": [
+    "A market-research team builds an internal tool where the harness researches a topic across the web and competitors and writes a structured report, cutting analyst time from days to hours.",
+    "An agency builds a client-facing slide-deck generator on top of it, since users already report using it for exactly this.",
+    "A data team automates recurring dashboard-building tasks by having the harness fetch, clean, and visualize data on a schedule."
+  ],
+  "money_ideas": [
+    { "idea": "Build a narrow, packaged vertical product on top of it, such as 'AI market research analyst as a service', and sell subscriptions to the finished product rather than the framework.", "revenue_model": "subscription" },
+    { "idea": "Offer implementation and customization services for companies that want a harness-based internal tool but lack in-house AI engineers.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, wire up one narrow use case (e.g. 'research and summarize competitor X weekly') and sell it as a $99/month report to five small businesses in the same niche.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-31T12:05:00Z"
+}

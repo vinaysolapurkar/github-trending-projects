@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 363082,
+  "stars_today": 1482,
+  "one_liner": "A packaged set of habits and checklists that make AI coding assistants like Claude Code or Cursor behave more like a careful senior engineer instead of a sloppy one.",
+  "buyer": "A freelance developer or small dev-shop owner who bills clients by outcome and loses money when their AI assistant over-engineers or misunderstands a spec.",
+  "business_use_cases": [
+    "A freelance developer installs these skills so client projects get consistent, reviewable AI-written code instead of bloated first drafts that need expensive rework.",
+    "A coding bootcamp licenses a customized version to teach students disciplined habits for working with AI pair programmers.",
+    "An agency standardizes every client repo on these skills so junior staff get senior-level guardrails on day one."
+  ],
+  "money_ideas": [
+    { "idea": "Sell a deeper, paid tier of the skill pack with industry-specific templates and support, alongside the free open-source base.", "revenue_model": "subscription" },
+    { "idea": "Monetize the author's existing newsletter audience with a paid course on working productively with AI coding agents.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, package three or four of these skills into a one-hour paid workshop for a local dev meetup or bootcamp.",
+  "opportunity_rating": 2,
+  "generated_at": "2026-12-31T12:05:00Z"
+}

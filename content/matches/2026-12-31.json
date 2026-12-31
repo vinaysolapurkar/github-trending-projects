@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-31",
+  "matches": [
+    { "problem_id": "p001", "repo": "shinyobjectz/raea", "why": "Raea's agent-driven engine cuts video by spoken words and auto-updates captions when the cut changes, directly cutting manual short-form video editing time.", "confidence": "medium" },
+    { "problem_id": "p002", "repo": null, "why": "No product-photography or image-generation tool trended today." },
+    { "problem_id": "p003", "repo": "bytedance/deer-flow", "why": "Its harness explicitly ships persistent memory for its agents, which is the missing piece that lets an agent remember project context across sessions instead of starting cold each time.", "confidence": "medium" },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "These skills exist specifically to stop AI coding agents producing verbose, over-engineered output by giving them a shared project glossary and disciplined planning habits.", "confidence": "high" },
+    { "problem_id": "p005", "repo": "opendatalab/MinerU", "why": "It turns a pile of PDFs and scanned articles into clean, structured, searchable text, which is exactly the organizing step a researcher needs.", "confidence": "high" },
+    { "problem_id": "p006", "repo": "shinyobjectz/raea", "why": "It can generate motion graphics and 3D scenes entirely from code, letting a creator build explainer visuals for a news story without filming any footage.", "confidence": "high" },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics-specific tool trended today." },
+    { "problem_id": "p008", "repo": null, "why": "No self-hostable private chat or RAG tool trended today; we'll notify when one does." },
+    { "problem_id": "p009", "repo": null, "why": "MiniCPM-o can speak synthesized output, but it's built for live duplex interaction, not batch narration of written blog posts — not a real fit yet." },
+    { "problem_id": "p010", "repo": null, "why": "No self-hosted note-taking app trended today." },
+    { "problem_id": "p011", "repo": "mattpocock/skills", "why": "Its domain-modeling and glossary skills are built to help an agent, and by extension a new hire, decode an unfamiliar codebase's jargon and structure quickly.", "confidence": "medium" },
+    { "problem_id": "p012", "repo": "bytedance/deer-flow", "why": "It bundles memory, tools, and sub-agent orchestration out of the box, giving a first-time builder a working foundation to build an AI product on without architecting an agent framework themselves.", "confidence": "medium" },
+    { "problem_id": "p013", "repo": null, "why": "No inventory-management tool trended today." }
+  ]
+}

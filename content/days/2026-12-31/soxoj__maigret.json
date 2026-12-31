@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "owner": "soxoj",
+  "name": "maigret",
+  "full_name": "soxoj/maigret",
+  "url": "https://github.com/soxoj/maigret",
+  "description": "Collect a dossier on a person by username from 30K websites",
+  "language": "Python",
+  "stars_total": 42603,
+  "stars_today": 134,
+  "one_liner": "Given just a username, it checks tens of thousands of websites and builds a single report of every account that person likely owns.",
+  "buyer": "A corporate trust-and-safety or fraud-investigations analyst who needs to verify whether an applicant or customer's claimed identity matches a real, consistent online footprint.",
+  "business_use_cases": [
+    "A background-check company adds a username-footprint report as a line item to its standard pre-employment screening package.",
+    "An HR team flags a candidate whose resume claims differ sharply from what their public online footprint actually shows.",
+    "A marketplace's trust-and-safety team investigates a reported scammer account by tracing the username across other platforms to find a pattern of prior fraud."
+  ],
+  "money_ideas": [
+    { "idea": "Wrap it in a simple paid web tool: a customer pastes a username, pays per report, and gets back a clean formatted summary.", "revenue_model": "usage" },
+    { "idea": "License it as an add-on module inside an existing background-check or fraud-investigation SaaS product.", "revenue_model": "subscription" }
+  ],
+  "steal_this": "This weekend, build a one-page tool that takes a username, runs it, and emails back a formatted report for a small one-time fee — a minimum-viable OSINT report service for legitimate screening use.",
+  "opportunity_rating": 3,
+  "generated_at": "2026-12-31T12:05:00Z"
+}

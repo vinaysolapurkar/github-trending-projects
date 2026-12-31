@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "owner": "firecrawl",
+  "name": "firecrawl",
+  "full_name": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "language": "TypeScript",
+  "stars_total": 226909,
+  "stars_today": 1192,
+  "one_liner": "Turns any website into clean, structured data that an AI agent can actually read and act on — like a universal API for the entire web.",
+  "buyer": "A startup founder building an AI product (research assistant, price tracker, lead-gen tool) who needs reliable web data but doesn't want to build and maintain a scraping team.",
+  "business_use_cases": [
+    "A sales-intelligence startup uses it to pull fresh company and pricing data from thousands of competitor websites daily to feed its lead database.",
+    "A due-diligence or market-research firm builds an automated report that scrapes and summarizes public filings, news, and competitor sites for a client in minutes instead of days.",
+    "An AI shopping assistant searches and reads product pages live so its recommendations use current prices and stock, not stale data."
+  ],
+  "money_ideas": [
+    { "idea": "Resell usage-based access as part of a vertical SaaS, such as competitor price monitoring for e-commerce brands, marking up the underlying API cost.", "revenue_model": "subscription" },
+    { "idea": "Build and sell pre-built 'scrape and summarize' agent templates for common business research tasks on top of the existing API.", "revenue_model": "usage" }
+  ],
+  "steal_this": "This weekend, build a tiny tool that watches five competitors' pricing pages and emails a client the moment a price changes — a classic lightweight SaaS built entirely on Firecrawl's search and scrape API.",
+  "opportunity_rating": 5,
+  "generated_at": "2026-12-31T12:05:00Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "2026-12-31-001",
+  "date": "2026-12-31",
+  "repo_a": "soxoj/maigret",
+  "repo_b": "firecrawl/firecrawl",
+  "title": "FullTrace: one username, one readable dossier",
+  "pitch": "Maigret finds every account a username likely owns across tens of thousands of sites — but it hands back a list of links, not an answer. Firecrawl turns raw web pages into clean, LLM-ready text. Chain them: feed Maigret's hit list straight into Firecrawl, then have an AI summarize bios, post history, and profile details across every platform into one readable dossier. The buyer is a trust-and-safety team vetting a reported scammer, a background-check vendor adding a 'public footprint' add-on to its screening package, or an HR team verifying that a candidate's resume matches a consistent, real online presence.",
+  "why_now": "Maigret's username enumeration and Firecrawl's clean web-scraping both trended the same day, and neither alone produces a usable report — Maigret gives links, Firecrawl gives text, and only together do they give an AI something it can actually read and turn into a verdict."
+}

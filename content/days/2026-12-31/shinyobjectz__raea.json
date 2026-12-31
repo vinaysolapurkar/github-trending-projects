@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "owner": "shinyobjectz",
+  "name": "raea",
+  "full_name": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+  "language": "TypeScript",
+  "stars_total": 8978,
+  "stars_today": 1489,
+  "one_liner": "Lets an AI agent make videos, animated ads, and motion graphics on your own computer, rendering many versions of the same ad (different openings, sizes, prices) far faster than tools like Remotion.",
+  "buyer": "A performance-marketing agency or in-house growth team that needs dozens of ad variants (different hooks, aspect ratios, offers) for A/B testing across platforms every week.",
+  "business_use_cases": [
+    "A growth marketing agency generates 20 variants of the same ad (different openings, captions, 9:16 and 1:1 crops) for a client's ad test in under a minute instead of a day of editor time.",
+    "An e-commerce brand automatically regenerates its entire ad set whenever a price or promo changes, since the engine reuses shared footage and only re-renders the changed parts.",
+    "A small game studio prototypes a playable ad or mini-game directly from the same codebase used for its marketing video."
+  ],
+  "money_ideas": [
+    { "idea": "Offer a managed ad-variant generation service for DTC brands, billed per campaign or per month.", "revenue_model": "subscription" },
+    { "idea": "Sell a template marketplace of pre-built, parameterized ad scenes that marketers can fill in with their own brand assets.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "This weekend, build one parameterized ad template (hook, product shot, CTA) and offer a local e-commerce shop ten ready-to-run variants for a flat fee, delivered the same week.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-31T12:05:00Z"
+}

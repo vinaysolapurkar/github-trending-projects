@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-31",
+  "owner": "physicsdolphin",
+  "name": "nv-uefi-unlocker",
+  "full_name": "physicsdolphin/nv-uefi-unlocker",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker (SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable systems (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20/30/40 & GTX 16 Series.",
+  "language": "Rust",
+  "stars_total": 6908,
+  "stars_today": 1777,
+  "one_liner": "A tool that tricks a cheaper NVIDIA graphics card's firmware into unlocking performance features the manufacturer deliberately disabled to sell pricier models.",
+  "buyer": "Honestly, there is no legitimate buyer here — this is a hobbyist tool for people who want more performance from hardware they already own, not a foundation for a business.",
+  "business_use_cases": [
+    "A PC hobbyist unlocks extra compute and Tensor cores on a cheaper GPU they already own to get more AI or gaming performance for free.",
+    "A hardware reviewer or YouTuber documents the unlock for content and ad revenue, since 'cheap card unlocked into expensive card' reliably drives views.",
+    "The most 'business-like' use would be buying cheap unlock-capable GPUs, unlocking them, and reselling at a markup — but that is exactly the arbitrage against NVIDIA's own product segmentation that its terms of service and warranty exist to prevent."
+  ],
+  "money_ideas": [
+    { "idea": "A one-off paid guide or video walkthrough for specific GPU models could earn modest tip or ad income, but it is not a durable or defensible business.", "revenue_model": "one-off" }
+  ],
+  "steal_this": "Honestly, there isn't a responsible weekend business here: this modifies hardware firmware, almost certainly breaches NVIDIA's terms and warranty, and sits in a legal gray area. Skip it as a business idea.",
+  "opportunity_rating": 1,
+  "generated_at": "2026-12-31T12:05:00Z"
+}

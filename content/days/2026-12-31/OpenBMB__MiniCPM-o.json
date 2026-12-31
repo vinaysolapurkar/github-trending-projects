@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-31",
+  "owner": "OpenBMB",
+  "name": "MiniCPM-o",
+  "full_name": "OpenBMB/MiniCPM-o",
+  "url": "https://github.com/OpenBMB/MiniCPM-o",
+  "description": "See, listen, and speak while thinking and acting.",
+  "language": "Python",
+  "stars_total": 27850,
+  "stars_today": 208,
+  "one_liner": "An AI model that can watch video, listen, talk back, and take actions all at the same time — like a real-time assistant that sees and hears the world instead of just reading text.",
+  "buyer": "A product manager at a hardware or customer-service company building a voice-and-camera assistant (smart glasses, drive-thru kiosk, in-car assistant) who needs this to run efficiently, even on-device.",
+  "business_use_cases": [
+    "A drive-thru or retail kiosk vendor builds a voice assistant that watches the customer and the order screen simultaneously, catching mistakes a voice-only system would miss.",
+    "A smart-glasses or AR startup uses its on-device, low-power mode to add a real-time 'ask about what I'm looking at' feature without expensive cloud inference.",
+    "A call-center software vendor adds live video support, for example insurance adjustors reviewing visible damage, where the AI watches, listens, and summarizes in real time."
+  ],
+  "money_ideas": [
+    { "idea": "License the on-device deployment as an embedded component to hardware makers (glasses, kiosks, robots), charged per device or per SDK seat.", "revenue_model": "subscription" },
+    { "idea": "Offer a hosted API wrapper, simpler than the raw model, for startups who want full-duplex voice-and-vision without managing their own GPUs.", "revenue_model": "usage" }
+  ],
+  "steal_this": "This weekend, build a narrow demo — a camera-and-mic app that watches someone assemble furniture and corrects their mistakes out loud — and pitch it to one company in that niche.",
+  "opportunity_rating": 4,
+  "generated_at": "2026-12-31T12:05:00Z"
+}
