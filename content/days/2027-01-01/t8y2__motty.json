@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "t8y2",
+  "name": "motty",
+  "full_name": "t8y2/motty",
+  "url": "https://github.com/t8y2/motty",
+  "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+  "language": "Go",
+  "stars_total": 6578,
+  "stars_today": 271,
+  "one_liner": "A single desktop app that combines a terminal, file transfer, remote screen viewing, and an AI assistant for managing remote servers, so IT staff don't need five separate programs.",
+  "buyer": "A freelance DevOps/sysadmin contractor managing dozens of client servers who wants one tool instead of juggling a terminal app, an FTP client, and a separate remote-desktop viewer.",
+  "business_use_cases": [
+    "A managed-hosting provider standardizes its support team on Motty, cutting the number of tools new hires must learn.",
+    "A home-lab/self-hosting community runs the Docker web build so non-technical users can manage a home server from a browser.",
+    "A small agency offering 'server management as a service' uses the built-in AI assistant to draft routine maintenance scripts live in the terminal."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a hosted/managed version of the browser build for teams who don't want to self-host it, charged per seat.",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Build and sell curated host-monitoring dashboard templates on top of Motty for a specific hosting niche (e.g. game server hosts).",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Package Motty plus a handful of pre-configured host profiles and monitoring dashboards as a 'zero-setup server toolkit' for one hosting niche, and sell it as a paid template this weekend.",
+  "opportunity_rating": 2,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

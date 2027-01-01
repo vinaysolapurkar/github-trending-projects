@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "soxoj",
+  "name": "maigret",
+  "full_name": "soxoj/maigret",
+  "url": "https://github.com/soxoj/maigret",
+  "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+  "language": "Python",
+  "stars_total": 43281,
+  "stars_today": 683,
+  "one_liner": "Type in a username and this tool checks 30,000 websites to build a dossier of every account that person might own, no API keys needed.",
+  "buyer": "A dating-safety or trust-and-safety consultant who vets profiles for clients before a first date or a business deal.",
+  "business_use_cases": [
+    "A dating app's trust-and-safety team flags users reusing known scam usernames across other platforms.",
+    "A journalist verifies a source's claimed identity by cross-checking their username footprint before publishing a story.",
+    "A small-business owner vets a freelancer or contractor's online presence before wiring a deposit, catching impersonation or inconsistent history."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'background check lite' report service for online daters or gig-economy clients, priced per search.",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Build a SaaS wrapper with a clean UI and monthly search credits for small trust-and-safety teams who don't want to run Python scripts.",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Build a simple paid web form this weekend — someone enters a username, pays $3, gets a cleaned-up PDF dossier instead of raw CLI output.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "hatchet-dev",
+  "name": "hatchet",
+  "full_name": "hatchet-dev/hatchet",
+  "url": "https://github.com/hatchet-dev/hatchet",
+  "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "language": "Go",
+  "stars_total": 8903,
+  "stars_today": 313,
+  "one_liner": "A system that reliably runs background jobs and AI agent tasks for a company's app — retrying failures automatically, queuing work fairly, and showing a live dashboard of what's running — without needing a team of infrastructure engineers to build it.",
+  "buyer": "A backend engineering lead at a growing startup who's outgrown simple cron jobs and needs reliable task queuing for AI agent workflows but doesn't want to build or maintain that infrastructure themselves.",
+  "business_use_cases": [
+    "An AI SaaS company uses Hatchet to orchestrate multi-step agent workflows (research, then draft, then review) with automatic retries on failure.",
+    "A fintech processes nightly batch jobs (reconciliation, reporting) with Hatchet's durability guarantees instead of a fragile cron setup.",
+    "A marketing-automation startup runs customer email sequences as durable, pausable workflows that survive server restarts."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Use Hatchet Cloud as the backend and sell a vertical workflow-automation product on top, billed per workflow run.",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "Offer a self-hosting setup and consulting service for companies who want to run Hatchet on their own infrastructure for compliance reasons.",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build a small 'AI agent pipeline' for one narrow task (e.g. scrape leads, enrich, draft outreach email) on Hatchet this weekend, and sell access to the finished workflow as a subscription tool.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

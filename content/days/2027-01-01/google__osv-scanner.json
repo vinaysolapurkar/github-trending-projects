@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "google",
+  "name": "osv-scanner",
+  "full_name": "google/osv-scanner",
+  "url": "https://github.com/google/osv-scanner",
+  "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+  "language": "Go",
+  "stars_total": 12390,
+  "stars_today": 358,
+  "one_liner": "A free tool from Google that scans your project's dependency list and tells you which of them have known security holes, across almost any programming language.",
+  "buyer": "A compliance officer at a company that needs to prove to enterprise customers or auditors that its software supply chain is checked for known vulnerabilities.",
+  "business_use_cases": [
+    "A dev agency adds automated OSV-Scanner checks into every client project's CI pipeline as a standard deliverable.",
+    "A fintech startup uses container-image scanning to satisfy a bank customer's vendor security questionnaire.",
+    "A managed-IT provider bundles dependency scanning and remediation guidance into its monthly security service for small-business clients."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'dependency health' subscription that runs OSV-Scanner weekly across a client's repos and emails a prioritized fix list.",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Sell a one-time 'pre-audit cleanup' engagement that scans and patches a company's entire dependency tree before a compliance review.",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Wrap OSV-Scanner in a GitHub Action template with a friendly Slack-notification layer and publish it as a free lead-gen tool for your security consulting business.",
+  "opportunity_rating": 2,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

@@ -1,0 +1,72 @@
+{
+  "date": "2027-01-01",
+  "matches": [
+    {
+      "problem_id": "p001",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p002",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p003",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p004",
+      "repo": "mattpocock/skills",
+      "why": "This is literally what the repo is for: skills that push engineers to review and simplify AI-written code instead of letting it sprawl.",
+      "confidence": "high"
+    },
+    {
+      "problem_id": "p005",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p006",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p007",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p008",
+      "repo": "unslothai/unsloth",
+      "why": "Running and fine-tuning models fully on local hardware means client data never leaves the firm's machines, which is the core requirement here.",
+      "confidence": "medium"
+    },
+    {
+      "problem_id": "p009",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p010",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p011",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p012",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    },
+    {
+      "problem_id": "p013",
+      "repo": null,
+      "why": "Nothing in today's trending list genuinely fits this problem; we'll notify when something does."
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "DavidHDev",
+  "name": "react-bits",
+  "full_name": "DavidHDev/react-bits",
+  "url": "https://github.com/DavidHDev/react-bits",
+  "description": "The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.",
+  "language": "JavaScript",
+  "stars_total": 56131,
+  "stars_today": 374,
+  "one_liner": "A free library of over 220 ready-made animated website effects — text reveals, particle backgrounds, hover cards — that a developer can copy-paste into a React site instead of building animations from scratch.",
+  "buyer": "A freelance web developer or small agency that needs a client's website to look impressive and modern without spending days hand-coding animations.",
+  "business_use_cases": [
+    "A freelance developer quickly makes a client's landing page feel premium, billing for the polish without the extra build time.",
+    "A SaaS startup builds an eye-catching marketing site using the background and text-animation components to stand out in a crowded market.",
+    "A template marketplace seller builds and sells a full portfolio or SaaS-landing-page template using these components as the foundation."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Buy React Bits Pro and build/sell finished website templates for a specific niche (coaches, SaaS, portfolios) to non-technical buyers.",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a 'make my site pop' add-on service to existing freelance web clients, using the component library to add animation for an extra fee.",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This weekend, build one polished landing-page template using React Bits components for a niche you know (e.g. personal trainers), and sell it on a template marketplace.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "OpenBMB",
+  "name": "MiniCPM-o",
+  "full_name": "OpenBMB/MiniCPM-o",
+  "url": "https://github.com/OpenBMB/MiniCPM-o",
+  "description": "See, listen, and speak while thinking and acting.",
+  "language": "Python",
+  "stars_total": 28201,
+  "stars_today": 365,
+  "one_liner": "An AI model that can watch video, listen to audio, and talk back in real time while thinking and taking actions — and it's small enough to run on a tablet instead of a data center.",
+  "buyer": "A robotics or smart-device startup building a voice-and-vision assistant that needs to run locally on-device for privacy or latency reasons.",
+  "business_use_cases": [
+    "A home-security camera company adds a local AI assistant that watches, narrates, and talks back without sending video to the cloud.",
+    "A retail kiosk vendor builds an in-store assistant that sees a shelf, answers shopper questions, and flags low stock — all on local hardware.",
+    "An accessibility device maker builds a wearable that describes surroundings aloud for visually impaired users, running offline on a tablet."
+  ],
+  "money_ideas": [
+    {
+      "idea": "License the model integration as part of a hardware + software bundle (camera or kiosk) sold to retailers.",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a developer SDK/API wrapper around MiniCPM-o for companies building voice-vision features, billed per device activated.",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This weekend, wire MiniCPM-o to a webcam and a cheap speaker to build a 'narrate what I'm doing' assistant demo — a working prototype of the accessibility use case above.",
+  "opportunity_rating": 4,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

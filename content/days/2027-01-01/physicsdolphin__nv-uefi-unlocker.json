@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-01",
+  "owner": "physicsdolphin",
+  "name": "nv-uefi-unlocker",
+  "full_name": "physicsdolphin/nv-uefi-unlocker",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+  "language": "Rust",
+  "stars_total": 8442,
+  "stars_today": 1568,
+  "one_liner": "Software that patches an NVIDIA graphics card's firmware before the operating system loads, switching on compute circuits and Tensor/RT hardware the factory disabled, so a cheap card performs closer to an expensive one.",
+  "buyer": "Honestly, no business buyer we'd recommend — the real audience is a hobbyist who already owns the card. Reselling 'unlocked' hardware without full disclosure is a fraud risk, not an opportunity.",
+  "business_use_cases": [
+    "A home-lab tinkerer squeezes more local AI inference out of a GPU they already own instead of buying new hardware.",
+    "A hardware-hacking club or electronics course uses the project to teach firmware analysis and silicon binning.",
+    "A benchmarking enthusiast documents real per-model unlock gains for the open compatibility matrix, as a hobby contribution."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Run a small paid Discord/Patreon offering curated, safety-tested unlock profiles and troubleshooting support to fellow hobbyists.",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Nothing to build a real business on this weekend. If you own a supported card, read the compatibility matrix and weigh the warranty/stability risk yourself — this is a hobbyist tool, not a startup idea.",
+  "opportunity_rating": 1,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

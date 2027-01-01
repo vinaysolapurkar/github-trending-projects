@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "NVIDIA",
+  "name": "SkillEvaluator",
+  "full_name": "NVIDIA/SkillEvaluator",
+  "url": "https://github.com/NVIDIA/SkillEvaluator",
+  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+  "language": "Python",
+  "stars_total": 5418,
+  "stars_today": 153,
+  "one_liner": "A quality-and-security checker for the 'skill' files that plug into AI coding assistants like Claude Code or Codex, catching bad, insecure, or duplicate skills before a team installs them.",
+  "buyer": "An engineering platform team at a large company rolling out AI coding assistants org-wide that needs to vet third-party skills before employees install them.",
+  "business_use_cases": [
+    "An enterprise platform team runs SkillEvaluator in CI to block unsafe or low-quality skills from being merged into the company's internal skill library.",
+    "A skill marketplace (a plugin store for AI agents) uses it to automatically badge listings as 'verified' before publishing them.",
+    "A consultancy selling custom AI-agent skills to clients runs the evaluator on its own product before delivery, as a quality guarantee."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'verified skill' certification service for marketplaces and vendors, charged per submission.",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Sell an enterprise dashboard/SaaS that continuously monitors an org's installed skills for drift, security issues, and quality regressions.",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This weekend, run SkillEvaluator against every skill you or your team has written, fix what it flags, and offer a 'skill audit' service to other small teams building AI agent skills.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

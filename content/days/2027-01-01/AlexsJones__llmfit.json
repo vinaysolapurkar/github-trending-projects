@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "AlexsJones",
+  "name": "llmfit",
+  "full_name": "AlexsJones/llmfit",
+  "url": "https://github.com/AlexsJones/llmfit",
+  "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+  "language": "Rust",
+  "stars_total": 42278,
+  "stars_today": 37,
+  "one_liner": "A command-line tool that checks your computer's chip, memory, and graphics card and tells you exactly which AI models will actually run well on it, instead of guessing and wasting hours on downloads that crash.",
+  "buyer": "An IT manager at a mid-size company deciding which local AI models to deploy across a mixed fleet of laptops and GPU servers, without trial-and-error.",
+  "business_use_cases": [
+    "A systems integrator selling 'AI-in-a-box' workstations uses llmfit to spec the right hardware for the model a client wants to run.",
+    "An MLOps consultant plans GPU cluster capacity for a client's self-hosted model deployment using cluster mode before any hardware is bought.",
+    "A hardware reseller markets PCs with a 'runs Llama/Qwen locally' badge, verified against llmfit's compatibility engine."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a paid 'hardware sizing report' service for companies planning local AI deployments, built on llmfit's cluster planner.",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Partner with a hardware reseller to certify PC builds as verified-compatible with popular open models, earning a referral fee per sale.",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Build a simple web form this weekend: a user pastes their PC specs, you run llmfit server-side, and return a one-page 'here's what you can run' PDF — charge $5 per report.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

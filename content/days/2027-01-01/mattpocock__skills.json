@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 364095,
+  "stars_today": 1052,
+  "one_liner": "A curated set of ready-made 'skill' playbooks that plug into Claude Code, Codex and similar coding assistants, teaching them specific engineering habits like grilling you for requirements before coding or writing in plain language instead of jargon.",
+  "buyer": "An engineering lead at a 20-50 person startup who wants every developer's AI assistant to follow the same requirements-gathering and code-review discipline without writing it from scratch.",
+  "business_use_cases": [
+    "A dev-tools consultancy packages a customized skill set for a client's stack and sells it as part of an AI-assistant onboarding engagement.",
+    "A coding bootcamp licenses a 'junior engineer discipline' skill pack so students' AI assistants reinforce good habits instead of enabling shortcuts.",
+    "An engineering manager standardizes skill packs across the team's repos to cut code-review back-and-forth caused by inconsistent AI output."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Sell a premium, industry-specific skill pack (e.g. fintech compliance checks, HIPAA-aware code review) as a one-time download with lifetime updates.",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a hosted 'skills-as-a-service' subscription that auto-syncs and updates skill packs across a whole organization's repos.",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Fork the repo, write one new skill for a specific painful workflow at your own job (e.g. 'write the Jira ticket the way our PM likes it'), and sell it as a $19 one-off pack this weekend.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

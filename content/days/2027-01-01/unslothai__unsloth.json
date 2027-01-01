@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "unslothai",
+  "name": "unsloth",
+  "full_name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+  "language": "Python",
+  "stars_total": 86342,
+  "stars_today": 336,
+  "one_liner": "A desktop app and toolkit that runs and fine-tunes AI models on your own computer twice as fast using a fraction of the memory, instead of renting expensive cloud GPUs.",
+  "buyer": "A machine-learning engineer at a startup who needs to customize an open-source model on a budget, without paying for cloud GPU training hours.",
+  "business_use_cases": [
+    "A legal-tech startup fine-tunes a small open model on its own contract templates locally, avoiding sending sensitive documents to a cloud API.",
+    "An ML consultancy offers fixed-price 'fine-tune your model for $X' packages to clients, using Unsloth to keep its own compute costs low.",
+    "A hardware reseller bundles workstations pre-configured with Unsloth for small AI teams who want to train models in-house."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Offer a 'done-for-you fine-tuning' service: the client provides data, you deliver a tuned model using Unsloth's efficiency gains, priced per project.",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Run a hosted fine-tuning-as-a-service platform on top of Unsloth's kernels, billed by GPU-hour used.",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "This weekend, fine-tune a small open model on a narrow task (e.g. customer-support tone for one company) using Unsloth on a single GPU, and pitch the result as a $500 proof-of-concept to a local business.",
+  "opportunity_rating": 4,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

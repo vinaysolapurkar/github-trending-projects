@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "firecrawl",
+  "name": "firecrawl",
+  "full_name": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "language": "TypeScript",
+  "stars_total": 227785,
+  "stars_today": 912,
+  "one_liner": "A service that turns any website into clean text or structured data an AI program can use, plus a library of real data sources like company filings and court records it can pull from directly.",
+  "buyer": "A product manager building an AI research or shopping-comparison app who needs reliable, clean web data without building and maintaining their own scraper.",
+  "business_use_cases": [
+    "A legal-tech startup pulls court records and company filings through Alexandria to auto-draft due-diligence reports.",
+    "A price-comparison app scrapes competitor product pages nightly to update its own pricing recommendations.",
+    "An AI customer-support bot scrapes a company's own help docs and competitors' docs to answer questions with current information."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Build a vertical 'scrape + analyze' SaaS for one industry (e.g. real estate listings or job postings) on top of Firecrawl's API.",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Resell Firecrawl-powered scraping as a pay-per-page data feed to smaller companies that don't want to manage scraping infrastructure.",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "This weekend, build a 'watch this page, tell me when it changes' alert tool for one use case (restock alerts, competitor price drops) using Firecrawl's scrape API and a cron job.",
+  "opportunity_rating": 4,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

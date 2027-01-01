@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "KeygraphHQ",
+  "name": "shannon",
+  "full_name": "KeygraphHQ/shannon",
+  "url": "https://github.com/KeygraphHQ/shannon",
+  "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+  "language": "TypeScript",
+  "stars_total": 56198,
+  "stars_today": 450,
+  "one_liner": "An AI that reads your app's source code, figures out how a hacker could break in, and then actually tries the attack to prove whether the weakness is real — instead of just handing you a list of maybe-problems.",
+  "buyer": "A seed-to-Series-A startup's CTO who can't afford a $30k annual penetration test but needs to show investors or enterprise customers that security gets checked before every release.",
+  "business_use_cases": [
+    "A startup runs Shannon in CI on every pull request so a real exploit attempt gates risky code before it reaches production.",
+    "A security-conscious SaaS company runs it monthly and includes the proof-of-concept report in its SOC 2 evidence package.",
+    "A boutique security consultancy uses the open-source agent for first-pass triage before a human pentester takes over confirmed findings."
+  ],
+  "money_ideas": [
+    {
+      "idea": "Resell 'continuous pentesting as a service' to small SaaS companies, running Shannon on their repos and delivering a monthly report.",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Offer a one-time pre-launch security audit package for startups about to raise funding or sign their first enterprise customer.",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "This weekend, run Shannon against your own side project, fix what it finds, and publish the before/after report as a portfolio piece to land your first paid security-audit client.",
+  "opportunity_rating": 4,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

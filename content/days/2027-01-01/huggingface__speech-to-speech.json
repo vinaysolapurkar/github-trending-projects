@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-01",
+  "owner": "huggingface",
+  "name": "speech-to-speech",
+  "full_name": "huggingface/speech-to-speech",
+  "url": "https://github.com/huggingface/speech-to-speech",
+  "description": "Build voice agents with open-source models",
+  "language": "Python",
+  "stars_total": 14454,
+  "stars_today": 258,
+  "one_liner": "A toolkit for building voice assistants that listen, think, and talk back in real time, running entirely on your own computer instead of calling a cloud API.",
+  "buyer": "A robotics or smart-speaker startup that needs a voice assistant but can't send customer audio to a third-party cloud for cost or privacy reasons.",
+  "business_use_cases": [
+    "A robotics company (as already done with Reachy Mini) ships a companion robot with an offline voice brain.",
+    "A call-center software vendor offers an on-premises voice-agent option for clients in regulated industries who can't use cloud AI voice APIs.",
+    "A smart-home device maker builds a local voice assistant for privacy-conscious customers who don't want an always-on cloud mic."
+  ],
+  "money_ideas": [
+    {
+      "idea": "License the pipeline as the voice backend inside a hardware product (robot, smart speaker, kiosk), bundled into the device price.",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Offer a managed on-premises deployment and support subscription for enterprises needing private voice AI.",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This weekend, wire this up to a Raspberry Pi and a cheap mic/speaker to build an offline voice assistant demo for one narrow task (kitchen timer, intercom), and show it off as a portfolio piece.",
+  "opportunity_rating": 4,
+  "generated_at": "2027-01-01T12:07:59.526Z"
+}

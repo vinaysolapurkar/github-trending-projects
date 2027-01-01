@@ -1,0 +1,9 @@
+{
+  "id": "2027-01-01-001",
+  "date": "2027-01-01",
+  "repo_a": "firecrawl/firecrawl",
+  "repo_b": "soxoj/maigret",
+  "title": "DossierBot: Instant People & Company Due-Diligence Reports",
+  "pitch": "Chain Maigret's username sweep with Firecrawl's scraping and Alexandria data sources to build a 'one name in, one clean PDF out' due-diligence tool. Maigret finds every account a username touches; Firecrawl then scrapes each profile, plus relevant company filings or court records, and normalizes it all into readable Markdown. Package it as a $10-30 per-report web tool aimed at landlords vetting tenants, small businesses vetting new freelancers or vendors, and online daters who want a quick safety check before meeting someone — a lighter, cheaper alternative to full background-check services, built entirely on two open-source tools.",
+  "why_now": "Firecrawl's Alexandria library (company filings, court records) just extended from pure web scraping into structured public-record lookups, which is exactly the missing piece to turn Maigret's raw account list into a trustworthy report instead of a pile of links — both repos trended the same day, making the combination unusually easy to justify to a non-technical buyer right now."
+}
