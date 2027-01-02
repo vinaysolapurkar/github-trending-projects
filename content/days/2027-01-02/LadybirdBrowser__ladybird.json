@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "owner": "LadybirdBrowser",
+  "name": "ladybird",
+  "full_name": "LadybirdBrowser/ladybird",
+  "url": "https://github.com/LadybirdBrowser/ladybird",
+  "description": "Truly independent web browser",
+  "language": "Rust",
+  "stars_total": 73778,
+  "stars_today": 399,
+  "one_liner": "A brand-new web browser built completely from scratch, not based on Chrome or Firefox's code.",
+  "buyer": "No direct small-business buyer — this is foundational open-source infrastructure, more relevant to browser vendors, privacy researchers, and standards bodies than to someone looking to start a business.",
+  "business_use_cases": [
+    "A privacy-focused device maker could ship it as the default browser on a niche hardware product",
+    "A research lab uses it as a clean, standards-only testbed for studying how websites render without big-browser quirks"
+  ],
+  "money_ideas": [
+    {
+      "idea": "None realistic for an individual — this is a multi-year engine-building effort, not a weekend business",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Honestly, nothing buildable this weekend. It's alpha software and a long-term engineering project, not raw material for a quick business.",
+  "opportunity_rating": 1,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

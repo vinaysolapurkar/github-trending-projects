@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "owner": "physicsdolphin",
+  "name": "nv-uefi-unlocker",
+  "full_name": "physicsdolphin/nv-uefi-unlocker",
+  "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+  "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 10 Series.",
+  "language": "Rust",
+  "stars_total": 10417,
+  "stars_today": 1978,
+  "one_liner": "A tool that reaches into a gaming NVIDIA graphics card before Windows even starts and switches on compute circuitry the manufacturer disabled, so a cheaper card acts like a pricier one.",
+  "buyer": "Not really a business buyer — mostly hobbyist PC builders and crypto/AI tinkerers trying to squeeze more tensor performance out of a GPU they already own.",
+  "business_use_cases": [
+    "A small GPU-rental shop secretly unlocks budget cards to rent them out at enterprise-card prices",
+    "A PC refurbisher 'upgrades' used GTX cards before resale, misrepresenting their real performance tier",
+    "A home-lab AI tinkerer squeezes extra tensor throughput out of an old card instead of buying a new one"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid 'pro unlock' service bundled with a refurbished-GPU resale business",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Nothing worth shipping here. This modifies silicon below the OS and outside the vendor's warranty and licensing terms; any commercial use of it (reselling 'upgraded' hardware, renting it out as a higher tier) is a fraud and liability risk, not a weekend project.",
+  "opportunity_rating": 1,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

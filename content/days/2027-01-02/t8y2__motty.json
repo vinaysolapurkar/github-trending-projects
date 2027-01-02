@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "owner": "t8y2",
+  "name": "motty",
+  "full_name": "t8y2/motty",
+  "url": "https://github.com/t8y2/motty",
+  "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+  "language": "Go",
+  "stars_total": 7230,
+  "stars_today": 644,
+  "one_liner": "One app that replaces a pile of separate tools (terminal, file transfer, remote screen viewer, AI helper) for anyone who manages servers.",
+  "buyer": "A freelance sysadmin or small managed-service-provider (MSP) who juggles dozens of client servers and is tired of switching between five different remote-access tools.",
+  "business_use_cases": [
+    "An MSP standardizes all technicians on it so every client server's SSH, file transfer, and remote desktop access lives in one audited tool",
+    "A solo DevOps freelancer uses the built-in AI assistant to get instant help diagnosing a server issue without leaving the terminal session",
+    "A NAS/homelab reseller bundles the Docker-based browser version so non-technical customers can manage their own box through a web page"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Bundle it as the standard toolkit in a managed-server support retainer for small-business clients",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "If you freelance doing server support, switch your whole toolkit to it this weekend and advertise 'AI-assisted server support' as a differentiator to small-business clients who don't have in-house IT.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

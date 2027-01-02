@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-02",
+  "owner": "unslothai",
+  "name": "unsloth",
+  "full_name": "unslothai/unsloth",
+  "url": "https://github.com/unslothai/unsloth",
+  "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+  "language": "Python",
+  "stars_total": 86783,
+  "stars_today": 454,
+  "one_liner": "A desktop app that lets you run and customize AI chatbots entirely on your own computer, with nothing sent to the cloud.",
+  "buyer": "A law firm, clinic, or other data-sensitive business that wants an AI assistant but is legally or contractually barred from sending client data to an external AI provider.",
+  "business_use_cases": [
+    "A law firm runs a private in-office AI assistant for document review that never sends client files to an outside cloud service",
+    "A healthcare clinic uses a locally-run model to draft patient-note summaries without violating data-residency rules",
+    "A consultant sells 'private AI setup' services, installing and tuning a local model on a client's own hardware"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Done-for-you 'private local AI' setup and tuning service for regulated small businesses (legal, medical, finance)",
+      "revenue_model": "one-off"
+    },
+    {
+      "idea": "Ongoing support retainer to maintain and update a client's local AI setup",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Package a fixed-price 'private AI in a box' install for a local law firm or clinic this weekend: their own machine, a locally-run model via this app, and a one-page explanation of why none of their data leaves the building.",
+  "opportunity_rating": 4,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

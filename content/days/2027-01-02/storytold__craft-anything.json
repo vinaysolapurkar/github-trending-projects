@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "owner": "storytold",
+  "name": "craft-anything",
+  "full_name": "storytold/craft-anything",
+  "url": "https://github.com/storytold/craft-anything",
+  "description": "Craft Anything: understand how any software works, and craft your own.",
+  "language": "Rust",
+  "stars_total": 58864,
+  "stars_today": 848,
+  "one_liner": "Point it at a website, app, or game, and an AI studies exactly how it works, then builds you a fresh version in the programming language you choose.",
+  "buyer": "A product studio or indie game dev who wants to rapidly prototype a legally-distinct alternative to an existing tool, or a new hire trying to understand a legacy codebase fast.",
+  "business_use_cases": [
+    "A new engineer at a company with a messy inherited codebase points it at the app to get a plain-English map of how the pieces fit together before making changes",
+    "A studio prototypes a '90s-arcade-style clone in a new engine to test a gameplay idea before committing a full team to it",
+    "An agency offers 'rebuild my old Flash/Java app as a modern web app' as a productized service for businesses stuck on abandoned tech"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Productized 'legacy app modernization' service for small businesses stuck on unsupported old software",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Offer a fixed-price 'understand and modernize my old app' service: point this at a client's abandoned legacy tool, get a working rebuild outline fast, then scope the real engagement from there. Be careful: recreating someone else's live commercial product for resale is a real legal risk — stick to your own legacy code or genuinely original functionality.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

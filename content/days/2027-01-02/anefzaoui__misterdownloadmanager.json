@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "owner": "anefzaoui",
+  "name": "misterdownloadmanager",
+  "full_name": "anefzaoui/misterdownloadmanager",
+  "url": "https://github.com/anefzaoui/misterdownloadmanager",
+  "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
+  "language": "Rust",
+  "stars_total": 29244,
+  "stars_today": 383,
+  "one_liner": "A free app that downloads files from the internet faster than your browser can, by splitting the download into pieces.",
+  "buyer": "No real paying buyer — it's explicitly free, ad-free, and positioned as a donation-supported alternative to paid tools like IDM.",
+  "business_use_cases": [
+    "A small IT shop recommends it to clients as a free, safe alternative to adware-laden download managers",
+    "A content creator bundles it into a 'free tools for your PC' recommendation list/affiliate roundup"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Patreon/donation support, same as the project itself runs on",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Not really a business opportunity — it's an intentionally free, no-ads consumer utility. The only honest angle is recommending it in content (reviews, affiliate roundups) rather than building on top of it.",
+  "opportunity_rating": 1,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

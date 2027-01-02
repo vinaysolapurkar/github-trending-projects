@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "owner": "monicahq",
+  "name": "monica",
+  "full_name": "monicahq/monica",
+  "url": "https://github.com/monicahq/monica",
+  "description": "Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships.",
+  "language": "PHP",
+  "stars_total": 26618,
+  "stars_today": 149,
+  "one_liner": "A personal database for remembering the people in your life — birthdays, conversations, gifts, who knows whom — that you run yourself instead of trusting it to a big tech company.",
+  "buyer": "A consultant, wealth manager, or relationship-driven small-business owner who needs to remember personal details about dozens of clients without paying for a heavyweight sales CRM.",
+  "business_use_cases": [
+    "A financial advisor or real-estate agent tracks personal details about clients (kids' names, anniversaries, preferences) to make every interaction feel personal",
+    "A community organizer (alumni group, church, club) runs a shared-but-private instance to track members, relationships, and life events",
+    "A privacy-conscious professional replaces a cloud notes app with a self-hosted, exportable record of people, notes, and reminders they fully control"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Managed hosting + setup service for small organizations who want it but can't self-host",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Offer a 'personal CRM setup' service for independent consultants and agents: host an instance for them, import their contacts, and configure reminders — a one-time setup fee plus optional monthly hosting.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-02",
+  "owner": "shinyobjectz",
+  "name": "raea",
+  "full_name": "shinyobjectz/raea",
+  "url": "https://github.com/shinyobjectz/raea",
+  "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+  "language": "TypeScript",
+  "stars_total": 10527,
+  "stars_today": 1014,
+  "one_liner": "Tell an AI what kind of video, ad, or animated graphic you want, and it renders it on your own computer — fast enough to try dozens of versions of the same ad.",
+  "buyer": "A performance-marketing manager at a DTC brand who needs dozens of ad variants (different openings, captions, aspect ratios) produced fast and cheap for A/B testing.",
+  "business_use_cases": [
+    "A social media agency generates 20 caption/opening variations of the same 15-second ad overnight to A/B test on TikTok and Instagram",
+    "A local business owner turns a single product photo shoot into a week's worth of short promotional video clips without hiring an editor",
+    "A news/explainer YouTuber builds quick animated explainer graphics for a breaking story with no original footage available"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Boutique 'ad variant factory' agency service for small e-commerce brands",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Per-video freelance service for solo creators who don't want to learn the coding workflow",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Build a simple service: client sends one script + a handful of assets, you produce 10 ad variants (different hooks, lengths, aspect ratios) using its 'one cut, every version' feature, and charge a flat fee per batch.",
+  "opportunity_rating": 4,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

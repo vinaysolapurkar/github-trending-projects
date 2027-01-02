@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "owner": "hatchet-dev",
+  "name": "hatchet",
+  "full_name": "hatchet-dev/hatchet",
+  "url": "https://github.com/hatchet-dev/hatchet",
+  "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+  "language": "Go",
+  "stars_total": 9297,
+  "stars_today": 403,
+  "one_liner": "The plumbing that makes sure a company's background jobs and AI-agent tasks actually finish reliably — retrying automatically, running in the right order, and not silently failing.",
+  "buyer": "An engineering lead at a startup building an AI-agent or automation product who needs its multi-step jobs to survive crashes and restarts without writing that infrastructure themselves.",
+  "business_use_cases": [
+    "An AI-agent startup uses it to run long multi-step agent workflows (research, then draft, then review) that can pause and resume without losing progress",
+    "A SaaS company with nightly data-sync jobs switches to it so a failed sync auto-retries instead of silently corrupting tomorrow's report",
+    "An automation agency building client workflows (invoice processing, lead routing) uses it as the reliability backbone they'd otherwise bill hours to build"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Resell managed workflow infrastructure to non-technical clients as part of an automation-agency retainer",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This is developer infrastructure, not a product end-users pay for directly. The real opportunity is using it as the reliability layer under a client automation project you're already building — not monetizing Hatchet itself.",
+  "opportunity_rating": 3,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

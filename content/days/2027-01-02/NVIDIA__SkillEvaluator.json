@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "owner": "NVIDIA",
+  "name": "SkillEvaluator",
+  "full_name": "NVIDIA/SkillEvaluator",
+  "url": "https://github.com/NVIDIA/SkillEvaluator",
+  "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+  "language": "Python",
+  "stars_total": 6196,
+  "stars_today": 783,
+  "one_liner": "A quality-control checker for the 'skills' files that power coding AI assistants — it flags broken, insecure, or duplicate skills before they ship.",
+  "buyer": "An engineering lead at a company that maintains a marketplace or internal library of AI-agent skills/plugins and needs to vet contributions before merging them.",
+  "business_use_cases": [
+    "A skills marketplace runs every submitted skill through it automatically before listing it, to catch security issues and copy-pasted duplicates",
+    "An enterprise platform team gates internal agent-skill pull requests on it in CI so a bad skill can't silently degrade every engineer's AI assistant",
+    "A consultancy that builds custom Claude/Codex skills for clients uses it to prove the skill actually improves task results before billing for it"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Managed CI/hosted dashboard version for teams who don't want to self-host the checks",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "This is a developer tool for a very narrow audience (people who build AI-agent skills), not a consumer or small-business opportunity. If you're in that audience, wire the CI template into your repo this weekend — that's the whole value, already free.",
+  "opportunity_rating": 2,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

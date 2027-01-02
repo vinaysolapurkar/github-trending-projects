@@ -1,0 +1,18 @@
+{
+  "date": "2027-01-02",
+  "matches": [
+    { "problem_id": "p001", "repo": "shinyobjectz/raea", "why": "It's built specifically to cut short-form video editing time, letting one agent-driven pass produce many caption/opening/length variants instead of hand-editing each one.", "confidence": "high" },
+    { "problem_id": "p002", "repo": null, "why": "Nothing today makes product photography cheaper; raea renders video/motion graphics, not photos." },
+    { "problem_id": "p003", "repo": null, "why": "Nothing trending today is a persistent memory layer for coding assistants between sessions." },
+    { "problem_id": "p004", "repo": "mattpocock/skills", "why": "It's a free set of AI-agent skill files built explicitly to stop coding assistants from over-engineering and to align them with what you actually asked for first.", "confidence": "medium" },
+    { "problem_id": "p005", "repo": null, "why": "No PDF/research-organization tool trending today." },
+    { "problem_id": "p006", "repo": "shinyobjectz/raea", "why": "It generates motion graphics and video from a text description on your own GPU, which covers explaining a story with no original footage.", "confidence": "medium" },
+    { "problem_id": "p007", "repo": null, "why": "No bioinformatics-relevant tool trending today." },
+    { "problem_id": "p008", "repo": "unslothai/unsloth", "why": "It runs and fine-tunes LLMs entirely on local hardware, which is exactly the no-data-leaves-the-building guarantee a law firm needs.", "confidence": "high" },
+    { "problem_id": "p009", "repo": "shinyobjectz/raea", "why": "It renders narrated video from code/text on your own machine, which fits turning blog posts into narrated video, though it's not a purpose-built text-to-narration tool.", "confidence": "low" },
+    { "problem_id": "p010", "repo": "monicahq/monica", "why": "It's a self-hosted personal database for notes, knowledge and contacts that you fully own, which is a direct fit for a privacy-minded professional replacing a cloud notes app.", "confidence": "high" },
+    { "problem_id": "p011", "repo": "storytold/craft-anything", "why": "Its entire purpose is inspecting an existing piece of software and mapping how it's built, which directly matches a new hire trying to understand an inherited codebase.", "confidence": "high" },
+    { "problem_id": "p012", "repo": "hatchet-dev/hatchet", "why": "It's a reasonable starting backbone for the reliability/orchestration layer an AI product needs, but it doesn't address the 'don't know where to start' ideation problem itself.", "confidence": "low" },
+    { "problem_id": "p013", "repo": null, "why": "No restaurant/inventory-management tool trending today." }
+  ]
+}

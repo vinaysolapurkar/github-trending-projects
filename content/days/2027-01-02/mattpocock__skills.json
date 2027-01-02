@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "owner": "mattpocock",
+  "name": "skills",
+  "full_name": "mattpocock/skills",
+  "url": "https://github.com/mattpocock/skills",
+  "description": "Skills for Real Engineers. Straight from my .agents directory.",
+  "language": "Shell",
+  "stars_total": 365551,
+  "stars_today": 1518,
+  "one_liner": "A free, ready-made set of instruction files that make coding AI assistants ask better questions and write simpler code, instead of guessing and over-engineering.",
+  "buyer": "No real paying buyer — it's a free resource one developer shares with other developers.",
+  "business_use_cases": [
+    "An engineering team installs it so their AI coding assistant stops shipping over-engineered features and asks clarifying questions first",
+    "A consultant customizes a copy of it for a client's repo to standardize how that client's team uses AI coding tools",
+    "A bootcamp or course creator uses it as teaching material for 'how to prompt and constrain an AI coding agent well'"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid workshop or course teaching teams how to adapt these skill patterns for their own workflows",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "There's no product here to build and sell — it's a free developer productivity resource. If you want to monetize adjacent to it, package a short paid workshop on 'AI coding skill engineering' for engineering teams.",
+  "opportunity_rating": 1,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

@@ -1,0 +1,9 @@
+{
+  "id": "2027-01-02-001",
+  "date": "2027-01-02",
+  "repo_a": "soxoj/maigret",
+  "repo_b": "monicahq/monica",
+  "title": "ContactCheck for Monica",
+  "pitch": "Add a 'Check this person' button to Monica, your self-hosted personal CRM. Behind it, maigret runs a 30,000-site username scan on a new contact and drops the results — which platforms they're actually active on, and whether the profiles agree with each other — straight into that contact's notes. A consultant meeting a new client, a landlord screening a tenant, or anyone about to meet an online stranger in person gets a quick, private sanity check on who someone claims to be, without the data ever leaving their own server the way it would with a cloud background-check service.",
+  "why_now": "Both are trending the same day and solve adjacent halves of the same job: Monica already stores 'everything about the people in your life' with an MCP server for automation, and maigret is a ready-made, no-API-key way to verify a username's footprint — wiring the second into the first is a weekend integration, not a new product."
+}

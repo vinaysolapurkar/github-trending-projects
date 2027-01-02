@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-02",
+  "owner": "firecrawl",
+  "name": "firecrawl",
+  "full_name": "firecrawl/firecrawl",
+  "url": "https://github.com/firecrawl/firecrawl",
+  "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+  "language": "TypeScript",
+  "stars_total": 228856,
+  "stars_today": 1120,
+  "one_liner": "Turns any website into clean, readable text or data that an AI program can actually use — so an AI assistant can 'read the internet' instead of getting confused by messy web pages.",
+  "buyer": "A founder or engineer building an AI product (chatbot, research tool, agent) who needs reliable web data and doesn't want to build and maintain their own web-scraping infrastructure.",
+  "business_use_cases": [
+    "A market-research agency feeds competitor pricing pages into it daily and gets a clean feed to build automated price-comparison reports for retail clients",
+    "A recruiting tool scrapes company 'About' and careers pages to auto-generate outreach-ready company profiles for sales teams",
+    "A due-diligence service pulls court records, company filings, and news via its Alexandria data layer to assemble background reports on small businesses"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Build a vertical product on top of the hosted Firecrawl Cloud API and resell curated data feeds",
+      "revenue_model": "subscription"
+    },
+    {
+      "idea": "Per-report due-diligence or competitor-monitoring service billed per company researched",
+      "revenue_model": "usage"
+    }
+  ],
+  "steal_this": "Pick one boring, repetitive research task (e.g., 'track these 20 competitors' pricing pages') and ship a scheduled scraper + email digest this weekend using the free-tier keyless API.",
+  "opportunity_rating": 5,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

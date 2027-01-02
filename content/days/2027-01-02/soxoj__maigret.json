@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-02",
+  "owner": "soxoj",
+  "name": "maigret",
+  "full_name": "soxoj/maigret",
+  "url": "https://github.com/soxoj/maigret",
+  "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+  "language": "Python",
+  "stars_total": 44097,
+  "stars_today": 832,
+  "one_liner": "Type in someone's username and it checks 30,000 websites to build a profile of every account that person likely owns.",
+  "buyer": "A private investigator or corporate background-check firm who bills clients per-person for digital footprint reports.",
+  "business_use_cases": [
+    "A pre-employment screening firm runs a candidate's known usernames to flag public accounts an employer should see",
+    "A brand-protection team finds every platform an impersonator account has spread to so it can file takedowns everywhere at once",
+    "A dating-safety or fraud-prevention app lets a user check if a new online contact's profile lines up with a consistent real identity"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Hosted 'run a dossier' web service billed per search",
+      "revenue_model": "usage"
+    },
+    {
+      "idea": "White-label API for background-check and trust & safety platforms",
+      "revenue_model": "subscription"
+    }
+  ],
+  "steal_this": "Wrap it in a simple web form: paste a username, get a PDF report with screenshots of every account found. Charge per report. Be upfront that it's for safety/fraud checks, not stalking.",
+  "opportunity_rating": 4,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

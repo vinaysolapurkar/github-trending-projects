@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-02",
+  "owner": "AlexsJones",
+  "name": "llmfit",
+  "full_name": "AlexsJones/llmfit",
+  "url": "https://github.com/AlexsJones/llmfit",
+  "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+  "language": "Rust",
+  "stars_total": 42648,
+  "stars_today": 385,
+  "one_liner": "Checks your computer's specs and tells you exactly which AI models will actually run well on it, instead of you guessing and wasting hours downloading ones that don't fit.",
+  "buyer": "An IT or MLOps lead at a company buying GPU hardware who needs to know, before spending the budget, which AI models that hardware can actually serve.",
+  "business_use_cases": [
+    "A company buying a GPU server cluster uses its cluster-planning mode to figure out which models fit and how many concurrent users it can serve before purchasing",
+    "A system integrator selling 'AI-in-a-box' appliances to small businesses uses it to size the right hardware for the client's promised model",
+    "A hobbyist PC-building YouTuber uses it to make 'which AI models run on this $X PC' content"
+  ],
+  "money_ideas": [
+    {
+      "idea": "Paid sizing/consulting service for small businesses deciding what AI hardware to buy",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Offer a $99 'AI hardware sizing' consult for small businesses shopping for a local-AI server — run this tool against their target specs and hand them a one-page recommendation.",
+  "opportunity_rating": 2,
+  "generated_at": "2027-01-02T12:04:42Z"
+}

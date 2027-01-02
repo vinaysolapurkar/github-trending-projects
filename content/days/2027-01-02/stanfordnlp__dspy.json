@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "owner": "stanfordnlp",
+  "name": "dspy",
+  "full_name": "stanfordnlp/dspy",
+  "url": "https://github.com/stanfordnlp/dspy",
+  "description": "DSPy: The framework for programming—not prompting—language models",
+  "language": "Python",
+  "stars_total": 40224,
+  "stars_today": 50,
+  "one_liner": "A programming toolkit for researchers and engineers to build AI systems out of structured code instead of fragile hand-written prompts.",
+  "buyer": "No direct end-customer — it's a research/engineering framework used by developers building AI products, not something sold to a business itself.",
+  "business_use_cases": [
+    "An AI consultancy uses it internally to build more reliable multi-step AI pipelines for client projects, billing for the finished system rather than the framework",
+    "A startup builds its core product's reasoning pipeline on it to get more consistent outputs than raw prompting would give"
+  ],
+  "money_ideas": [
+    {
+      "idea": "None direct — value is captured by whatever product you build with it, not by DSPy itself",
+      "revenue_model": "one-off"
+    }
+  ],
+  "steal_this": "Nothing to sell here by itself — it's plumbing for developers. The opportunity is in the AI product you build using it, not in DSPy as a product.",
+  "opportunity_rating": 1,
+  "generated_at": "2027-01-02T12:04:42Z"
+}
